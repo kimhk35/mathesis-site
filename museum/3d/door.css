@@ -1,0 +1,26 @@
+/* The five public shortcuts share the existing entrance. */
+#gate.gate .mxp-front .mxp-links{grid-template-columns:repeat(5,minmax(0,1fr))}
+#gate.gate .mxp-front .mxp-links a.mxp-door-new{
+ border-color:#ffcf7fbd;
+ background:url(../../exhibit/cabinets/art/korea.webp) 97% 50%/auto 102% no-repeat,linear-gradient(90deg,#261c14 4%,#152133dc 65%,#10253e99),url(../../exhibit/img/w18.webp) 70% 48%/cover;
+ box-shadow:inset 0 1px #fff2,0 0 16px #d69e4c22
+}
+#gate.gate .mxp-front .mxp-links a.mxp-door-new span{color:#ffe5a7;text-shadow:0 2px 4px #080a0e}
+@media(max-width:930px),(max-aspect-ratio:9/10){
+ #gate.gate .mxp-front .mxp-links{gap:9px}
+ #gate.gate .mxp-front .mxp-links a{padding-inline:9px}
+}
+@media(max-width:800px) and (orientation:portrait),(max-aspect-ratio:9/10){
+ #gate.gate .mxp-front .mxp-links{grid-template-columns:repeat(6,minmax(0,1fr));gap:9px 7px}
+ #gate.gate .mxp-front .mxp-links a:nth-child(-n+3){grid-column:span 2;justify-content:center;font-size:clamp(13px,3.7vw,17px);padding-inline:3px}
+ #gate.gate .mxp-front .mxp-links a:nth-child(n+4){grid-column:span 3}
+ #gate.gate .mxp-front .mxp-links a.mxp-door-new{background:linear-gradient(100deg,#4b3014ee,#17203799),url(../../exhibit/cabinets/art/korea.webp) 100% center/auto 125% no-repeat,#0a1726}
+}
+@media(max-height:587px) and (orientation:landscape){
+ #gate.gate .mxp-front .mxp-links{grid-template-columns:1fr minmax(315px,2.15fr) 1fr;gap:6px 0}
+ #gate.gate .mxp-front .mxp-links a.mxp-door-hall{grid-area:2/1}
+ #gate.gate .mxp-front .mxp-links a.mxp-door-world{grid-area:3/1}
+ #gate.gate .mxp-front .mxp-links a.mxp-door-new{grid-area:1/1}
+ #gate.gate .mxp-front .mxp-links a.mxp-door-map{grid-area:2/3}
+ #gate.gate .mxp-front .mxp-links a.mxp-door-film{grid-area:3/3}
+}

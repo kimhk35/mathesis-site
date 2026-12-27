@@ -42,7 +42,7 @@ function install(){
    const mast=one('.ms-hero');if(!mast)return;
    const c=make('museum');c.id='collection-3d';c.setAttribute('piece',selected.slug);
    const anchor=one('.ms-hero-act a[href*="halls/"]');
-   if(anchor){
+   if(anchor&&!one('.mx-gallery-new')){
      const n=anchor.cloneNode(false);n.href='#collection-3d';n.textContent=d.documentElement.lang==='en'?'3D collection ↓':'입체 소장품 8점 ↓';anchor.before(n)
    }
    mast.after(c);return
