@@ -1,0 +1,15 @@
+MATHESIS 2.1
+
+인물 248명의 출처는 profiles.js의 각 sources에 수록했습니다.
+수학사 이야기 30편의 출처는 stories.js의 각 source에 수록했습니다.
+내용은 원문을 옮긴 것이 아니라 교육용으로 다시 작성한 해설입니다.
+역사적 일화와 현대의 수치 예제 및 고급 정리의 비유를 구분했습니다.
+배경과 인물 및 모형은 창작 삽화이며 실제 초상이나 당시 장면의 사진이 아닙니다.
+한국어 내레이션은 합성 음성입니다.
+
+교실 탐구의 문제와 풀이 및 오개념과 확장 활동은 lesson-content.js에 수록했습니다.
+GIF와 Canvas 플레이어는 같은 math-motion.js를 사용해 제작했습니다.
+7대 난제의 상태 확인 https://www.claymath.org/millennium-problems/
+나비에 스토크스 검토 안내 https://www.claymath.org/news/navier-stokes-announcement/
+
+기존 사이트의 글꼴과 PptxGenJS 및 pdf-lib 라이선스 파일은 원래 위치에 유지했습니다.

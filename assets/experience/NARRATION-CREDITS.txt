@@ -1,0 +1,8 @@
+MATHESIS 2.4 한국어 내레이션
+AI 합성 음성 · 특정 실존 인물의 목소리를 복제하지 않았습니다.
+Engine: Supertonic 3, preset M5, local offline synthesis.
+Model: https://huggingface.co/Supertone/supertonic-3
+Model license: OpenRAIL-M, https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE
+SDK: https://github.com/supertone-inc/supertonic-py (MIT)
+Model weights and synthesis software are not included in this website.
+영화의 캐리커처와 동작은 교육용 재구성입니다.
