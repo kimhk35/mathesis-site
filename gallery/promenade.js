@@ -1,13 +1,14 @@
-import {museum,Interior} from './pavilion.js';
+import {museum,Interior} from './pavilion.js?v=eras4';
+import {styles,drawForm} from './forms.js?v=eras4';
 
 const {cos,sin,PI,atan2,hypot,abs,max,min,round}=Math;
 const el=id=>document.getElementById('mw-'+id);
 const clamp=(v,l,h)=>max(l,min(h,v));
 const diff=a=>atan2(sin(a),cos(a));
-const eye=1.86;
+const eye=2.04;
 const course={KeyW:'forward',ArrowUp:'forward',KeyS:'back',ArrowDown:'back',
   KeyA:'left',KeyD:'right',ArrowLeft:'ccw',ArrowRight:'cw',KeyQ:'ccw',KeyE:'cw'};
-const colors=['#447a70','#975047','#476b8c','#926644','#86637f'];
+const colors=styles.map(row=>row[1]);
 
 export class Promenade{
   constructor(options){
@@ -76,13 +77,22 @@ export class Promenade{
   setRoom(room,signal=true){
     this.room=room;this.visited.add(room);this.hall.dataset.chamber=room.code;
     this.onRoom(room);
-    if(signal){this.announce(room.code+'　'+room.row.ko);this.writeLink()}
+    el('object').querySelector('span').textContent=room.form.name;
+    el('object').setAttribute('aria-label',room.form.name+' 조형물 돌려 보기');
+    if(signal){this.announce(room.code+'　'+styles[room.color][0]);this.writeLink()}
   }
   enter(room,item=null,signal=true){
     this.cancel();this.setRoom(room,signal);
     const c=this.cam;
-    c.x=room.x;c.z=room.z+(this.engine.w<650?2.12:3.38);c.a=0;c.p=.064;
-    if(!room.gates[0]&&room.gates[2]){c.z=room.z-2.82;c.a=PI}
+    c.x=room.x;c.z=room.z+(this.engine.w<650?4.27:3.38);c.a=0;c.p=.043;
+    if(!room.gates[0]&&room.gates[2]){c.z=room.z-(this.engine.w<650?4.27:3.38);c.a=PI}
+    const sign=Math.sign(room.stand.x-room.x);
+    const lateral=this.engine.w<650?sign*1.67:sign*[0,-.32,.58,1.41,.05,.55,1.34,-.30,.09,.17][room.color];
+    const offset=room.i&&this.engine.w>=650?sign*(room.i%3)*.41:0;
+    if(this.passable(room.x+lateral+offset,c.z)){
+      c.x=room.x+lateral+offset;
+      c.a=atan2(room.x-c.x,c.z-room.z+(c.a===0?this.atlas.R:-this.atlas.R))
+    }
     if(item){
       Object.assign(c,this.artPose(item));if(signal)this.writeLink(item.p)
     }
@@ -93,7 +103,7 @@ export class Promenade{
     let x=piece.x-piece.nx*d,z=piece.z-piece.nz*d;
     // Stand clear of the upholstered seating even in a narrow side bay.
     while(!this.passable(x,z)&&d>1.36){d-=.12;x=piece.x-piece.nx*d;z=piece.z-piece.nz*d}
-    return {x,z,a:piece.a,p:atan2(.46,d)}
+    return {x,z,a:piece.a,p:atan2(.40,d)}
   }
   passable(x,z){
     const room=this.atlas.locate(x,z);
@@ -115,7 +125,7 @@ export class Promenade{
     for(let i=1;i<=n;i++)if(!this.passable(a.x+(b.x-a.x)*i/n,a.z+(b.z-a.z)*i/n))return false;
     return true
   }
-  // Shortest visible path in free space around the two benches and door jambs.
+  // Shortest visible path in free space around plinths and seating and door jambs.
   route(end){
     const start={x:this.cam.x,z:this.cam.z};
     if(this.clear(start,end))return [end];
@@ -175,6 +185,8 @@ export class Promenade{
       if(t<wall){wall=t;side=i}
     }
     const x=c.x+dx*wall,z=c.z+dz*wall,y=c.y+dy*wall;
+    const s=r.stand,t=((s.x-c.x)*dx+(s.z-c.z)*dz)/(dx*dx+dz*dz);
+    if(t>0&&t<wall&&hypot(c.x+t*dx-s.x,c.z+t*dz-s.z)<.54&&c.y+t*dy>.01&&c.y+t*dy<2.32)return {form:r.form};
     const gate=r.gates[side];
     const offset=side%2?z-r.z:x-r.x;
     if(y>=0&&gate&&abs(offset)<1.66&&y<4.66)return {gate};
@@ -193,6 +205,7 @@ export class Promenade{
     return {}
   }
   action(hit){
+    if(hit.form){this.inspect();return}
     const {piece:b,gate:g,target}=hit;
     if(g){
       this.go({x:g.x+g.nx*3.27,z:g.z+g.nz*3.27,a:g.a,p:.061});
@@ -205,16 +218,16 @@ export class Promenade{
   }
   describe(){
     const {engine:e,cam:c,room:r}=this;
-    const hit=this.hit(e.w/2,e.h/2),b=hit.piece,g=hit.gate;this.focus=b;this.hitNow=b||g?hit:{};
-    const id=b?.p.id||g?.next.code||r.code+'-';
+    const hit=this.hit(e.w/2,e.h/2),b=hit.piece,g=hit.gate;this.focus=b;this.hitNow=b||g||hit.form?hit:{};
+    const id=hit.form?.name||b?.p.id||g?.next.code||r.code+'-';
     const near=b&&hypot(b.x-c.x,b.z-c.z)<3.81&&abs(diff(c.a-b.a))<.55;
     const token=id+Boolean(near);
     if(token===this.token)return;
     this.token=token;
-    el('label').textContent=b?'초상 갤러리　/　'+r.code:g?'다음 전시실　/　'+g.next.code:'자유 관람　/　'+r.code;
-    el('name').textContent=b?b.p.ko:g?g.next.row.ko+(g.next.row===r.row?' '+g.next.code.slice(-1)+'실':''):r.row.ko+' 전시실';
-    el('open').querySelector('span').textContent=b?(near?'작품 해설':'다가가기'):g?'문으로 이동':'평면도 열기';
-    el('aim').classList.toggle('near',!!b||!!g);
+    el('label').textContent=hit.form?'수학 조형물　/　'+r.code:b?'초상 갤러리　/　'+r.code:g?'다음 전시실　/　'+g.next.code:'자유 관람　/　'+r.code;
+    el('name').textContent=hit.form?hit.form.name:b?b.p.ko:g?(g.next.row===r.row?g.next.form.name:g.next.row.ko):r.row.ko+' 전시실';
+    el('open').querySelector('span').textContent=hit.form?'돌려 보기':b?(near?'작품 해설':'다가가기'):g?'문으로 이동':'평면도 열기';
+    el('aim').classList.toggle('near',!!b||!!g||!!hit.form);
     if(b)this.hall.dataset.portrait=b.p.id;
     else delete this.hall.dataset.portrait
   }
@@ -257,7 +270,7 @@ export class Promenade{
     this.engine.quality(changing,dt);
     this.engine.draw(c,this.room,this.atlas);
     if(this.host.classList.contains('mw-preparing')&&
-       ['floor','wall'+this.room.color,'frame'].every(s=>this.engine.assets.get(s)?.ready))this.host.classList.remove('mw-preparing');
+       ['ground','wall','frame'].every(s=>this.engine.assets.get('halls/'+this.room.color+(this.room.section&&s!=='frame'?'x'+this.room.section:'')+'-'+s)?.ready!==false))this.host.classList.remove('mw-preparing');
     this.radar();this.describe();
     if(this.ready()&&(this.path||k.size||this.stick||moving))this.request()
   }
@@ -277,6 +290,8 @@ export class Promenade{
         g.rotate(PI/2)
       }
       for(const b of r.pieces){g.fillStyle='#ffda86';g.fillRect((b.x-r.x)*.86-.175,(b.z-r.z)*.86-.175,.35,.35)}
+      g.translate((r.stand.x-r.x)*.86,(r.stand.z-r.z)*.86);g.rotate(PI/4);
+      g.fillStyle='#e3ffff';g.fillRect(-.36,-.36,.72,.72);
       g.restore()
     }
     g.rotate(c.a);
@@ -287,12 +302,12 @@ export class Promenade{
   map(){
     this.cancel();this.quiet();
     const dlg=el('map'),plan=dlg.querySelector('.mw-plan'),list=document.createDocumentFragment();
-    const show=r=>el('map-info').textContent=r.code+'　'+r.row.ko+'　/　'+r.members.length+'점'+(r===this.room?'　현재 위치':'　이 방으로 이동');
+    const show=r=>el('map-info').textContent=r.code+'　'+r.row.ko+'　/　'+r.form.name+'　/　초상 '+r.members.length+'점'+(r===this.room?'　현재 위치':'　이 방으로 이동');
     for(const r of this.atlas.cells){
       const b=document.createElement('button');
       b.type='button';b.dataset.code=r.code;b.style.gridColumn=r.gx+7;b.style.gridRow=10+r.gz;
       b.style.setProperty('--tint',colors[r.color]);b.textContent=r.code.slice(2);
-      b.title=r.code+' '+r.row.ko+' '+r.members.length+'점';b.setAttribute('aria-label',b.title);
+      b.title=r.code+' '+r.row.ko+' '+r.form.name+' 초상 '+r.members.length+'점';b.setAttribute('aria-label',b.title);
       if(r===this.room)b.setAttribute('aria-current','location');else if(this.visited.has(r))b.classList.add('passed');
       for(const [i,s] of ['top','right','bottom','left'].entries())if(r.gates[i])b.classList.add('pass-'+s);
       b.onfocus=b.onmouseenter=()=>show(r);
@@ -304,6 +319,58 @@ export class Promenade{
       }
     }
     plan.replaceChildren(list);show(this.room);dlg.showModal()
+  }
+  inspect(){
+    this.cancel();this.quiet();
+    const {form,code,color}=this.room;
+    const dlg=el('study'),canvas=el('model'),toggle=el('turn');
+    el('study-wing').textContent=code+'　/　'+styles[color][0];
+    el('study-title').textContent=form.name;
+    el('prompt').textContent=form.prompt;
+    canvas.setAttribute('aria-label',form.name+' 회전 모형');
+    dlg.style.setProperty('--tone',styles[color][1]);
+    dlg.showModal();
+    let angle=.54,tilt=.32,drag=null,animation=0,stamp=0,auto=false;
+    const paint=()=>drawForm(canvas,form,angle,tilt,1.04);
+    const tick=t=>{
+      if(!auto||!dlg.open)return;
+      if(!stamp||t-stamp>31){
+        if(stamp)angle+=min(100,t-stamp)*.00051;
+        stamp=t;paint()
+      }
+      animation=requestAnimationFrame(tick)
+    };
+    const spin=running=>{
+      cancelAnimationFrame(animation);
+      auto=running;stamp=0;
+      toggle.textContent=auto?'회전 멈춤':'자동 회전';
+      toggle.setAttribute('aria-pressed',String(auto));
+      if(auto)animation=requestAnimationFrame(tick)
+    };
+    toggle.onclick=()=>spin(!auto);
+    el('home').onclick=()=>{spin(false);angle=.54;tilt=.32;paint()};
+    canvas.onpointerdown=e=>{
+      if(!e.isPrimary||e.button!==0)return;
+      spin(false);canvas.focus({preventScroll:true});canvas.setPointerCapture(e.pointerId);
+      drag={x:e.clientX,y:e.clientY,angle,tilt,id:e.pointerId}
+    };
+    canvas.onpointermove=e=>{
+      if(e.pointerId!==drag?.id)return;
+      const speed=5/canvas.clientWidth;
+      angle=drag.angle+(e.clientX-drag.x)*speed;
+      tilt=drag.tilt+(e.clientY-drag.y)*speed;
+      paint()
+    };
+    canvas.onlostpointercapture=()=>{drag=null};
+    dlg.onkeydown=e=>{
+      if(!e.key.startsWith('Arrow'))return;
+      e.preventDefault();spin(false);
+      angle+=(Number(e.key==='ArrowRight')-Number(e.key==='ArrowLeft'))*.14;
+      tilt+=(Number(e.key==='ArrowDown')-Number(e.key==='ArrowUp'))*.14;
+      paint()
+    };
+    dlg.onclose=()=>{spin(false);drag=null};
+    paint();spin(!this.reduced())
   }
   initEvents(){
     const stick=el('stick'),stage=this.stage;
@@ -336,7 +403,7 @@ export class Promenade{
       const m=this.drag;
       if(!m){
         if(e.pointerType==='mouse'){
-          const h=this.hit(...coordinates(e));stage.style.cursor=h.piece||h.gate?'pointer':h.target?'crosshair':'grab'
+          const h=this.hit(...coordinates(e));stage.style.cursor=h.form||h.piece||h.gate?'pointer':h.target?'crosshair':'grab'
         }
         return
       }
@@ -353,7 +420,7 @@ export class Promenade{
       const clicked=!this.drag.moved;this.drag=null;this.request();
       if(clicked){
         const h=this.hit(...coordinates(e));
-        if(h.piece||h.gate||h.target)this.action(h)
+        if(h.form||h.piece||h.gate||h.target)this.action(h)
       }
     });
     for(const event of ['pointercancel','lostpointercapture'])stage.addEventListener(event,e=>{
@@ -378,8 +445,9 @@ export class Promenade{
     el('open').onclick=()=>this.action(this.hitNow);
     el('compass').onclick=()=>this.map();
     el('switch').onclick=()=>this.onSwitch(this.focus?.p||this.room.members[0]);
+    el('object').onclick=()=>this.inspect();
     el('tips').onclick=()=>{this.cancel();el('help').showModal()};
-    for(const dialog of [el('help'),el('map')]){
+    for(const dialog of [el('help'),el('map'),el('study')]){
       dialog.addEventListener('click',e=>{if(e.target===dialog){
         const r=dialog.getBoundingClientRect();
         if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()

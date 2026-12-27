@@ -20,13 +20,9 @@
 <link rel="apple-touch-icon" href="../assets/app-icons/apple-touch-icon.png">
 <script src="../assets/app-install.js" defer></script>
 <link rel="stylesheet" href="../exhibit/materials.css"><link rel="stylesheet" href="../exhibit/museum.css"><link rel="stylesheet" href="../exhibit/salon.css"><script src="../exhibit/before.js"></script><script defer src="../exhibit/catalog.js"></script><script defer src="../exhibit/salon.js"></script><script defer src="../exhibit/museum.js"></script>
-<link rel="preload" href="./room/wall0.webp" as="image">
-<link rel="preload" href="./room/frame.webp" as="image">
 <link rel="stylesheet" href="../exhibit/type/local.css">
 <link rel="stylesheet" href="./room.css?v=hall2">
-<link rel="stylesheet" href="./promenade.css">
-<link rel="preload" href="./room/portico.webp" as="image">
-<link rel="preload" href="./room/floor.webp" as="image">
+<link rel="stylesheet" href="./promenade.css?v=eras4">
 </head>
 <body>
 <script src='../assets/mx-bar.js'></script><a class="skip" href="#collection">갤러리로 바로 가기</a><div class="ambience" aria-hidden="true"></div><canvas id="ambient-canvas" aria-hidden="true"></canvas><div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -67,6 +63,7 @@
       <div class="mw-intro" id="mw-intro">W A S D 키로 걷기　/　드래그로 둘러보기</div>
       <button type="button" id="mw-compass" aria-label="전체 평면도 열기" aria-haspopup="dialog"><canvas id="mw-radar" width="288" height="288"></canvas><span>평면도</span></button>
       <button type="button" id="mw-tips" aria-haspopup="dialog" aria-label="관람 방법">?</button>
+      <button type="button" id="mw-object" aria-haspopup="dialog" title="조형물 돌려 보기"><svg viewBox="0 0 24 24"><path d="M12 2 2 7.5v9L12 22l10-5.5v-9ZM2 7.5 12 13l10-5.5M12 13v9M12 2 7 10.25l5 11.75 5-11.75Z"/></svg><span></span><svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
       <div id="mw-stick" aria-hidden="true"><svg viewBox="0 0 90 90"><path d="m40 14 5-5 5 5m0 62-5 5-5-5M14 50l-5-5 5-5m62 0 5 5-5 5"/></svg><i></i></div>
       <i id="mw-aim"></i>
       <span id="mw-toast" role="status"></span>
@@ -104,6 +101,18 @@
   <p id="mw-map-info"></p>
   <div id="mw-key"><b>현재 위치</b><b>다녀온 방</b><b>다른 전시실</b></div>
 </dialog>
+<dialog id="mw-study" aria-labelledby="mw-study-title">
+  <form method="dialog"><button class="mw-x" aria-label="닫기">×</button></form>
+  <small id="mw-study-wing"></small>
+  <h2 id="mw-study-title"></h2>
+  <canvas id="mw-model" width="720" height="720" tabindex="0" aria-describedby="mw-study-how"></canvas>
+  <p id="mw-study-how">화면을 끌거나 방향키로 돌려 보세요</p>
+  <p id="mw-prompt"></p>
+  <div class="mw-tools">
+    <button id="mw-turn" type="button">자동 회전</button>
+    <button id="mw-home" type="button">처음 각도</button>
+  </div>
+</dialog>
 <dialog id="mw-help" aria-labelledby="mw-help-title">
   <form method="dialog"><button class="mw-x" aria-label="닫기">×</button></form>
   <small>MATHESIS　 /　 VISITOR GUIDE</small>
@@ -112,6 +121,7 @@
     <dt>걷기</dt><dd>왼쪽 아래 조이스틱을 움직이거나 가고 싶은 바닥을 누르세요. 키보드에서는 W A S D로 걷습니다.</dd>
     <dt>둘러보기</dt><dd>화면을 끌어 시선을 돌립니다. 좌우 방향키로도 몸을 돌릴 수 있습니다.</dd>
     <dt>전시실 이동</dt><dd>중앙 통로를 따라가면 다음 시대로 이어집니다. 문을 누르면 그 너머까지 걸어갑니다.</dd>
+    <dt>수학 조형물</dt><dd>받침대 위의 조형물이나 왼쪽 위의 작품 이름을 누르세요. 화면을 끌거나 방향키를 누르면 입체를 돌려 볼 수 있습니다.</dd>
     <dt>초상 감상</dt><dd>작품을 누르면 그 앞으로 다가갑니다. 한 번 더 누르면 해설이 열립니다. 시선이 닿은 곳은 Enter로 선택할 수 있습니다.</dd>
   </dl>
   <form method="dialog"><button class="mw-continue">계속 관람하기</button></form>
@@ -121,7 +131,13 @@
     <button id="pg-close" type="button" aria-label="전시 안내 닫기"><svg><use href="#p-close"/></svg></button>
   </div>
   <label class="pg-field"><svg><use href="#p-search"/></svg><input type="search" id="pg-query" placeholder="이름 또는 번호로 361점에서 찾기" aria-label="이름 또는 번호로 초상 찾기" autocomplete="off"></label>
-  <div id="pg-count" role="status"></div>
+  <div class="pg-line">
+    <div id="pg-count" role="status"></div>
+    <div id="pg-group" role="group" aria-label="전시실 보기 방식" hidden>
+      <button id="pg-periods" type="button" aria-pressed="true">시대별</button>
+      <button id="pg-chambers" type="button" aria-pressed="false">방별</button>
+    </div>
+  </div>
   <div id="pg-options"></div>
 </dialog>
 
@@ -179,5 +195,5 @@ filter();
 const initialParams=new URLSearchParams(location.search);if(initialParams.get('menu')==='awards')setMenu('awards');if(initialParams.get('view')==='list')document.querySelector('button[data-view="list"]').click();let linkedId='';try{linkedId=decodeURIComponent(location.hash.slice(1));}catch(e){}if(byId.has(linkedId))openViewer(linkedId);
 window.portraitCollection={people,eras:DATA.eras,normalize,openViewer,viewer,linkedId,effects:()=>effects};
 </script><script src='../assets/math/math.js' defer></script>
-<script type="module" src="./room.js?v=hall2"></script>
+<script type="module" src="./room.js?v=eras4"></script>
 </body></html>

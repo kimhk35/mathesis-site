@@ -85,7 +85,8 @@ export class PortraitRoom {
     el.className='pg-plane';
     el.style.width=w*U+'px';el.style.height=h*U+'px';
     el.style.transform=translate(U*x,-U*y,U*z)+' rotateY('+yaw+'rad) rotateX('+tilt+'rad) translate(-50%,-50%)';
-    if(texture)el.style.backgroundImage='url('+source(texture)+')';
+    if(['floor','ceiling','wall0','frame','pilaster'].includes(texture))el.dataset.material=texture;
+    else if(texture)el.style.backgroundImage='url('+source(texture)+')';
     if(['floor','ceiling','wall0'].includes(texture)){
       this.host.insertBefore(el,this.world);
       el.style.left=el.style.top='50%';
@@ -102,14 +103,19 @@ export class PortraitRoom {
     else this.draw()
   }
 
-  hang(group,color){
+  hang(group,color,section=0){
+    const mat={floor:'ground',ceiling:'roof',wall0:'wall',frame:'frame',pilaster:'pillar'};
+    for(const el of this.host.querySelectorAll('[data-material]')){
+      const k=mat[el.dataset.material];
+      const variant=section&&['ground','roof','wall'].includes(k)?'x'+section:'';
+      el.style.backgroundImage='url('+source('halls/'+color+variant+'-'+k)+')'
+    }
     const n=group.length;
-    const unused=[7,4,10,5,9,6,8,3,11,0,2].slice(0,12-n);
+    const unused=[1,4,7,10,9,6,8,3,11,0,2].slice(0,12-n);
     const slots=[1,2,3,4,5,6,7,8,9,10,11,0].filter(v=>!unused.includes(v));
     this.activeBay=null;this.paintings=[];let drawings=0;
     for(const [i,b] of this.bays.entries()){
       const p=group[slots.indexOf(i)];
-      b.bay.style.backgroundImage='url('+source('wall'+color)+')';
       b.person=p||null;
       b.inset.hidden=!!p;
       for(const el of [b.frame,b.art,b.label,...b.sides])el.hidden=!p;

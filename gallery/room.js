@@ -1,6 +1,7 @@
-import {Promenade} from './promenade.js';
+import {Promenade} from './promenade.js?v=eras4';
+import {styles,sectionFor} from './forms.js?v=eras4';
 let tour;
-import {PortraitRoom} from './space.js';
+import {PortraitRoom} from './space.js?v=eras4';
 
 const collection=window.portraitCollection;
 const get=id=>document.getElementById('pg-'+id);
@@ -10,7 +11,13 @@ const rooms=eras.map((era,i)=>({...era,index:i,people:people.filter(p=>p.era===e
 const walk=rooms.flatMap(r=>r.people);
 const positions=new Map(walk.map((p,i)=>[p.id,i]));
 const numbers=n=>String(n).padStart(2,'0');
-const palette=[0,1,2,3,4,0,1,2,4,0];
+function theme(room){
+  const h=hall.querySelector('.pg-head h1');
+  h.firstChild.textContent=styles[room.index][0];
+  h.querySelector('small').textContent='MATHESIS   /   수학의 얼굴들';
+  hall.style.setProperty('--era',styles[room.index][1]);
+  hall.dataset.roomId=room.id;
+}
 const params=new URLSearchParams(location.search);
 let active=positions.get(collection.linkedId)??positions.get(params.get('portrait'))??0;
 if(!positions.has(collection.linkedId)&&params.has('era')&&!params.has('portrait'))active=Math.max(0,walk.findIndex(p=>p.era===params.get('era')));
@@ -38,14 +45,14 @@ function select(position,options={}){
   room=rooms.find(r=>r.id===p.era);
   const idx=room.people.indexOf(p),count=room.people.length;
   // Split unusually large eras into balanced adjoining rooms so no hall has just one painting.
-  const halls=Math.ceil(count/12),page=Math.floor(idx*halls/count);
+  const halls=Math.ceil(count/8),page=Math.floor(idx*halls/count);
   const first=Math.ceil(page*count/halls),last=Math.ceil((page+1)*count/halls);
   const nextWing=room.id+'/'+page,arrive=wing!==nextWing;
   const animate=!options.instant&&!reduced();
   if(arrive){
     if(wing&&animate)stage.animate([{opacity:.22},{opacity:1}],{duration:520,easing:'ease-out'});
-    space.hang(room.people.slice(first,last),palette[room.index]);wing=nextWing;
-    hall.dataset.roomId=room.id;
+    space.hang(room.people.slice(first,last),room.index,sectionFor(room.index,page));wing=nextWing;
+    theme(room);
     text('room-num','GALLERY '+numbers(room.index+1)+(halls>1?'  /  '+String.fromCharCode(65+page):''));
     text('era',room.ko);
     get('rooms').setAttribute('aria-label',room.ko+' 전시실 변경');
@@ -92,7 +99,9 @@ function explain(){
   stop();
   collection.openViewer(walk[active].id,walk.map(p=>p.id))
 }
-select(active,{initial:true,instant:true});
+const startWalking=params.has('walk')||(!params.has('portrait')&&!viewer.open&&!params.has('menu')&&!params.has('view')&&!location.hash);
+if(!startWalking)select(active,{initial:true,instant:true});
+else room=rooms.find(r=>r.id===walk[active].era);
 document.getElementById('viewer-image').onclick=()=>document.getElementById('zoom-image').click();
 get('near').onclick=()=>zoom();
 get('prev').onclick=()=>step(-1);get('next').onclick=()=>step(1);
@@ -103,36 +112,51 @@ get('seek').oninput=e=>{
   select(positions.get(room.people[+e.target.value-1].id),{instant:true})
 };
 
+let byWing=false;
+function arrange(group){
+  byWing=group;
+  get('periods').setAttribute('aria-pressed',String(!group));
+  get('chambers').setAttribute('aria-pressed',String(group));
+  entries()
+}
+get('periods').onclick=()=>arrange(false);
+get('chambers').onclick=()=>arrange(true);
 function showDirectory(search){
   tour?.cancel();
   stop();
   get('query').value='';
   text('directory-title',search?'인물 찾기':'전시실 선택');
-  entries();
+  arrange(false);
   directory.showModal();
   (search?get('query'):get('close')).focus({preventScroll:true})
 }
 function entries(){
   const body=get('options'), q=normalize(get('query').value),terms=q.split(' ').filter(Boolean);
+  const wings=!q&&byWing&&tour?.active;
+  get('group').hidden=!!q||!tour?.active;
   const numeric=/^\d{1,3}$/.test(q);
-  const results=q?people.filter(p=>numeric?p.ordinary_number===Number(q):terms.every(t=>p.search.includes(t))):rooms;
+  const results=q?people.filter(p=>numeric?p.ordinary_number===Number(q):terms.every(t=>p.search.includes(t))):wings?tour.atlas.cells:rooms;
   const frag=document.createDocumentFragment();
-  text('count',q?(results.length?'검색 결과 '+results.length+'점':'일치하는 초상이 없습니다. 다른 이름이나 번호를 입력해 보세요.'):'시대별 전시실 10곳');
-  for(const row of results){
-    const p=q?row:row.people[0],target=positions.get(p.id);
+  text('count',q?(results.length?'검색 결과 '+results.length+'점':'일치하는 초상이 없습니다. 다른 이름이나 번호를 입력해 보세요.'):wings?'전시실 '+results.length+'곳':'시대별 전시실 10곳');
+  for(const entry of results){
+    const row=wings?entry.row:entry;
+    const p=q?row:wings?entry.members[0]:row.people[0],target=positions.get(p.id);
     const b=document.createElement('button');
     b.type='button';b.className='pg-option';b.dataset.position=target;
-    if(q?p.id===walk[active].id:row.id===room.id)b.setAttribute('aria-current','true');
+    if(q?p.id===walk[active].id:wings?entry===tour.room:row.id===room.id)b.setAttribute('aria-current','true');
     const img=document.createElement('img');
-    img.alt='';img.loading='lazy';img.src='../assets/portraits/2026-10/'+p.id+'-120.webp';
+    img.alt='';img.loading='lazy';img.src=q?'../assets/portraits/2026-10/'+p.id+'-120.webp':'./room/halls/'+(wings?entry.code:numbers(row.index+1)+'A')+'.webp';
+    if(!q)b.classList.add('pg-venue');
     const label=document.createElement('span'),head=document.createElement('strong'),sub=document.createElement('small');
     const num=document.createElement('i');
-    if(!q){num.textContent=numbers(row.index+1);head.append(num)}
-    head.append(document.createTextNode(q?p.ko:row.ko));
-    sub.textContent=q?p.en:row.range+'  /  '+row.people.length+'점';
+    if(!q){num.textContent=wings?entry.code:numbers(row.index+1);head.append(num)}
+    head.append(document.createTextNode(q?p.ko:wings?entry.form.name:row.ko));
+    sub.textContent=q?p.en:wings?row.ko+'  /  '+entry.members.length+'점':styles[row.index][0]+'  /  '+row.people.length+'점';
+    if(!q)b.title=row.range+'   '+styles[row.index][0];
     label.append(head,sub);b.append(img,label);frag.append(b)
   }
-  body.replaceChildren(frag);body.scrollTop=0
+  body.replaceChildren(frag);body.scrollTop=0;
+  if(wings)body.querySelector('[aria-current]')?.scrollIntoView({block:'nearest',behavior:'instant'})
 }
 function choose(btn){
   if(!btn)return;
@@ -270,8 +294,9 @@ function walking(id,code){
   if(!tour)tour=new Promenade({
     hall,stage,eras:rooms,visible:()=>visible,reduced,
     onRoom:place=>{
-      room=place.row;active=positions.get(place.members[0].id);hall.dataset.roomId=room.id;
+      room=place.row;active=positions.get(place.members[0].id);theme(room);
       text('room-num','GALLERY '+place.code);text('era',room.ko);
+      get('room-num').dataset.title=place.code+'　'+styles[room.index][0];
       get('rooms').setAttribute('aria-label',room.ko+' 전시실 변경')
     },
     onFind:()=>showDirectory(true),
@@ -287,7 +312,7 @@ function walking(id,code){
 document.getElementById('mw-enter').onclick=()=>{
   walking(walk[active].id);tour.writeLink(walk[active]);stage.focus({preventScroll:true})
 };
-if(params.has('walk')||(!params.has('portrait')&&!viewer.open&&!params.has('menu')&&!params.has('view')&&!location.hash)){
+if(startWalking){
   const code=params.get('walk')||(params.has('era')?numbers(room.index+1)+'A':null);
   walking(params.get('portrait'),code)
 }
