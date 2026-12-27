@@ -1,0 +1,213 @@
+{
+  "id": "nontransitive-dice",
+  "title": "비추이적 주사위",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "624605a7df67fe434a0916f981a343b4f6b6cd44e18ce00b4279596474cfda3d",
+  "reviewed_content_sha256": "b3892f753e759fafca0bdda47423bac1ae94fa3c5689b59d91298e1f25f9afe8",
+  "sample_rate": 44100,
+  "duration": 63.59303854875284,
+  "source_duration": 72.933878,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 5.7280045351473925,
+      "start_sample": 11025,
+      "end_sample": 252605,
+      "spoken_text": "주사위 에이가 비를 더 자주 이기고, 비가 씨를 더 자주 이겨요.",
+      "text": "에이는 비를, 비는 씨를 더 자주 이깁니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 7.129
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 5.948004535147392,
+      "end": 9.268866213151927,
+      "start_sample": 262307,
+      "end_sample": 408757,
+      "spoken_text": "그렇다면 에이가 씨도 더 자주 이길까요?",
+      "text": "그러면 에이가 씨도 더 자주 이길까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 7.379,
+      "source_end": 11.383
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 9.488866213151928,
+      "end": 15.260385487528344,
+      "start_sample": 418459,
+      "end_sample": 672983,
+      "spoken_text": "큰 수가 이기는 규칙에서도, 가위바위보처럼 승패가 돌고 돌 수 있을까요?",
+      "text": "숫자가 큰 쪽이 이겨도 가위바위보 같은 순환이 가능할까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 11.633,
+      "source_end": 19.595
+    },
+    {
+      "cue_index": 4,
+      "phase": "thinking",
+      "start": 15.480385487528345,
+      "end": 20.480385487528345,
+      "start_sample": 682685,
+      "end_sample": 903185,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 19.845,
+      "source_end": 24.845
+    },
+    {
+      "cue_index": 5,
+      "phase": "explanation",
+      "start": 20.480385487528345,
+      "end": 25.80374149659864,
+      "start_sample": 903185,
+      "end_sample": 1137945,
+      "spoken_text": "세 주사위는 공정하고, 세 종류의 숫자가 두 면씩 적혀 있어요.",
+      "text": "각 주사위는 공정하며 같은 값이 두 면씩 있습니다.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 24.845,
+      "source_end": 30.616
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 26.08374149659864,
+      "end": 30.677573696145124,
+      "start_sample": 1150293,
+      "end_sample": 1352881,
+      "spoken_text": "독립적으로 굴리면, 같은 확률인 값의 쌍이 아홉 개예요.",
+      "text": "두 주사위를 독립적으로 굴리면 등확률 값 쌍이 9개입니다.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 30.866,
+      "source_end": 36.433
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 30.957573696145126,
+      "end": 37.06185941043084,
+      "start_sample": 1365229,
+      "end_sample": 1634428,
+      "spoken_text": "에이가 비를 이기는 쌍은 다섯 개, 비가 씨를 이기는 쌍도 다섯 개예요.",
+      "text": "에이 대 비, 비 대 씨의 승리 쌍은 각각 9개 중 5개입니다.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 36.683,
+      "source_end": 44.141
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 37.341859410430835,
+      "end": 41.86224489795919,
+      "start_sample": 1646776,
+      "end_sample": 1846125,
+      "spoken_text": "그런데 씨도 에이를 아홉 쌍 중 다섯 쌍에서 이겨요.",
+      "text": "씨도 에이를 9개 중 5개의 쌍에서 이깁니다.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 44.391,
+      "source_end": 49.135
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 42.14224489795918,
+      "end": 48.46575963718821,
+      "start_sample": 1858473,
+      "end_sample": 2137340,
+      "spoken_text": "세 주사위의 평균은 모두 오예요. 그래도 대결 승률은 상대에 따라 순환하지요.",
+      "text": "평균은 모두 5이지만 대결 승률은 순환합니다.",
+      "formula_keys": [
+        "result",
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 49.385,
+      "source_end": 56.383
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 48.74575963718821,
+      "end": 54.584648526077096,
+      "start_sample": 2149688,
+      "end_sample": 2407183,
+      "spoken_text": "더 자주 이긴다는 관계는 숫자의 크기처럼 차례대로 이어지지 않을 수 있어요.",
+      "text": "확률적 우세에는 추이성이 보장되지 않습니다.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 56.633,
+      "source_end": 63.029
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 54.8646485260771,
+      "end": 62.94303854875283,
+      "start_sample": 2419531,
+      "end_sample": 2775788,
+      "spoken_text": "두 주사위를 골라, 가로세로 세 칸씩 승패표를 만들어 보세요. 구 분의 오를 직접 확인할 수 있어요.",
+      "text": "3×3 승패표에서 승리하는 5칸을 직접 확인하세요.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 63.279,
+      "source_end": 72.134
+    }
+  ],
+  "thinkingStart": 15.480385487528345,
+  "thinkingEnd": 20.480385487528345,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.55:measured_TP=-6.76:measured_LRA=3.90:measured_thresh=-37.08:offset=-0.04",
+    "initial": {
+      "input_i": "-26.55",
+      "input_tp": "-6.76",
+      "input_lra": "3.90",
+      "input_thresh": "-37.08",
+      "output_i": "-19.96",
+      "output_tp": "-2.00",
+      "output_lra": "3.70",
+      "output_thresh": "-30.57",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.04"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "dc00194fc708e2dca35d4690e82b65b4e37e3b05abaf4e22b3488e79d896c548",
+  "mp3_sha256": "be019323dec8d7e671fcea4c581dcd568aa4f30d21fa597c37bc7c9521fd75fa",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 8.509446578013012,
+  "listening_review": false,
+  "asr_review": false
+}

@@ -1,0 +1,222 @@
+{
+  "id": "simpson",
+  "title": "심프슨의 역설",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "e572a841901a1eb58c10908909429d652881379cb3bf59ac79d60567be576d32",
+  "reviewed_content_sha256": "4854cd202149c7bfaff6942faf43548cdc6d632b1d2f3ef8836cdbfce5955656",
+  "sample_rate": 44100,
+  "duration": 66.50353741496599,
+  "source_duration": 74.03102,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 5.974308390022676,
+      "start_sample": 11025,
+      "end_sample": 263467,
+      "spoken_text": "방법 비가 쉬운 과제에서도, 어려운 과제에서도 에이보다 성공률이 높아요.",
+      "text": "방법 비가 쉬운 과제에서도, 어려운 과제에서도 에이보다 성공률이 높아요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 8.082
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 6.194308390022676,
+      "end": 10.161746031746032,
+      "start_sample": 273169,
+      "end_sample": 448133,
+      "spoken_text": "그런데 모두 합치면, 에이가 더 높아질 수 있을까요?",
+      "text": "그런데 모두 합치면, 에이가 더 높아질 수 있을까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 8.332,
+      "source_end": 13.222
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 10.381746031746031,
+      "end": 14.019342403628118,
+      "start_sample": 457835,
+      "end_sample": 618253,
+      "spoken_text": "계산이 틀린 걸까요? 어떤 정보가 빠진 걸까요?",
+      "text": "계산이 틀린 걸까요? 어떤 정보가 빠진 걸까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 13.472,
+      "source_end": 18.497
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 14.239342403628118,
+      "end": 16.55328798185941,
+      "start_sample": 627955,
+      "end_sample": 730000,
+      "spoken_text": "잠깐 표를 살펴보세요.",
+      "text": "잠깐 표를 살펴보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 18.747,
+      "source_end": 21.437
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 16.77328798185941,
+      "end": 21.77328798185941,
+      "start_sample": 739702,
+      "end_sample": 960202,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 21.687,
+      "source_end": 26.687
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 21.77328798185941,
+      "end": 27.713174603174604,
+      "start_sample": 960202,
+      "end_sample": 1222151,
+      "spoken_text": "전체 성공률은 두 집단의 성공률을 단순히 반씩 섞은 값이 아니에요.",
+      "text": "전체 성공률은 두 집단의 성공률을 단순히 반씩 섞은 값이 아니에요.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 26.687,
+      "source_end": 33.688
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 27.9931746031746,
+      "end": 33.84195011337869,
+      "start_sample": 1234499,
+      "end_sample": 1492430,
+      "spoken_text": "쉬운 과제와 어려운 과제를 각각 몇 개 맡았는지, 그 비율이 중요해요.",
+      "text": "쉬운 과제와 어려운 과제를 각각 몇 개 맡았는지, 그 비율이 중요해요.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 33.938,
+      "source_end": 41.042
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 34.12195011337869,
+      "end": 44.20478458049887,
+      "start_sample": 1504778,
+      "end_sample": 1949431,
+      "spoken_text": "가상 자료에서 에이는 쉬운 과제가 대부분이에요. 각각의 성공률이 낮아도, 전체에서는 팔십삼 퍼센트로 더 높죠.",
+      "text": "가상 자료에서 에이는 쉬운 과제가 대부분이에요. 각각의 성공률이 낮아도, 전체에서는 팔십삼 퍼센트로 더 높죠.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 41.292,
+      "source_end": 50.625
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 44.48478458049887,
+      "end": 48.84428571428571,
+      "start_sample": 1961779,
+      "end_sample": 2154033,
+      "spoken_text": "두 방법의 구성비를 같게 맞추면, 비가 더 높아요.",
+      "text": "두 방법의 구성비를 같게 맞추면, 비가 더 높아요.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 50.875,
+      "source_end": 54.992
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 49.12428571428571,
+      "end": 54.269297052154194,
+      "start_sample": 2166381,
+      "end_sample": 2393276,
+      "spoken_text": "그렇다고 집단을 무조건 나눠야 실제 원인을 알 수 있는 건 아니에요.",
+      "text": "그렇다고 집단을 무조건 나눠야 실제 원인을 알 수 있는 건 아니에요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 55.242,
+      "source_end": 61.952
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 54.549297052154195,
+      "end": 58.501451247165534,
+      "start_sample": 2405624,
+      "end_sample": 2579914,
+      "spoken_text": "난이도가 원인인지, 결과인지도 살펴야 해요.",
+      "text": "난이도가 원인인지, 결과인지도 살펴야 해요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 62.202,
+      "source_end": 66.039
+    },
+    {
+      "cue_index": 12,
+      "phase": "closing",
+      "start": 58.781451247165535,
+      "end": 65.85353741496598,
+      "start_sample": 2592262,
+      "end_sample": 2904141,
+      "spoken_text": "비율을 비교할 때는 성공한 수와 함께, 전체 수와 집단의 구성도 확인해 보세요.",
+      "text": "비율을 비교할 때는 성공한 수와 함께, 전체 수와 집단의 구성도 확인해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 66.289,
+      "source_end": 73.245
+    }
+  ],
+  "thinkingStart": 16.77328798185941,
+  "thinkingEnd": 21.77328798185941,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.30:measured_TP=-6.36:measured_LRA=4.20:measured_thresh=-36.93:offset=0.55",
+    "initial": {
+      "input_i": "-26.30",
+      "input_tp": "-6.36",
+      "input_lra": "4.20",
+      "input_thresh": "-36.93",
+      "output_i": "-20.55",
+      "output_tp": "-2.00",
+      "output_lra": "3.70",
+      "output_thresh": "-31.18",
+      "normalization_type": "dynamic",
+      "target_offset": "0.55"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "7dbe23aceef3248593b669a4d678f53cf7140ef89e34136e7318ce8c972b9115",
+  "mp3_sha256": "df1928d5333615206cccea5a0d90ee92ce4967f249917d368163a706dab16cf3",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 6.644000453990884,
+  "listening_review": false,
+  "asr_review": false
+}

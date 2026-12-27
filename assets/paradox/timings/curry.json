@@ -1,0 +1,252 @@
+{
+  "id": "curry",
+  "title": "커리의 역설",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "5d0d329cf24e446a0908da6f4b82e2ec9e721c5dc3905a6f0b8d0edd5061d50d",
+  "reviewed_content_sha256": "3959f53255c149acefb9d8799729b8e671a3fba53f2f8436617b6a396a3d0974",
+  "sample_rate": 44100,
+  "duration": 66.25641723356009,
+  "source_duration": 71.967347,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 2.734263038548753,
+      "start_sample": 11025,
+      "end_sample": 120581,
+      "spoken_text": "어떤 문장이 이렇게 말해요.",
+      "text": "어떤 문장이 이렇게 말해요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 3.206
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 2.9542630385487527,
+      "end": 6.509138321995465,
+      "start_sample": 130283,
+      "end_sample": 287053,
+      "spoken_text": "이 문장이 참이면, 이 더하기 이는 오이다.",
+      "text": "이 문장이 참이면, 이 더하기 이는 오이다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 3.456,
+      "source_end": 7.436
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 6.729138321995465,
+      "end": 10.583492063492063,
+      "start_sample": 296755,
+      "end_sample": 466732,
+      "spoken_text": "거짓이란 말도 없는데, 이상한 결론이 나올까요?",
+      "text": "거짓이란 말도 없는데, 이상한 결론이 나올까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 7.686,
+      "source_end": 12.461
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 10.803492063492063,
+      "end": 14.10390022675737,
+      "start_sample": 476434,
+      "end_sample": 621982,
+      "spoken_text": "이 문장이 참이라고 잠깐 가정해 보세요.",
+      "text": "이 문장이 참이라고 잠깐 가정해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 12.711,
+      "source_end": 16.739
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 14.32390022675737,
+      "end": 19.32390022675737,
+      "start_sample": 631684,
+      "end_sample": 852184,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 16.989,
+      "source_end": 21.989
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 19.32390022675737,
+      "end": 23.319773242630387,
+      "start_sample": 852184,
+      "end_sample": 1028402,
+      "spoken_text": "이 문장을 씨, 마지막 결론을 큐라고 할게요.",
+      "text": "이 문장을 씨, 마지막 결론을 큐라고 할게요.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 21.989,
+      "source_end": 25.987
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 23.599773242630384,
+      "end": 30.254104308390023,
+      "start_sample": 1040750,
+      "end_sample": 1334206,
+      "spoken_text": "참의 규칙을 제한 없이 쓰면, 씨와 씨이면 큐를 서로 바꿔 쓸 수 있다고 해요.",
+      "text": "참의 규칙을 제한 없이 쓰면, 씨와 씨이면 큐를 서로 바꿔 쓸 수 있다고 해요.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 26.237,
+      "source_end": 32.592
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 30.534104308390024,
+      "end": 35.359478458049885,
+      "start_sample": 1346554,
+      "end_sample": 1559353,
+      "spoken_text": "씨를 가정하면, 씨이면 큐도 얻어요. 그래서 큐가 나오죠.",
+      "text": "씨를 가정하면, 씨이면 큐도 얻어요. 그래서 큐가 나오죠.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 32.842,
+      "source_end": 37.563
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 35.63947845804989,
+      "end": 38.85233560090703,
+      "start_sample": 1571701,
+      "end_sample": 1713388,
+      "spoken_text": "가정을 풀면, 씨이면 큐를 얻어요.",
+      "text": "가정을 풀면, 씨이면 큐를 얻어요.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 37.813,
+      "source_end": 41.558
+    },
+    {
+      "cue_index": 10,
+      "phase": "explanation",
+      "start": 39.13233560090703,
+      "end": 46.10371882086168,
+      "start_sample": 1725736,
+      "end_sample": 2033174,
+      "spoken_text": "그런데 이 조건문은 씨와 같다고 했죠. 따라서 씨도 얻고, 다시 큐를 얻어요.",
+      "text": "그런데 이 조건문은 씨와 같다고 했죠. 따라서 씨도 얻고, 다시 큐를 얻어요.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 41.808,
+      "source_end": 48.939
+    },
+    {
+      "cue_index": 11,
+      "phase": "explanation",
+      "start": 46.38371882086168,
+      "end": 49.66541950113378,
+      "start_sample": 2045522,
+      "end_sample": 2190245,
+      "spoken_text": "이렇게 아무 결론이나 얻는 게 문제예요.",
+      "text": "이렇게 아무 결론이나 얻는 게 문제예요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 49.189,
+      "source_end": 53.236
+    },
+    {
+      "cue_index": 12,
+      "phase": "closing",
+      "start": 49.945419501133784,
+      "end": 53.60258503401361,
+      "start_sample": 2202593,
+      "end_sample": 2363874,
+      "spoken_text": "보통의 조건문이 모두 틀렸다는 뜻은 아니에요.",
+      "text": "보통의 조건문이 모두 틀렸다는 뜻은 아니에요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 53.486,
+      "source_end": 57.828
+    },
+    {
+      "cue_index": 13,
+      "phase": "closing",
+      "start": 53.88258503401361,
+      "end": 60.765192743764175,
+      "start_sample": 2376222,
+      "end_sample": 2679745,
+      "spoken_text": "자기 지시와 참의 규칙, 조건부 추론을 어디까지 함께 허용했는지 살펴봐야 해요.",
+      "text": "자기 지시와 참의 규칙, 조건부 추론을 어디까지 함께 허용했는지 살펴봐야 해요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 58.078,
+      "source_end": 66.072
+    },
+    {
+      "cue_index": 14,
+      "phase": "closing",
+      "start": 61.045192743764176,
+      "end": 65.6064172335601,
+      "start_sample": 2692093,
+      "end_sample": 2893243,
+      "spoken_text": "거짓이라는 말만 금지해서는, 이 문제를 막지 못해요.",
+      "text": "거짓이라는 말만 금지해서는, 이 문제를 막지 못해요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 66.322,
+      "source_end": 71.179
+    }
+  ],
+  "thinkingStart": 14.32390022675737,
+  "thinkingEnd": 19.32390022675737,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.61:measured_TP=-6.98:measured_LRA=4.60:measured_thresh=-37.33:offset=-0.15",
+    "initial": {
+      "input_i": "-26.61",
+      "input_tp": "-6.98",
+      "input_lra": "4.60",
+      "input_thresh": "-37.33",
+      "output_i": "-19.85",
+      "output_tp": "-2.00",
+      "output_lra": "3.80",
+      "output_thresh": "-30.56",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.15"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "603964cbc9322d709f1dce716f1eb3034d0a15463b1514749e9c0830adc816df",
+  "mp3_sha256": "f0949a8d37835e2c812920d7b399290c4e4d386e66c4469bedd3f2bb643bbd6d",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 8.172630831992137,
+  "listening_review": false,
+  "asr_review": false
+}

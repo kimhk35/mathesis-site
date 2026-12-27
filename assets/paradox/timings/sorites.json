@@ -1,0 +1,192 @@
+{
+  "id": "sorites",
+  "title": "모래더미 역설",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "685567bb4ef2576ea994657c1167a7c4e9a19d564aecfa3b822df69d8a763b92",
+  "reviewed_content_sha256": "e6b45631571cf34b3eb0215a6dc38451f76782a5012b28d9d1a2377e8f6fb472",
+  "sample_rate": 44100,
+  "duration": 64.51777777777778,
+  "source_duration": 73.717551,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 3.1405895691609977,
+      "start_sample": 11025,
+      "end_sample": 138500,
+      "spoken_text": "모래 백만 알은 더미라고 해 볼게요.",
+      "text": "모래 백만 알은 더미라고 해 볼게요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 3.757
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 3.360589569160998,
+      "end": 6.2359410430839,
+      "start_sample": 148202,
+      "end_sample": 275005,
+      "spoken_text": "한 알을 빼도, 여전히 더미 같죠.",
+      "text": "한 알을 빼도, 여전히 더미 같죠.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 4.007,
+      "source_end": 7.189
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 6.4559410430839,
+      "end": 10.503038548752835,
+      "start_sample": 284707,
+      "end_sample": 463184,
+      "spoken_text": "계속 한 알씩 빼면, 한 알이나 영 알도 더미일까요?",
+      "text": "계속 한 알씩 빼면, 한 알이나 영 알도 더미일까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 7.439,
+      "source_end": 13.437
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 10.723038548752834,
+      "end": 14.151678004535148,
+      "start_sample": 472886,
+      "end_sample": 624089,
+      "spoken_text": "작은 차이를 무시하는 규칙을 생각해 보세요.",
+      "text": "작은 차이를 무시하는 규칙을 생각해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 13.687,
+      "source_end": 17.702
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 14.371678004535147,
+      "end": 19.37167800453515,
+      "start_sample": 633791,
+      "end_sample": 854291,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 17.952,
+      "source_end": 22.952
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 19.37167800453515,
+      "end": 28.97315192743764,
+      "start_sample": 854291,
+      "end_sample": 1277716,
+      "spoken_text": "처음은 더미이고, 어느 단계에서든 한 알을 빼도 더미라고 해 봐요. 그 규칙을 끝까지 반복하면 영 알도 더미가 돼요.",
+      "text": "처음은 더미이고, 어느 단계에서든 한 알을 빼도 더미라고 해 봐요. 그 규칙을 끝까지 반복하면 영 알도 더미가 돼요.",
+      "formula_keys": [
+        "main",
+        "step1",
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 22.952,
+      "source_end": 34.55
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 29.253151927437642,
+      "end": 35.47621315192744,
+      "start_sample": 1290064,
+      "end_sample": 1564501,
+      "spoken_text": "영 알은 더미가 아니라는 판단과, 모든 단계에 적용한 규칙이 충돌하죠.",
+      "text": "영 알은 더미가 아니라는 판단과, 모든 단계에 적용한 규칙이 충돌하죠.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 34.8,
+      "source_end": 41.41
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 35.75621315192744,
+      "end": 45.56700680272109,
+      "start_sample": 1576849,
+      "end_sample": 2009505,
+      "spoken_text": "정확한 경계가 있지만 모른다는 입장도 있어요. 경계 사례의 진릿값을 다르게 보거나, 맥락을 강조하는 접근도 있죠.",
+      "text": "정확한 경계가 있지만 모른다는 입장도 있어요. 경계 사례의 진릿값을 다르게 보거나, 맥락을 강조하는 접근도 있죠.",
+      "formula_keys": [],
+      "synthesis_speed": 1.0,
+      "source_start": 41.66,
+      "source_end": 53.561
+    },
+    {
+      "cue_index": 9,
+      "phase": "closing",
+      "start": 45.84700680272109,
+      "end": 54.087278911564624,
+      "start_sample": 2021853,
+      "end_sample": 2385249,
+      "spoken_text": "연습 삼아 백 알 이상만 더미라고 정하면 어떨까요? 백 알에서 아흔아홉 알로 갈 때는 규칙이 깨져요.",
+      "text": "연습 삼아 백 알 이상만 더미라고 정하면 어떨까요? 백 알에서 아흔아홉 알로 갈 때는 규칙이 깨져요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 53.811,
+      "source_end": 62.297
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 54.367278911564625,
+      "end": 63.867777777777775,
+      "start_sample": 2397597,
+      "end_sample": 2816569,
+      "spoken_text": "이렇게 정한 계산 규칙과, 일상어의 모호함은 구별해야 해요. 작은 차이를 어디까지 무시할 수 있을지 생각해 보세요.",
+      "text": "이렇게 정한 계산 규칙과, 일상어의 모호함은 구별해야 해요. 작은 차이를 어디까지 무시할 수 있을지 생각해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 62.547,
+      "source_end": 72.92
+    }
+  ],
+  "thinkingStart": 14.371678004535147,
+  "thinkingEnd": 19.37167800453515,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.56:measured_TP=-6.87:measured_LRA=4.10:measured_thresh=-37.12:offset=-0.05",
+    "initial": {
+      "input_i": "-26.56",
+      "input_tp": "-6.87",
+      "input_lra": "4.10",
+      "input_thresh": "-37.12",
+      "output_i": "-19.95",
+      "output_tp": "-2.00",
+      "output_lra": "3.80",
+      "output_thresh": "-30.59",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.05"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "9bc1bf697e50e6e557be5036ec0dc01b77e7a47568f77271a0aa3a635eb5d455",
+  "mp3_sha256": "a5c5db557eddedbf510df406c36908c74220599182791f8a5244b95171c384a8",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 7.210203696988174,
+  "listening_review": false,
+  "asr_review": false
+}

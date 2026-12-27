@@ -1,0 +1,222 @@
+{
+  "id": "birthday",
+  "title": "생일 문제",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "9cc52a17d0f497234a0d9a1287fcb255d86329070ba3ae91539112ad56c9cc35",
+  "reviewed_content_sha256": "26c4a2c9ea5fa4b94968371d61fbab322b871f6e0f713ec69b8890b68db201c3",
+  "sample_rate": 44100,
+  "duration": 67.1920634920635,
+  "source_duration": 74.919184,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 5.306916099773242,
+      "start_sample": 11025,
+      "end_sample": 234035,
+      "spoken_text": "스물세 명이면, 생일이 같은 두 사람이 있을 확률이 절반을 넘어요.",
+      "text": "스물세 명이면, 생일이 같은 두 사람이 있을 확률이 절반을 넘어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 7.075
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 5.526916099773243,
+      "end": 9.025759637188209,
+      "start_sample": 243737,
+      "end_sample": 398036,
+      "spoken_text": "일 년은 삼백육십오 일인데, 왜 그럴까요?",
+      "text": "일 년은 삼백육십오 일인데, 왜 그럴까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 7.325,
+      "source_end": 11.35
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 9.24575963718821,
+      "end": 16.127278911564627,
+      "start_sample": 407738,
+      "end_sample": 711213,
+      "spoken_text": "내 생일과 같은 사람을 찾을 때와, 누구든 같은 두 사람을 찾을 때를 구별해 보세요.",
+      "text": "내 생일과 같은 사람을 찾을 때와, 누구든 같은 두 사람을 찾을 때를 구별해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 11.6,
+      "source_end": 19.513
+    },
+    {
+      "cue_index": 4,
+      "phase": "thinking",
+      "start": 16.347278911564626,
+      "end": 21.347278911564626,
+      "start_sample": 720915,
+      "end_sample": 941415,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 19.763,
+      "source_end": 24.763
+    },
+    {
+      "cue_index": 5,
+      "phase": "explanation",
+      "start": 21.347278911564626,
+      "end": 26.54229024943311,
+      "start_sample": 941415,
+      "end_sample": 1170515,
+      "spoken_text": "스물세 명에게서 만들 수 있는 두 사람의 짝은 이백오십삼 개예요.",
+      "text": "스물세 명에게서 만들 수 있는 두 사람의 짝은 이백오십삼 개예요.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 24.763,
+      "source_end": 29.413
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 26.822290249433106,
+      "end": 30.8481179138322,
+      "start_sample": 1182863,
+      "end_sample": 1360402,
+      "spoken_text": "먼저, 모두의 생일이 다를 확률을 구해 볼게요.",
+      "text": "먼저, 모두의 생일이 다를 확률을 구해 볼게요.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 29.663,
+      "source_end": 34.138
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 31.1281179138322,
+      "end": 37.05308390022676,
+      "start_sample": 1372750,
+      "end_sample": 1634041,
+      "spoken_text": "둘째는 첫째의 생일을 피해야 해요. 셋째는 앞선 두 생일을 피해야 하죠.",
+      "text": "둘째는 첫째의 생일을 피해야 해요. 셋째는 앞선 두 생일을 피해야 하죠.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 34.388,
+      "source_end": 41.737
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 37.333083900226754,
+      "end": 42.478911564625854,
+      "start_sample": 1646389,
+      "end_sample": 1873320,
+      "spoken_text": "이 확률들을 곱해서 일에서 빼요. 약 오십 점 칠삼 퍼센트예요.",
+      "text": "이 확률들을 곱해서 일에서 빼요. 약 오십 점 칠삼 퍼센트예요.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 41.987,
+      "source_end": 48.292
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 42.75891156462585,
+      "end": 50.69482993197279,
+      "start_sample": 1885668,
+      "end_sample": 2235642,
+      "spoken_text": "내 생일과 나머지 스물두 명 중 누군가의 생일이 같을 확률은, 약 오 점 팔육 퍼센트예요.",
+      "text": "내 생일과 나머지 스물두 명 중 누군가의 생일이 같을 확률은, 약 오 점 팔육 퍼센트예요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 48.542,
+      "source_end": 57.412
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 50.97482993197279,
+      "end": 57.00233560090703,
+      "start_sample": 2247990,
+      "end_sample": 2513803,
+      "spoken_text": "윤일은 빼고, 날짜마다 같은 확률이며 사람마다 독립이라고 가정했어요.",
+      "text": "윤일은 빼고, 날짜마다 같은 확률이며 사람마다 독립이라고 가정했어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 57.662,
+      "source_end": 64.03
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 57.28233560090703,
+      "end": 61.47120181405896,
+      "start_sample": 2526151,
+      "end_sample": 2710880,
+      "spoken_text": "난수로 생일을 만들어, 직접 실험해 봐도 좋아요.",
+      "text": "난수로 생일을 만들어, 직접 실험해 봐도 좋아요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 64.28,
+      "source_end": 68.961
+    },
+    {
+      "cue_index": 12,
+      "phase": "closing",
+      "start": 61.75120181405896,
+      "end": 66.54206349206349,
+      "start_sample": 2723228,
+      "end_sample": 2934505,
+      "spoken_text": "계산하기 전에, 무엇이 같아야 하는지 먼저 정해 보세요.",
+      "text": "계산하기 전에, 무엇이 같아야 하는지 먼저 정해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 69.211,
+      "source_end": 74.142
+    }
+  ],
+  "thinkingStart": 16.347278911564626,
+  "thinkingEnd": 21.347278911564626,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.09:measured_TP=-6.43:measured_LRA=3.10:measured_thresh=-36.68:offset=0.06",
+    "initial": {
+      "input_i": "-26.09",
+      "input_tp": "-6.43",
+      "input_lra": "3.10",
+      "input_thresh": "-36.68",
+      "output_i": "-20.06",
+      "output_tp": "-2.00",
+      "output_lra": "3.10",
+      "output_thresh": "-30.67",
+      "normalization_type": "dynamic",
+      "target_offset": "0.06"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "b2431b7f3a76f74d249f65225465f01996312ad624bd206f2db19aa5afe0c1bc",
+  "mp3_sha256": "e603b9b16b3bce6ecadc9f4effbc2941bd3e49812a1de93e904dd06e642f94d7",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 6.58874644098978,
+  "listening_review": false,
+  "asr_review": false
+}

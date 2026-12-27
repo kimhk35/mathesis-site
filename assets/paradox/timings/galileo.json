@@ -1,0 +1,225 @@
+{
+  "id": "galileo",
+  "title": "갈릴레오의 무한",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "c1a050afeb6fa1f4a3209a8b7570f4056c529dd73912ff37e55bc944e14766c5",
+  "reviewed_content_sha256": "2b68e577f435bff4ac2da489b9da9c535b37595f3de5a7d76f584e51473d2904",
+  "sample_rate": 44100,
+  "duration": 66.02965986394558,
+  "source_duration": 76.016327,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 8.72562358276644,
+      "start_sample": 11025,
+      "end_sample": 384800,
+      "spoken_text": "자연수는 일, 이, 삼으로 이어져요. 제곱수는 일, 사, 구처럼, 같은 수를 두 번 곱한 수예요.",
+      "text": "자연수는 일, 이, 삼으로 이어져요. 제곱수는 일, 사, 구처럼, 같은 수를 두 번 곱한 수예요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 10.461
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 8.94562358276644,
+      "end": 14.789637188208618,
+      "start_sample": 394502,
+      "end_sample": 652223,
+      "spoken_text": "제곱수는 자연수의 일부인데, 모든 자연수와 하나씩 짝지을 수 있어요.",
+      "text": "제곱수는 자연수의 일부인데, 모든 자연수와 하나씩 짝지을 수 있어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 10.711,
+      "source_end": 17.708
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 15.009637188208616,
+      "end": 17.376077097505668,
+      "start_sample": 661925,
+      "end_sample": 766285,
+      "spoken_text": "그럼 어느 쪽이 더 많을까요?",
+      "text": "그럼 어느 쪽이 더 많을까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 17.958,
+      "source_end": 21.08
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 17.59607709750567,
+      "end": 20.19827664399093,
+      "start_sample": 775987,
+      "end_sample": 890744,
+      "spoken_text": "어떤 기준인지 생각해 보세요.",
+      "text": "어떤 기준인지 생각해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 21.33,
+      "source_end": 24.267
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 20.41827664399093,
+      "end": 25.41827664399093,
+      "start_sample": 900446,
+      "end_sample": 1120946,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 24.517,
+      "source_end": 29.517
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 25.41827664399093,
+      "end": 31.642290249433106,
+      "start_sample": 1120946,
+      "end_sample": 1395425,
+      "spoken_text": "자연수마다 그 수의 제곱을 짝지어요. 양쪽 모두 짝 없이 남는 수가 없죠.",
+      "text": "자연수마다 그 수의 제곱을 짝지어요. 양쪽 모두 짝 없이 남는 수가 없죠.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 29.517,
+      "source_end": 35.716
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 31.922290249433107,
+      "end": 37.36571428571428,
+      "start_sample": 1407773,
+      "end_sample": 1647828,
+      "spoken_text": "현대 집합론에서는 두 집합의 크기, 즉 기수가 같다고 해요.",
+      "text": "현대 집합론에서는 두 집합의 크기, 즉 기수가 같다고 해요.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 35.966,
+      "source_end": 40.707
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 37.645714285714284,
+      "end": 42.343378684807256,
+      "start_sample": 1660176,
+      "end_sample": 1867343,
+      "spoken_text": "그런데 백까지는 제곱수가 열 개, 만까지는 백 개예요.",
+      "text": "그런데 백까지는 제곱수가 열 개, 만까지는 백 개예요.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 40.957,
+      "source_end": 46.729
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 42.62337868480726,
+      "end": 46.38095238095238,
+      "start_sample": 1879691,
+      "end_sample": 2045400,
+      "spoken_text": "앞부분에서 차지하는 비율은 영에 가까워져요.",
+      "text": "앞부분에서 차지하는 비율은 영에 가까워져요.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 46.979,
+      "source_end": 51.469
+    },
+    {
+      "cue_index": 10,
+      "phase": "explanation",
+      "start": 46.66095238095238,
+      "end": 52.78759637188209,
+      "start_sample": 2057748,
+      "end_sample": 2327933,
+      "spoken_text": "모두를 짝짓는 기준과, 앞부분의 비율을 보는 기준은 서로 다른 질문이에요.",
+      "text": "모두를 짝짓는 기준과, 앞부분의 비율을 보는 기준은 서로 다른 질문이에요.",
+      "formula_keys": [
+        "main",
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 51.719,
+      "source_end": 59.395
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 53.06759637188209,
+      "end": 56.85873015873016,
+      "start_sample": 2340281,
+      "end_sample": 2507470,
+      "spoken_text": "비율이 영으로 가도, 제곱수는 무한히 많아요.",
+      "text": "비율이 영으로 가도, 제곱수는 무한히 많아요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 59.645,
+      "source_end": 63.605
+    },
+    {
+      "cue_index": 12,
+      "phase": "closing",
+      "start": 57.13873015873016,
+      "end": 65.37965986394558,
+      "start_sample": 2519818,
+      "end_sample": 2883243,
+      "spoken_text": "짝수와 제곱수도 모두 자연수와 짝지을 수 있어요. 앞부분에서 차지하는 비율은 어떨지 비교해 보세요.",
+      "text": "짝수와 제곱수도 모두 자연수와 짝지을 수 있어요. 앞부분에서 차지하는 비율은 어떨지 비교해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 63.855,
+      "source_end": 75.233
+    }
+  ],
+  "thinkingStart": 20.41827664399093,
+  "thinkingEnd": 25.41827664399093,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.76:measured_TP=-6.74:measured_LRA=2.90:measured_thresh=-37.22:offset=-0.15",
+    "initial": {
+      "input_i": "-26.76",
+      "input_tp": "-6.74",
+      "input_lra": "2.90",
+      "input_thresh": "-37.22",
+      "output_i": "-19.85",
+      "output_tp": "-2.00",
+      "output_lra": "2.70",
+      "output_thresh": "-30.36",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.15"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "0a8da9f6b68d23057fbbd22ae8d7e3b271da451660d4587b4194a643a63a3528",
+  "mp3_sha256": "2be223c805777f92c4d75f6ee4b475f310df96b84523eb09341a7fdfc0aaebb3",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 7.015140457006055,
+  "listening_review": false,
+  "asr_review": false
+}

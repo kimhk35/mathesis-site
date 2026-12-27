@@ -1,0 +1,208 @@
+{
+  "id": "gabriel-horn",
+  "title": "가브리엘의 나팔",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "31c2bfe060e861edcae3e03feb06558e7bff42a8149836c134773339534a417e",
+  "reviewed_content_sha256": "b3bdacaa67632b6a151b2f9ba0bc85467415d623923859119e03ecb52b5906eb",
+  "sample_rate": 44100,
+  "duration": 65.06156462585034,
+  "source_duration": 69.720816,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 8.215124716553287,
+      "start_sample": 11025,
+      "end_sample": 362287,
+      "spoken_text": "엑스가 일 이상일 때, 반지름을 엑스 분의 일로 잡아요. 이 모양을 엑스축 둘레로 돌리면 나팔이 돼요.",
+      "text": "엑스가 일 이상일 때, 반지름을 엑스 분의 일로 잡아요. 이 모양을 엑스축 둘레로 돌리면 나팔이 돼요.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 8.997
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 8.435124716553288,
+      "end": 13.486916099773243,
+      "start_sample": 371989,
+      "end_sample": 594773,
+      "spoken_text": "이 나팔은 부피가 유한한데도, 옆면 넓이가 무한할 수 있을까요?",
+      "text": "이 나팔은 부피가 유한한데도, 옆면 넓이가 무한할 수 있을까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 9.247,
+      "source_end": 15.04
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 13.706916099773242,
+      "end": 16.857142857142858,
+      "start_sample": 604475,
+      "end_sample": 743400,
+      "spoken_text": "무엇이 얼마나 줄어드는지 생각해 보세요.",
+      "text": "무엇이 얼마나 줄어드는지 생각해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 15.29,
+      "source_end": 18.893
+    },
+    {
+      "cue_index": 4,
+      "phase": "thinking",
+      "start": 17.077142857142857,
+      "end": 22.077142857142857,
+      "start_sample": 753102,
+      "end_sample": 973602,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 19.143,
+      "source_end": 24.143
+    },
+    {
+      "cue_index": 5,
+      "phase": "explanation",
+      "start": 22.077142857142857,
+      "end": 25.509251700680274,
+      "start_sample": 973602,
+      "end_sample": 1124958,
+      "spoken_text": "단면 넓이는 엑스 제곱 분의 파이예요.",
+      "text": "단면 넓이는 엑스 제곱 분의 파이예요.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 24.143,
+      "source_end": 28.061
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 25.78925170068027,
+      "end": 29.31968253968254,
+      "start_sample": 1137306,
+      "end_sample": 1292998,
+      "spoken_text": "이 단면을 적분하면, 부피는 파이가 돼요.",
+      "text": "이 단면을 적분하면, 부피는 파이가 돼요.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 28.311,
+      "source_end": 32.487
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 29.59968253968254,
+      "end": 37.54263038548753,
+      "start_sample": 1305346,
+      "end_sample": 1655630,
+      "spoken_text": "옆면 넓이를 구하는 적분은 달라요. 엑스 분의 이 파이를 적분한 값보다도 커서, 발산하죠.",
+      "text": "옆면 넓이를 구하는 적분은 달라요. 엑스 분의 이 파이를 적분한 값보다도 커서, 발산하죠.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 32.737,
+      "source_end": 40.616
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 37.82263038548753,
+      "end": 41.96546485260771,
+      "start_sample": 1667978,
+      "end_sample": 1850677,
+      "spoken_text": "부피와 표면적은 차원도, 줄어드는 속도도 달라요.",
+      "text": "부피와 표면적은 차원도, 줄어드는 속도도 달라요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 40.866,
+      "source_end": 45.68
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 42.24546485260771,
+      "end": 46.9459410430839,
+      "start_sample": 1863025,
+      "end_sample": 2070316,
+      "spoken_text": "하나가 유한하다고, 다른 하나도 유한해야 하는 건 아니에요.",
+      "text": "하나가 유한하다고, 다른 하나도 유한해야 하는 건 아니에요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.0,
+      "source_start": 45.93,
+      "source_end": 51.3
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 47.2259410430839,
+      "end": 56.322585034013606,
+      "start_sample": 2082664,
+      "end_sample": 2483826,
+      "spoken_text": "실제 페인트에는 두께가 있어요. 분자 크기도 있죠. 이상적인 무한 곡면을 실제 도색과 그대로 같게 볼 수는 없어요.",
+      "text": "실제 페인트에는 두께가 있어요. 분자 크기도 있죠. 이상적인 무한 곡면을 실제 도색과 그대로 같게 볼 수는 없어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 51.55,
+      "source_end": 60.799
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 56.60258503401361,
+      "end": 64.41156462585035,
+      "start_sample": 2496174,
+      "end_sample": 2840550,
+      "spoken_text": "엑스가 십인 곳에서 나팔을 자르면, 부피는 얼마일까요? 영 점 구 파이가 되는지 계산해 보세요.",
+      "text": "엑스가 십인 곳에서 나팔을 자르면, 부피는 얼마일까요? 영 점 구 파이가 되는지 계산해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 61.049,
+      "source_end": 68.942
+    }
+  ],
+  "thinkingStart": 17.077142857142857,
+  "thinkingEnd": 22.077142857142857,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.47:measured_TP=-6.94:measured_LRA=3.60:measured_thresh=-36.93:offset=0.06",
+    "initial": {
+      "input_i": "-26.47",
+      "input_tp": "-6.94",
+      "input_lra": "3.60",
+      "input_thresh": "-36.93",
+      "output_i": "-20.06",
+      "output_tp": "-2.00",
+      "output_lra": "3.50",
+      "output_thresh": "-30.66",
+      "normalization_type": "dynamic",
+      "target_offset": "0.06"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "884b9c5327f131d14f5119757b2b9f6c99d60a7754eb996cf15dd730f52ae284",
+  "mp3_sha256": "5d7bcc603229ce2442657974d95dc60e14dd859a596a5d1449c4584fe4a2f67b",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 7.414392956998199,
+  "listening_review": false,
+  "asr_review": false
+}

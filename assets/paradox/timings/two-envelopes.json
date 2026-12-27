@@ -1,0 +1,212 @@
+{
+  "id": "two-envelopes",
+  "title": "두 봉투 역설",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "77ae9ccdb617dca163cda1d973eac623d800d8c35b32f0300fcfbae181f2726a",
+  "reviewed_content_sha256": "a826d75a9ec50d0c5f5830f10297c4c75685dfdcd64c670cbc31da04d4bef222",
+  "sample_rate": 44100,
+  "duration": 66.52832199546485,
+  "source_duration": 76.382041,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 4.727165532879819,
+      "start_sample": 11025,
+      "end_sample": 208468,
+      "spoken_text": "두 봉투가 있어요. 한쪽에는 다른 쪽의 두 배가 들어 있지요.",
+      "text": "두 봉투의 금액은 서로 두 배 차이입니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 5.166
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 4.9471655328798185,
+      "end": 12.4584126984127,
+      "start_sample": 218170,
+      "end_sample": 549416,
+      "spoken_text": "하나를 같은 확률로 골랐어요. 다른 봉투에는 절반 아니면 두 배가 있다면, 바꾸는 게 이득일까요?",
+      "text": "봉투를 균등하게 고른 뒤 바꾸면 평균적으로 이득일까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 5.416,
+      "source_end": 14.32
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 12.678412698412698,
+      "end": 17.235079365079365,
+      "start_sample": 559118,
+      "end_sample": 760067,
+      "spoken_text": "어느 봉투를 골라도 같은 주장을 할 수 있는지 생각해 보세요.",
+      "text": "어느 봉투에서도 같은 주장이 가능할까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 14.57,
+      "source_end": 20.149
+    },
+    {
+      "cue_index": 4,
+      "phase": "thinking",
+      "start": 17.455079365079364,
+      "end": 22.455079365079364,
+      "start_sample": 769769,
+      "end_sample": 990269,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 20.399,
+      "source_end": 25.399
+    },
+    {
+      "cue_index": 5,
+      "phase": "explanation",
+      "start": 22.455079365079364,
+      "end": 26.449160997732427,
+      "start_sample": 990269,
+      "end_sample": 1166408,
+      "spoken_text": "열기 전에는 두 봉투를 고르는 일이 대칭이에요.",
+      "text": "열기 전 두 봉투의 기대 금액은 같습니다.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 25.399,
+      "source_end": 29.649
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 26.729160997732425,
+      "end": 32.315986394557825,
+      "start_sample": 1178756,
+      "end_sample": 1425135,
+      "spoken_text": "금액을 보고 나면, 처음에 작은 금액을 어떻게 정했는지가 중요해져요.",
+      "text": "관측 후 확률에는 작은 금액의 사전 분포가 필요합니다.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 29.899,
+      "source_end": 36.049
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 32.595986394557826,
+      "end": 41.709410430839,
+      "start_sample": 1437483,
+      "end_sample": 1839385,
+      "spoken_text": "작은 금액을 십 원이나 이십 원으로 반반씩 정해 볼게요. 십 원을 봤다면, 바꿀 때 이십 원을 받아요.",
+      "text": "작은 금액을 10원·20원 중 균등하게 정합니다. 10원을 보면 다른 봉투는 20원입니다.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 36.299,
+      "source_end": 47.192
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 41.989410430839,
+      "end": 46.707959183673466,
+      "start_sample": 1851733,
+      "end_sample": 2059821,
+      "spoken_text": "사십 원을 봤다면 어떨까요? 바꾸면 이십 원으로 줄어요.",
+      "text": "40원을 보면 다른 봉투는 20원입니다.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 47.442,
+      "source_end": 53.032
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 46.98795918367347,
+      "end": 51.80609977324263,
+      "start_sample": 2072169,
+      "end_sample": 2284649,
+      "spoken_text": "이십 원을 봤다면, 다른 봉투의 평균은 이십오 원이에요.",
+      "text": "20원을 보면 다른 봉투는 10원 또는 40원이고 평균은 25원입니다.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 53.282,
+      "source_end": 59.19
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 52.08609977324263,
+      "end": 58.24995464852608,
+      "start_sample": 2296997,
+      "end_sample": 2568823,
+      "spoken_text": "봉투 선택은 반반이어도, 금액을 본 뒤의 확률까지 늘 반반인 건 아니에요.",
+      "text": "처음의 선택 확률과 관측 후 조건부 확률을 구별하세요.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 59.44,
+      "source_end": 66.859
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 58.52995464852608,
+      "end": 65.87832199546486,
+      "start_sample": 2581171,
+      "end_sample": 2905234,
+      "spoken_text": "이 모형에서 무조건 바꾸는 전략의 평균 이득은 영 원이에요. 관측한 금액을 구별해야 해요.",
+      "text": "이 유한 모형에서 무조건 교환의 평균 이득은 0원입니다.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 67.109,
+      "source_end": 75.582
+    }
+  ],
+  "thinkingStart": 17.455079365079364,
+  "thinkingEnd": 22.455079365079364,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.19:measured_TP=-6.15:measured_LRA=3.70:measured_thresh=-36.66:offset=-0.23",
+    "initial": {
+      "input_i": "-26.19",
+      "input_tp": "-6.15",
+      "input_lra": "3.70",
+      "input_thresh": "-36.66",
+      "output_i": "-19.77",
+      "output_tp": "-2.00",
+      "output_lra": "3.40",
+      "output_thresh": "-30.29",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.23"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "7826ccf21377d7f943b5f9ab68c4d4fecc2d4f9efb4d1d902a1052ac692847c3",
+  "mp3_sha256": "a986f162f7a394d5e509e437fdf8f7486f99f3f14810b7477d74d8bb542df8ab",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 8.01117541900021,
+  "listening_review": false,
+  "asr_review": false
+}

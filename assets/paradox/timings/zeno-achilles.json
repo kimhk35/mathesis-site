@@ -1,0 +1,209 @@
+{
+  "id": "zeno-achilles",
+  "title": "아킬레우스와 거북이",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "fc9677d4e35994bb680f6318dc644dc7e2c8a2e9fb8c602e8d34bcf05bb14de6",
+  "reviewed_content_sha256": "e820ba43d019a3847e1094dcacb1c31077960d77375c368f6372fc47476897b0",
+  "sample_rate": 44100,
+  "duration": 62.79975056689342,
+  "source_duration": 73.430204,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 4.324875283446712,
+      "start_sample": 11025,
+      "end_sample": 190727,
+      "spoken_text": "아킬레우스가 거북이에게 백 미터를 먼저 가게 했어요.",
+      "text": "아킬레우스가 거북이에게 백 미터를 먼저 가게 했어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 5.363
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 4.544875283446712,
+      "end": 9.90609977324263,
+      "start_sample": 200429,
+      "end_sample": 436859,
+      "spoken_text": "거북이가 있던 곳에 도착할 때마다, 거북이는 조금 더 앞에 있죠.",
+      "text": "거북이가 있던 곳에 도착할 때마다, 거북이는 조금 더 앞에 있죠.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 5.613,
+      "source_end": 12.245
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 10.12609977324263,
+      "end": 15.202244897959183,
+      "start_sample": 446561,
+      "end_sample": 670419,
+      "spoken_text": "따라잡기까지 단계가 끝없이 이어져요. 그래도 추월할 수 있을까요?",
+      "text": "따라잡기까지 단계가 끝없이 이어져요. 그래도 추월할 수 있을까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 12.495,
+      "source_end": 19.371
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 15.422244897959184,
+      "end": 17.52219954648526,
+      "start_sample": 680121,
+      "end_sample": 772729,
+      "spoken_text": "잠깐 생각해 보세요.",
+      "text": "잠깐 생각해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 19.621,
+      "source_end": 22.066
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 17.74219954648526,
+      "end": 22.74219954648526,
+      "start_sample": 782431,
+      "end_sample": 1002931,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 22.316,
+      "source_end": 27.316
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 22.74219954648526,
+      "end": 29.41,
+      "start_sample": 1002931,
+      "end_sample": 1296981,
+      "spoken_text": "아킬레우스는 초속 십 미터, 거북이는 초속 일 미터로 계속 달린다고 해 볼게요.",
+      "text": "아킬레우스는 초속 십 미터, 거북이는 초속 일 미터로 계속 달린다고 해 볼게요.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 27.316,
+      "source_end": 34.672
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 29.69,
+      "end": 35.65775510204082,
+      "start_sample": 1309329,
+      "end_sample": 1572507,
+      "spoken_text": "각 단계에 걸리는 시간은 십 초, 일 초, 영 점 일 초로 줄어들어요.",
+      "text": "각 단계에 걸리는 시간은 십 초, 일 초, 영 점 일 초로 줄어들어요.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 34.922,
+      "source_end": 41.474
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 35.93775510204082,
+      "end": 41.47265306122449,
+      "start_sample": 1584855,
+      "end_sample": 1828944,
+      "spoken_text": "이 시간을 모두 더하면, 구 분의 백 초예요. 약 십일 점 일일 초죠.",
+      "text": "이 시간을 모두 더하면, 구 분의 백 초예요. 약 십일 점 일일 초죠.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 41.724,
+      "source_end": 49.281
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 41.75265306122449,
+      "end": 50.22070294784581,
+      "start_sample": 1841292,
+      "end_sample": 2214733,
+      "spoken_text": "두 위치를 같게 놓아도 같은 시간이 나와요. 연속적인 운동 모형에서는 이때 만나고, 곧 추월해요.",
+      "text": "두 위치를 같게 놓아도 같은 시간이 나와요. 연속적인 운동 모형에서는 이때 만나고, 곧 추월해요.",
+      "formula_keys": [
+        "main",
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 49.531,
+      "source_end": 58.977
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 50.5007029478458,
+      "end": 54.52897959183674,
+      "start_sample": 2227081,
+      "end_sample": 2404728,
+      "spoken_text": "단계가 무한히 많다고, 시간도 무한한 건 아니에요.",
+      "text": "단계가 무한히 많다고, 시간도 무한한 건 아니에요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 59.227,
+      "source_end": 63.986
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 54.80897959183673,
+      "end": 62.149750566893424,
+      "start_sample": 2417076,
+      "end_sample": 2740804,
+      "spoken_text": "거북이의 속도를 초속 이 미터로 바꾸면, 언제 만날까요? 같은 방법으로 계산해 보세요.",
+      "text": "거북이의 속도를 초속 이 미터로 바꾸면, 언제 만날까요? 같은 방법으로 계산해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 64.236,
+      "source_end": 72.649
+    }
+  ],
+  "thinkingStart": 17.74219954648526,
+  "thinkingEnd": 22.74219954648526,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.61:measured_TP=-5.73:measured_LRA=3.60:measured_thresh=-37.18:offset=0.14",
+    "initial": {
+      "input_i": "-26.61",
+      "input_tp": "-5.73",
+      "input_lra": "3.60",
+      "input_thresh": "-37.18",
+      "output_i": "-20.14",
+      "output_tp": "-2.00",
+      "output_lra": "3.40",
+      "output_thresh": "-30.78",
+      "normalization_type": "dynamic",
+      "target_offset": "0.14"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "ea7e872f5165c73c208bc29ba89eac37e18c57441727e8b55f3d3bc020103d1b",
+  "mp3_sha256": "9430b6310f59bff31dcfc173cba283fa6ff1ca82997cdf4eaaf7471c379d40c8",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 6.398098753008526,
+  "listening_review": false,
+  "asr_review": false
+}

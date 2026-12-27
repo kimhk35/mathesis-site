@@ -1,0 +1,221 @@
+{
+  "id": "friendship",
+  "title": "친구 역설",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "b353e0b381c3edc76ae143a09128d506394bffdfda30ccac55ba3dda23d0b328",
+  "reviewed_content_sha256": "c0c67ca41873b5c7bd5f41b31b752ca83ca026ed6478f27afedfcf5a11b07ecb",
+  "sample_rate": 44100,
+  "duration": 65.71197278911565,
+  "source_duration": 74.657959,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 4.31390022675737,
+      "start_sample": 11025,
+      "end_sample": 190243,
+      "spoken_text": "사람마다 친구 수를 한 번씩 세면, 평균이 나와요.",
+      "text": "사람마다 친구 수를 한 번씩 세면, 평균이 나와요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 5.106
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 4.533900226757369,
+      "end": 10.919092970521541,
+      "start_sample": 199945,
+      "end_sample": 481532,
+      "spoken_text": "그런데 모든 친구 목록을 한데 모으면, 거기 나온 사람들의 평균은 더 클 수 있어요.",
+      "text": "그런데 모든 친구 목록을 한데 모으면, 거기 나온 사람들의 평균은 더 클 수 있어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 5.356,
+      "source_end": 12.254
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 11.139092970521542,
+      "end": 13.744875283446712,
+      "start_sample": 491234,
+      "end_sample": 606149,
+      "spoken_text": "같은 사람들인데, 왜 다를까요?",
+      "text": "같은 사람들인데, 왜 다를까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 12.504,
+      "source_end": 16.262
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 13.964875283446712,
+      "end": 16.95201814058957,
+      "start_sample": 615851,
+      "end_sample": 747584,
+      "spoken_text": "누가 여러 번 나오는지 생각해 보세요.",
+      "text": "누가 여러 번 나오는지 생각해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 16.512,
+      "source_end": 20.526
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 17.172018140589568,
+      "end": 22.172018140589568,
+      "start_sample": 757286,
+      "end_sample": 977786,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 20.776,
+      "source_end": 25.776
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 22.172018140589568,
+      "end": 27.615260770975055,
+      "start_sample": 977786,
+      "end_sample": 1217833,
+      "spoken_text": "친구가 네 명인 사람은, 다른 사람의 친구 목록에 네 번 나와요.",
+      "text": "친구가 네 명인 사람은, 다른 사람의 친구 목록에 네 번 나와요.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 25.776,
+      "source_end": 32.184
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 27.895260770975057,
+      "end": 30.990068027210885,
+      "start_sample": 1230181,
+      "end_sample": 1366662,
+      "spoken_text": "친구가 한 명인 사람은 한 번 나오죠.",
+      "text": "친구가 한 명인 사람은 한 번 나오죠.",
+      "formula_keys": [],
+      "synthesis_speed": 1.0,
+      "source_start": 32.434,
+      "source_end": 36.573
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 31.270068027210883,
+      "end": 37.12532879818594,
+      "start_sample": 1379010,
+      "end_sample": 1637227,
+      "spoken_text": "모든 목록의 항목을 똑같이 세면, 친구가 많은 사람이 더 많이 반영돼요.",
+      "text": "모든 목록의 항목을 똑같이 세면, 친구가 많은 사람이 더 많이 반영돼요.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 36.823,
+      "source_end": 42.793
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 37.40532879818594,
+      "end": 48.816145124716556,
+      "start_sample": 1649575,
+      "end_sample": 2152792,
+      "spoken_text": "중심 한 명과 바깥 네 명이 연결된 별 모양을 볼게요. 사람별 평균은 일 점 육 명. 친구 목록을 합친 평균은 이 점 오 명이에요.",
+      "text": "중심 한 명과 바깥 네 명이 연결된 별 모양을 볼게요. 사람별 평균은 일 점 육 명. 친구 목록을 합친 평균은 이 점 오 명이에요.",
+      "formula_keys": [
+        "step2",
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 43.043,
+      "source_end": 56.39
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 49.09614512471655,
+      "end": 53.67492063492063,
+      "start_sample": 2165140,
+      "end_sample": 2367064,
+      "spoken_text": "모든 사람의 친구가 자신보다 친구가 많다는 뜻은 아니에요.",
+      "text": "모든 사람의 친구가 자신보다 친구가 많다는 뜻은 아니에요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 56.64,
+      "source_end": 62.283
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 53.95492063492063,
+      "end": 56.94607709750567,
+      "start_sample": 2379412,
+      "end_sample": 2511322,
+      "spoken_text": "중심에 있는 사람은 오히려 반대예요.",
+      "text": "중심에 있는 사람은 오히려 반대예요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 62.533,
+      "source_end": 65.406
+    },
+    {
+      "cue_index": 12,
+      "phase": "closing",
+      "start": 57.226077097505666,
+      "end": 65.06197278911564,
+      "start_sample": 2523670,
+      "end_sample": 2869233,
+      "spoken_text": "개인을 한 번씩 셌는지, 친구 목록의 항목을 셌는지 구별하면 평균이 왜 달라지는지 알 수 있어요.",
+      "text": "개인을 한 번씩 셌는지, 친구 목록의 항목을 셌는지 구별하면 평균이 왜 달라지는지 알 수 있어요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 65.656,
+      "source_end": 73.859
+    }
+  ],
+  "thinkingStart": 17.172018140589568,
+  "thinkingEnd": 22.172018140589568,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.43:measured_TP=-6.31:measured_LRA=4.20:measured_thresh=-37.02:offset=0.16",
+    "initial": {
+      "input_i": "-26.43",
+      "input_tp": "-6.31",
+      "input_lra": "4.20",
+      "input_thresh": "-37.02",
+      "output_i": "-20.16",
+      "output_tp": "-2.00",
+      "output_lra": "3.70",
+      "output_thresh": "-30.81",
+      "normalization_type": "dynamic",
+      "target_offset": "0.16"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "7fb3ca611ae1d7176d91a797cfe16a3f1a750cd7d832938e520784c31199598f",
+  "mp3_sha256": "779048cf0877b31f95558d37d62df056786ed5e46dcad4b805132346df464d25",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 7.582440830999985,
+  "listening_review": false,
+  "asr_review": false
+}

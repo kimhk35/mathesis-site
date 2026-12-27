@@ -1,0 +1,237 @@
+{
+  "id": "yablo",
+  "title": "야블로의 역설",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "5c76120ca04499a20ed34b6462a26cac4d2aafe269bdc19751fb305de7d4bb95",
+  "reviewed_content_sha256": "68cde14e17db320c38f90cd97fcd59e5ff021076f09205c35fb9e17ca8705556",
+  "sample_rate": 44100,
+  "duration": 65.01684807256235,
+  "source_duration": 73.247347,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 2.8431065759637186,
+      "start_sample": 11025,
+      "end_sample": 125381,
+      "spoken_text": "끝이 없는 문장 목록이 있어요.",
+      "text": "끝이 없는 문장 목록이 있어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 3.108
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 3.063106575963719,
+      "end": 7.471836734693878,
+      "start_sample": 135083,
+      "end_sample": 329508,
+      "spoken_text": "각 문장은 자기보다 뒤의 문장이 모두 거짓이라고 말해요.",
+      "text": "각 문장은 자기보다 뒤의 문장이 모두 거짓이라고 말해요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 3.358,
+      "source_end": 9.073
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 7.691836734693878,
+      "end": 10.669092970521541,
+      "start_sample": 339210,
+      "end_sample": 470507,
+      "spoken_text": "자신을 직접 가리키는 문장은 없어요.",
+      "text": "자신을 직접 가리키는 문장은 없어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 9.323,
+      "source_end": 13.115
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 10.889092970521542,
+      "end": 14.106802721088435,
+      "start_sample": 480209,
+      "end_sample": 622110,
+      "spoken_text": "참과 거짓을 모순 없이 붙일 수 있을까요?",
+      "text": "참과 거짓을 모순 없이 붙일 수 있을까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 13.365,
+      "source_end": 18.193
+    },
+    {
+      "cue_index": 5,
+      "phase": "question",
+      "start": 14.326802721088436,
+      "end": 17.256643990929707,
+      "start_sample": 631812,
+      "end_sample": 761018,
+      "spoken_text": "한 문장이 참이라고 생각해 보세요.",
+      "text": "한 문장이 참이라고 생각해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 18.443,
+      "source_end": 21.662
+    },
+    {
+      "cue_index": 6,
+      "phase": "thinking",
+      "start": 17.476643990929706,
+      "end": 22.476643990929706,
+      "start_sample": 770720,
+      "end_sample": 991220,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 21.912,
+      "source_end": 26.912
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 22.476643990929706,
+      "end": 26.99328798185941,
+      "start_sample": 991220,
+      "end_sample": 1190404,
+      "spoken_text": "어떤 문장이 참이라면, 뒤의 문장은 모두 거짓이에요.",
+      "text": "어떤 문장이 참이라면, 뒤의 문장은 모두 거짓이에요.",
+      "formula_keys": [
+        "main",
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 26.912,
+      "source_end": 31.866
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 27.27328798185941,
+      "end": 34.873673469387754,
+      "start_sample": 1202752,
+      "end_sample": 1537929,
+      "spoken_text": "그런데 다음 문장 뒤도 모두 거짓이죠. 그러면 다음 문장의 말은 참이 돼서, 모순이 생겨요.",
+      "text": "그런데 다음 문장 뒤도 모두 거짓이죠. 그러면 다음 문장의 말은 참이 돼서, 모순이 생겨요.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 32.116,
+      "source_end": 40.413
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 35.153673469387755,
+      "end": 39.739931972789115,
+      "start_sample": 1550277,
+      "end_sample": 1752531,
+      "spoken_text": "그렇다면 참인 문장은 없고, 전부 거짓이어야 해요.",
+      "text": "그렇다면 참인 문장은 없고, 전부 거짓이어야 해요.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 40.663,
+      "source_end": 46.046
+    },
+    {
+      "cue_index": 10,
+      "phase": "explanation",
+      "start": 40.01993197278912,
+      "end": 47.16555555555556,
+      "start_sample": 1764879,
+      "end_sample": 2080001,
+      "spoken_text": "하지만 전부 거짓이라면, 뒤가 모두 거짓이라는 각 문장의 말이 참이 돼요. 또 모순이죠.",
+      "text": "하지만 전부 거짓이라면, 뒤가 모두 거짓이라는 각 문장의 말이 참이 돼요. 또 모순이죠.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 46.296,
+      "source_end": 54.231
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 47.44555555555556,
+      "end": 50.702562358276644,
+      "start_sample": 2092349,
+      "end_sample": 2235983,
+      "spoken_text": "마지막 문장이 없다는 점이 핵심이에요.",
+      "text": "마지막 문장이 없다는 점이 핵심이에요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 54.481,
+      "source_end": 57.818
+    },
+    {
+      "cue_index": 12,
+      "phase": "closing",
+      "start": 50.982562358276645,
+      "end": 56.46786848072562,
+      "start_sample": 2248331,
+      "end_sample": 2490233,
+      "spoken_text": "세 문장으로 끝내면, 마지막은 참이고 앞의 둘은 거짓일 수 있어요.",
+      "text": "세 문장으로 끝내면, 마지막은 참이고 앞의 둘은 거짓일 수 있어요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 58.068,
+      "source_end": 63.963
+    },
+    {
+      "cue_index": 13,
+      "phase": "closing",
+      "start": 56.74786848072562,
+      "end": 64.36684807256236,
+      "start_sample": 2502581,
+      "end_sample": 2838578,
+      "spoken_text": "직접 자기 지시는 없지만, 더 넓은 뜻의 자기 지시까지 피했는지는 여전히 논쟁이 있어요.",
+      "text": "직접 자기 지시는 없지만, 더 넓은 뜻의 자기 지시까지 피했는지는 여전히 논쟁이 있어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 64.213,
+      "source_end": 72.468
+    }
+  ],
+  "thinkingStart": 17.476643990929706,
+  "thinkingEnd": 22.476643990929706,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.72:measured_TP=-6.09:measured_LRA=2.60:measured_thresh=-37.25:offset=0.01",
+    "initial": {
+      "input_i": "-26.72",
+      "input_tp": "-6.09",
+      "input_lra": "2.60",
+      "input_thresh": "-37.25",
+      "output_i": "-20.01",
+      "output_tp": "-2.00",
+      "output_lra": "2.40",
+      "output_thresh": "-30.52",
+      "normalization_type": "dynamic",
+      "target_offset": "0.01"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "329b199421bb87d04aa4d491505f20456c894d9aca4e5da4cab3794aa3a26d28",
+  "mp3_sha256": "ca7a3a41513e19cc30bb702d9cc67c17b47a63faf13b823206afffe3ff5c6632",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 8.49859887099592,
+  "listening_review": false,
+  "asr_review": false
+}

@@ -1,0 +1,224 @@
+{
+  "id": "inspection",
+  "title": "검사 역설",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "cfedb1b2a12f0bb42647730673907b3204c9e59f519da3c58a39837ad74274f0",
+  "reviewed_content_sha256": "af365d37be851fd26e916f703f4c7dee57db495cbfe407762675c13851ce6bab",
+  "sample_rate": 44100,
+  "duration": 65.07403628117913,
+  "source_duration": 72.202449,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 4.1164399092970525,
+      "start_sample": 11025,
+      "end_sample": 181535,
+      "spoken_text": "버스가 오 분, 십오 분 간격으로 번갈아 와요.",
+      "text": "버스 간격이 5분과 15분으로 반복됩니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 5.086
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 4.336439909297052,
+      "end": 6.757165532879819,
+      "start_sample": 191237,
+      "end_sample": 297991,
+      "spoken_text": "평균 간격은 십 분이지요.",
+      "text": "간격을 하나씩 세면 평균은 10분입니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 5.336,
+      "source_end": 8.166
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 6.977165532879819,
+      "end": 13.086802721088436,
+      "start_sample": 307693,
+      "end_sample": 577128,
+      "spoken_text": "이십 분 주기 안에서 도착 시각을 고르게 고른다면, 평균 대기는 오 분일까요?",
+      "text": "20분 주기에서 도착 시각을 균등하게 고르면 평균 대기는 5분일까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 8.416,
+      "source_end": 16.002
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 13.306802721088435,
+      "end": 17.79956916099773,
+      "start_sample": 586830,
+      "end_sample": 784961,
+      "spoken_text": "긴 구간과 짧은 구간을 만날 가능성을 생각해 보세요.",
+      "text": "긴 간격과 짧은 간격을 만날 가능성은 같을까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 16.252,
+      "source_end": 21.523
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 18.019569160997733,
+      "end": 23.019569160997733,
+      "start_sample": 794663,
+      "end_sample": 1015163,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 21.773,
+      "source_end": 26.773
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 23.019569160997733,
+      "end": 29.042789115646258,
+      "start_sample": 1015163,
+      "end_sample": 1280787,
+      "spoken_text": "이십 분 가운데 십오 분은 긴 구간이에요. 전체 시간의 사 분의 삼이지요.",
+      "text": "긴 간격은 주기 전체 시간의 사 분의 삼을 차지합니다.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 26.773,
+      "source_end": 33.552
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 29.32278911564626,
+      "end": 34.44655328798186,
+      "start_sample": 1293135,
+      "end_sample": 1519093,
+      "spoken_text": "그래서 아무 때나 도착하면 긴 구간을 세 배 더 자주 만나요.",
+      "text": "시간을 균등하게 뽑으면 긴 간격을 3배 더 자주 만납니다.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 33.802,
+      "source_end": 39.233
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 34.72655328798186,
+      "end": 42.09328798185941,
+      "start_sample": 1531441,
+      "end_sample": 1856314,
+      "spoken_text": "구간 안에서 평균 대기는 짧은 쪽이 이 분 삼십 초, 긴 쪽이 칠 분 삼십 초예요.",
+      "text": "조건부 평균 대기는 각각 2.5분과 7.5분입니다.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 39.483,
+      "source_end": 47.076
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 42.37328798185941,
+      "end": 48.426961451247166,
+      "start_sample": 1868662,
+      "end_sample": 2135629,
+      "spoken_text": "여기에 사 분의 일과 사 분의 삼을 곱해 더하면, 육 분 십오 초가 돼요.",
+      "text": "각 간격을 만날 확률로 가중 평균하면 6.25분입니다.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 47.326,
+      "source_end": 54.338
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 48.70696145124717,
+      "end": 54.88083900226757,
+      "start_sample": 2147977,
+      "end_sample": 2420245,
+      "spoken_text": "평균 간격이 같아도, 간격이 들쭉날쭉하면 평균 대기가 길어질 수 있어요.",
+      "text": "평균 간격이 같아도 변동이 평균 대기를 늘립니다.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 54.588,
+      "source_end": 60.678
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 55.16083900226757,
+      "end": 60.59909297052154,
+      "start_sample": 2432593,
+      "end_sample": 2672420,
+      "spoken_text": "간격 하나를 뽑는 것과 시각 하나를 뽑는 것은 서로 다른 표본이에요.",
+      "text": "간격을 균등하게 세는 표본과 시간을 균등하게 고르는 표본은 다릅니다.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 60.928,
+      "source_end": 66.866
+    },
+    {
+      "cue_index": 12,
+      "phase": "closing",
+      "start": 60.87909297052154,
+      "end": 64.42403628117914,
+      "start_sample": 2684768,
+      "end_sample": 2841100,
+      "spoken_text": "무엇을 고르게 뽑았는지 다시 확인해 보세요.",
+      "text": "균등하게 뽑는 대상부터 확인하세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 67.116,
+      "source_end": 71.406
+    }
+  ],
+  "thinkingStart": 18.019569160997733,
+  "thinkingEnd": 23.019569160997733,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.73:measured_TP=-7.66:measured_LRA=5.20:measured_thresh=-37.27:offset=0.15",
+    "initial": {
+      "input_i": "-26.73",
+      "input_tp": "-7.66",
+      "input_lra": "5.20",
+      "input_thresh": "-37.27",
+      "output_i": "-20.15",
+      "output_tp": "-2.00",
+      "output_lra": "4.90",
+      "output_thresh": "-30.75",
+      "normalization_type": "dynamic",
+      "target_offset": "0.15"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "1b473f59b6abe18d1f5f1220ccde0c4d74d724f0492106cebc695c1b99bdbdb5",
+  "mp3_sha256": "7e610d62ea5152636519fb691c394c0cf78a40a618e711c63fff828f9117ae2b",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 8.776080165000167,
+  "listening_review": false,
+  "asr_review": false
+}

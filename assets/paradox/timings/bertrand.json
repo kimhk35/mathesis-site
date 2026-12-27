@@ -1,0 +1,210 @@
+{
+  "id": "bertrand",
+  "title": "베르트랑의 현 문제",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "1e9de5810a3fa20a2e42f979fdd63b4f5eaaf5cdc3114b638345f5e76e92991a",
+  "reviewed_content_sha256": "4379b461f63e060ecb1599886887c51a9413b0b52e56cd397962c9037219f0a2",
+  "sample_rate": 44100,
+  "duration": 62.881292517006806,
+  "source_duration": 71.601633,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 3.2576190476190474,
+      "start_sample": 11025,
+      "end_sample": 143661,
+      "spoken_text": "원 안에서 현 하나를 무작위로 골라요.",
+      "text": "원 안에서 현 하나를 무작위로 고릅니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 3.925
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 3.4776190476190476,
+      "end": 8.229183673469388,
+      "start_sample": 153363,
+      "end_sample": 362907,
+      "spoken_text": "원에 내접하는 정삼각형의 한 변보다 길 확률은 얼마일까요?",
+      "text": "내접 정삼각형의 한 변보다 길 확률은?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 4.175,
+      "source_end": 10.083
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 8.449183673469388,
+      "end": 11.971746031746031,
+      "start_sample": 372609,
+      "end_sample": 527954,
+      "spoken_text": "무작위라고 하면, 답도 하나로 정해질까요?",
+      "text": "무작위라는 말만으로 답이 정해질까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 10.333,
+      "source_end": 14.127
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 12.191746031746032,
+      "end": 15.894353741496598,
+      "start_sample": 537656,
+      "end_sample": 700941,
+      "spoken_text": "무엇을 같은 확률로 뽑을 수 있는지 떠올려 보세요.",
+      "text": "둘레의 점, 중심에서의 거리, 원판의 점을 생각해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 14.377,
+      "source_end": 18.763
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 16.114353741496597,
+      "end": 21.114353741496597,
+      "start_sample": 710643,
+      "end_sample": 931143,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 19.013,
+      "source_end": 24.013
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 21.114353741496597,
+      "end": 26.357868480725624,
+      "start_sample": 931143,
+      "end_sample": 1162382,
+      "spoken_text": "둘레의 두 끝점을 독립적으로 고르게 뽑으면, 삼 분의 일이에요.",
+      "text": "둘레의 두 끝점을 독립·균등하게 뽑으면 삼 분의 일입니다.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 24.013,
+      "source_end": 29.918
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 26.637868480725622,
+      "end": 33.034512471655326,
+      "start_sample": 1174730,
+      "end_sample": 1456822,
+      "spoken_text": "방향과 중심에서 현까지의 거리를 각각 고르게 뽑으면, 이 분의 일이에요.",
+      "text": "방향과 중심에서의 거리를 독립·균등하게 뽑으면 이 분의 일입니다.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 30.168,
+      "source_end": 37.061
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 33.31451247165533,
+      "end": 38.85952380952381,
+      "start_sample": 1469170,
+      "end_sample": 1713705,
+      "spoken_text": "현의 중점을 원판 넓이에 따라 고르게 뽑으면, 사 분의 일이에요.",
+      "text": "중점을 원판 넓이에 균등하게 뽑으면 사 분의 일입니다.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 37.311,
+      "source_end": 43.423
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 39.13952380952381,
+      "end": 50.15832199546485,
+      "start_sample": 1726053,
+      "end_sample": 2211982,
+      "spoken_text": "긴 현이 되려면 중점이 중심에서 반지름의 절반 안쪽에 있어야 해요. 조건은 같아도, 그 안에 들어갈 확률은 뽑는 방법에 따라 달라져요.",
+      "text": "공통 조건은 중점의 거리입니다. 그 영역에 들어갈 확률은 추출 방법에 따라 다릅니다.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 43.673,
+      "source_end": 56.379
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 50.438321995464854,
+      "end": 55.69546485260771,
+      "start_sample": 2224330,
+      "end_sample": 2456170,
+      "spoken_text": "서로 다른 분포에서 다른 답이 나온 거예요. 확률론의 모순은 아니지요.",
+      "text": "서로 다른 분포는 서로 다른 확률을 줍니다.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 56.629,
+      "source_end": 63.069
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 55.97546485260771,
+      "end": 62.2312925170068,
+      "start_sample": 2468518,
+      "end_sample": 2744400,
+      "spoken_text": "무작위라고 말할 때는, 무엇을 어떤 절차로 뽑는지도 함께 설명해 보세요.",
+      "text": "무엇을 어떻게 균등하게 뽑는지 명시하세요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 63.319,
+      "source_end": 70.817
+    }
+  ],
+  "thinkingStart": 16.114353741496597,
+  "thinkingEnd": 21.114353741496597,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-25.99:measured_TP=-7.30:measured_LRA=3.80:measured_thresh=-36.54:offset=-0.01",
+    "initial": {
+      "input_i": "-25.99",
+      "input_tp": "-7.30",
+      "input_lra": "3.80",
+      "input_thresh": "-36.54",
+      "output_i": "-19.99",
+      "output_tp": "-2.00",
+      "output_lra": "3.30",
+      "output_thresh": "-30.60",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.01"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "00a293f63334cd16f2234c18d133dba5a534ce4a06b7ff6d8ca53f0af3ce162c",
+  "mp3_sha256": "0c393c8203fac1ad33b5a5cb1df04775bd9393c417ed9745c6cb2f63fd4609a8",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 8.712535443002707,
+  "listening_review": false,
+  "asr_review": false
+}

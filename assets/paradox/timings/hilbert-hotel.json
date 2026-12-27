@@ -1,0 +1,208 @@
+{
+  "id": "hilbert-hotel",
+  "title": "힐베르트의 호텔",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "9f1fb4211d18cd4c273ff5be0118233c7b96c2381c555c0f9143c1cbfbceae3a",
+  "reviewed_content_sha256": "dd6634d9debf8c3bfb92427ecf3da55d5d89b824c662fded342e8180cb9dfc45",
+  "sample_rate": 44100,
+  "duration": 61.92716553287982,
+  "source_duration": 70.922449,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 6.820204081632653,
+      "start_sample": 11025,
+      "end_sample": 300771,
+      "spoken_text": "일 번, 이 번, 삼 번. 방 번호가 끝없이 이어지는 호텔을 상상해 보세요.",
+      "text": "일 번, 이 번, 삼 번. 방 번호가 끝없이 이어지는 호텔을 상상해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 7.717
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 7.040204081632653,
+      "end": 11.041972789115647,
+      "start_sample": 310473,
+      "end_sample": 486951,
+      "spoken_text": "모든 방이 찼는데, 새 손님 한 명이 도착했어요.",
+      "text": "모든 방이 찼는데, 새 손님 한 명이 도착했어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 7.967,
+      "source_end": 13.3
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 11.261972789115646,
+      "end": 15.120748299319727,
+      "start_sample": 496653,
+      "end_sample": 666825,
+      "spoken_text": "아무도 내보내지 않고, 빈방을 만들 수 있을까요?",
+      "text": "아무도 내보내지 않고, 빈방을 만들 수 있을까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 13.55,
+      "source_end": 18.223
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 15.340748299319728,
+      "end": 18.06331065759637,
+      "start_sample": 676527,
+      "end_sample": 796592,
+      "spoken_text": "방 번호에 규칙을 붙여 보세요.",
+      "text": "방 번호에 규칙을 붙여 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 18.473,
+      "source_end": 21.689
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 18.28331065759637,
+      "end": 23.28331065759637,
+      "start_sample": 806294,
+      "end_sample": 1026794,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 21.939,
+      "source_end": 26.939
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 23.28331065759637,
+      "end": 29.025600907029478,
+      "start_sample": 1026794,
+      "end_sample": 1280029,
+      "spoken_text": "모든 손님을 바로 다음 번호 방으로 옮겨요. 그러면 일 번 방이 비죠.",
+      "text": "모든 손님을 바로 다음 번호 방으로 옮겨요. 그러면 일 번 방이 비죠.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 26.939,
+      "source_end": 32.712
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 29.30560090702948,
+      "end": 33.79031746031746,
+      "start_sample": 1292377,
+      "end_sample": 1490153,
+      "spoken_text": "마지막 방이 없어서, 옮길 방이 없는 손님도 없어요.",
+      "text": "마지막 방이 없어서, 옮길 방이 없는 손님도 없어요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 32.962,
+      "source_end": 37.893
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 34.07031746031746,
+      "end": 42.34736961451247,
+      "start_sample": 1502501,
+      "end_sample": 1867519,
+      "spoken_text": "이번에는 새 손님도 번호를 매겨 끝없이 온다고 해 봐요. 기존 손님은 방 번호를 두 배로 옮겨요.",
+      "text": "이번에는 새 손님도 번호를 매겨 끝없이 온다고 해 봐요. 기존 손님은 방 번호를 두 배로 옮겨요.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 38.143,
+      "source_end": 47.461
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 42.627369614512475,
+      "end": 48.09172335600907,
+      "start_sample": 1879867,
+      "end_sample": 2120845,
+      "spoken_text": "짝수 방에는 기존 손님이, 홀수 방에는 새 손님이 들어가면 돼요.",
+      "text": "짝수 방에는 기존 손님이, 홀수 방에는 새 손님이 들어가면 돼요.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 47.711,
+      "source_end": 53.867
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 48.37172335600907,
+      "end": 55.66090702947846,
+      "start_sample": 2133193,
+      "end_sample": 2454646,
+      "spoken_text": "이건 실제 이사 계획이 아니에요. 번호를 붙일 수 있는 무한한 집합 사이의 대응을 보여 주죠.",
+      "text": "이건 실제 이사 계획이 아니에요. 번호를 붙일 수 있는 무한한 집합 사이의 대응을 보여 주죠.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 54.117,
+      "source_end": 63.478
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 55.94090702947846,
+      "end": 61.27716553287982,
+      "start_sample": 2466994,
+      "end_sample": 2702323,
+      "spoken_text": "새 손님이 일곱 명이라면, 기존 방 번호에 얼마를 더하면 될까요?",
+      "text": "새 손님이 일곱 명이라면, 기존 방 번호에 얼마를 더하면 될까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 63.728,
+      "source_end": 70.136
+    }
+  ],
+  "thinkingStart": 18.28331065759637,
+  "thinkingEnd": 23.28331065759637,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.19:measured_TP=-7.22:measured_LRA=3.60:measured_thresh=-36.73:offset=-0.09",
+    "initial": {
+      "input_i": "-26.19",
+      "input_tp": "-7.22",
+      "input_lra": "3.60",
+      "input_thresh": "-36.73",
+      "output_i": "-19.91",
+      "output_tp": "-2.00",
+      "output_lra": "2.70",
+      "output_thresh": "-30.52",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.09"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "eb5e6989d6b4363d2bb3734364cdffd62e12b175412629ed81fc23fa6b5524c8",
+  "mp3_sha256": "2fad401c839199e3f8a9805d88d69638f330b7275a496c2605935a8d5c5d60e8",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 6.274080717994366,
+  "listening_review": false,
+  "asr_review": false
+}

@@ -1,0 +1,211 @@
+{
+  "id": "bertrand-box",
+  "title": "베르트랑의 상자 문제",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "0b6b220ca31696a172b9ee26332ad72c38db7580eef810e02a1a783ee54a1a85",
+  "reviewed_content_sha256": "ef51feafc4e04d0f083888f2fdb259371138cc54155b440e9b73f5f32872de8b",
+  "sample_rate": 44100,
+  "duration": 66.11888888888889,
+  "source_duration": 74.527347,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 6.0908616780045355,
+      "start_sample": 11025,
+      "end_sample": 268607,
+      "spoken_text": "세 상자에 금화 두 개, 금화와 은화, 은화 두 개가 각각 들어 있어요.",
+      "text": "상자 구성은 금금·금은·은은입니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 7.422
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 6.310861678004535,
+      "end": 12.53031746031746,
+      "start_sample": 278309,
+      "end_sample": 552587,
+      "spoken_text": "상자를 같은 확률로 고르고, 그 안에서 동전도 고르게 뽑았더니 금화였어요.",
+      "text": "상자를 균등 선택한 뒤 동전도 균등 선택했더니 금화였습니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 7.672,
+      "source_end": 13.958
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 12.75031746031746,
+      "end": 16.0959410430839,
+      "start_sample": 562289,
+      "end_sample": 709831,
+      "spoken_text": "남은 동전도 금화일 확률은 반반일까요?",
+      "text": "남은 동전도 금화일 확률은 이 분의 일일까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 14.208,
+      "source_end": 18.268
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 16.3159410430839,
+      "end": 19.30668934240363,
+      "start_sample": 719533,
+      "end_sample": 851425,
+      "spoken_text": "어떤 경로로 뽑았는지 세어 보세요.",
+      "text": "상자와 동전을 고르는 경로를 세어 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 18.518,
+      "source_end": 21.36
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 19.52668934240363,
+      "end": 24.52668934240363,
+      "start_sample": 861127,
+      "end_sample": 1081627,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 21.61,
+      "source_end": 26.61
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 24.52668934240363,
+      "end": 29.093015873015872,
+      "start_sample": 1081627,
+      "end_sample": 1283002,
+      "spoken_text": "처음에는 같은 확률로 동전을 뽑는 경로가 여섯 개예요.",
+      "text": "3개 상자와 각 2개 동전으로 등확률 경로가 6개입니다.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 26.61,
+      "source_end": 31.867
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 29.373015873015873,
+      "end": 37.759909297052154,
+      "start_sample": 1295350,
+      "end_sample": 1665212,
+      "spoken_text": "금화가 나오는 경로만 남겨 볼게요. 금금 상자에서는 두 경로, 금은 상자에서는 한 경로가 남아요.",
+      "text": "금화 관측 경로는 금금에서 2개, 금은에서 1개입니다.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 32.117,
+      "source_end": 42.368
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 38.039909297052155,
+      "end": 43.52721088435374,
+      "start_sample": 1677560,
+      "end_sample": 1919550,
+      "spoken_text": "세 경로 중 두 경로에서 남은 동전도 금화니까, 삼 분의 이예요.",
+      "text": "남은 동전도 금화인 경로는 3개 중 2개입니다.",
+      "formula_keys": [
+        "main",
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 42.618,
+      "source_end": 49.167
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 43.80721088435374,
+      "end": 49.58013605442177,
+      "start_sample": 1931898,
+      "end_sample": 2186484,
+      "spoken_text": "금금 상자는 금은 상자보다, 금화가 뽑힐 가능성이 두 배 높아요.",
+      "text": "금금 상자는 금화 관측 가능성이 금은 상자의 2배입니다.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 49.417,
+      "source_end": 56.159
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 49.860136054421766,
+      "end": 55.24825396825397,
+      "start_sample": 2198832,
+      "end_sample": 2436448,
+      "spoken_text": "가능한 상자가 두 개 남았다고 해서, 두 확률이 같아지는 건 아니에요.",
+      "text": "가능한 상자가 둘이어도 사후확률은 같지 않습니다.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 56.409,
+      "source_end": 61.972
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 55.52825396825397,
+      "end": 65.46888888888888,
+      "start_sample": 2448796,
+      "end_sample": 2887178,
+      "spoken_text": "금화가 있는 두 상자를 반반으로 고른 뒤, 안내자가 꼭 금화를 보여 준다면 어떨까요? 이때는 답이 이 분의 일이에요.",
+      "text": "두 후보 상자를 균등 선택한 뒤 반드시 금화를 공개하는 변형에서는 이 분의 일입니다.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 62.222,
+      "source_end": 73.745
+    }
+  ],
+  "thinkingStart": 19.52668934240363,
+  "thinkingEnd": 24.52668934240363,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.14:measured_TP=-7.18:measured_LRA=3.40:measured_thresh=-36.67:offset=-0.14",
+    "initial": {
+      "input_i": "-26.14",
+      "input_tp": "-7.18",
+      "input_lra": "3.40",
+      "input_thresh": "-36.67",
+      "output_i": "-19.86",
+      "output_tp": "-2.00",
+      "output_lra": "3.10",
+      "output_thresh": "-30.43",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.14"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "cd488cd0f96159c5d1c3c4da9a19507a96645bf7b0ad3ba75a595535cd9ed877",
+  "mp3_sha256": "32a7536d22e33590737e5f01bbbb304ba618668f83163d6e54ea9b399c9ae214",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 8.450305256003048,
+  "listening_review": false,
+  "asr_review": false
+}

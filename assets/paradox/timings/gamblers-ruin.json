@@ -1,0 +1,223 @@
+{
+  "id": "gamblers-ruin",
+  "title": "도박사의 파산",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "496995de2f18ecd0315101c9945f8f443fc4b25e472dbf4aad34fdb334163b90",
+  "reviewed_content_sha256": "e19e92a11e53edd9194161803bd1fc5dcbc445940cd50afd51e2558559e83e9c",
+  "sample_rate": 44100,
+  "duration": 69.17562358276643,
+  "source_duration": 73.351837,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 4.26124716553288,
+      "start_sample": 11025,
+      "end_sample": 187921,
+      "spoken_text": "내게는 토큰 세 개, 상대에게는 일곱 개가 있어요.",
+      "text": "내 토큰은 3개, 상대 토큰은 7개입니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 5.07
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 4.48124716553288,
+      "end": 10.434036281179138,
+      "start_sample": 197623,
+      "end_sample": 460141,
+      "spoken_text": "공정한 동전을 던져 한 개씩 주고받아요. 한쪽 토큰이 다 없어지면 끝나요.",
+      "text": "매 판 토큰 1개를 옮기고, 한쪽이 0개가 되면 종료합니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 5.32,
+      "source_end": 12.047
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 10.654036281179138,
+      "end": 15.759342403628118,
+      "start_sample": 469843,
+      "end_sample": 694987,
+      "spoken_text": "한 판의 승률이 반반이면, 내가 끝에 이길 확률도 반반일까요?",
+      "text": "한 판이 공정하면 최종 승률도 이 분의 일일까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 12.297,
+      "source_end": 18.103
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 15.979342403628118,
+      "end": 18.697074829931974,
+      "start_sample": 704689,
+      "end_sample": 824541,
+      "spoken_text": "어디서 시작하는지 생각해 보세요.",
+      "text": "시작 위치를 생각해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 18.353,
+      "source_end": 21.199
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 18.917074829931973,
+      "end": 23.917074829931973,
+      "start_sample": 834243,
+      "end_sample": 1054743,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 21.449,
+      "source_end": 26.449
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 23.917074829931973,
+      "end": 31.168979591836734,
+      "start_sample": 1054743,
+      "end_sample": 1374552,
+      "spoken_text": "내 토큰 수를 영부터 십까지 표시해 볼게요. 한 판마다 양옆으로 한 칸씩 움직여요.",
+      "text": "토큰 수는 0부터 10까지 한 칸씩 움직입니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.0,
+      "source_start": 26.449,
+      "source_end": 34.095
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 31.448979591836736,
+      "end": 35.54462585034014,
+      "start_sample": 1386900,
+      "end_sample": 1567518,
+      "spoken_text": "영에 닿으면 패배, 십에 닿으면 승리로 멈춰요.",
+      "text": "0은 패배, 10은 승리인 흡수 경계입니다.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 34.345,
+      "source_end": 38.818
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 35.824625850340134,
+      "end": 43.49251700680272,
+      "start_sample": 1579866,
+      "end_sample": 1918020,
+      "spoken_text": "각 자리의 승률은 양옆 승률의 평균이에요. 이를 풀면 시작 토큰 수를 십으로 나눈 값이에요.",
+      "text": "이웃 확률의 평균이라는 조건과 양끝 조건을 풀면 시작 비율이 나옵니다.",
+      "formula_keys": [
+        "step1",
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 39.068,
+      "source_end": 46.908
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 43.77251700680272,
+      "end": 50.456326530612245,
+      "start_sample": 1930368,
+      "end_sample": 2225124,
+      "spoken_text": "세 개로 시작했으니 이길 확률은 십 분의 삼, 파산할 확률은 십 분의 칠이에요.",
+      "text": "승리 확률은 십 분의 삼, 파산 확률은 십 분의 칠입니다.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 47.158,
+      "source_end": 54.408
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 50.736326530612246,
+      "end": 56.631043083900224,
+      "start_sample": 2237472,
+      "end_sample": 2497429,
+      "spoken_text": "평균 토큰 수가 보존되는 것과 최종 승률이 반반인 것은 다른 이야기예요.",
+      "text": "기대 토큰은 보존되어도 최종 승률이 반반일 필요는 없습니다.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 54.658,
+      "source_end": 60.556
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 56.911043083900225,
+      "end": 62.73578231292517,
+      "start_sample": 2509777,
+      "end_sample": 2766648,
+      "spoken_text": "총 토큰이 정해져 있고, 중간에 보충하지 않는다는 조건도 중요해요.",
+      "text": "총량은 고정되고, 외부에서 토큰을 보충하지 않습니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 60.806,
+      "source_end": 66.171
+    },
+    {
+      "cue_index": 12,
+      "phase": "closing",
+      "start": 63.01578231292517,
+      "end": 68.52562358276644,
+      "start_sample": 2778996,
+      "end_sample": 3021980,
+      "spoken_text": "다섯 개로 시작하면 왜 반반이 될까요? 양쪽의 대칭을 찾아보세요.",
+      "text": "5개로 시작하는 경우를 대칭으로 설명해 보세요.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 66.421,
+      "source_end": 72.553
+    }
+  ],
+  "thinkingStart": 18.917074829931973,
+  "thinkingEnd": 23.917074829931973,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.80:measured_TP=-5.70:measured_LRA=3.70:measured_thresh=-37.30:offset=0.01",
+    "initial": {
+      "input_i": "-26.80",
+      "input_tp": "-5.70",
+      "input_lra": "3.70",
+      "input_thresh": "-37.30",
+      "output_i": "-20.01",
+      "output_tp": "-2.00",
+      "output_lra": "3.50",
+      "output_thresh": "-30.60",
+      "normalization_type": "dynamic",
+      "target_offset": "0.01"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "21407605a65d846451d157a9a774b7c6b42f41ded5090f5ed16abfff19c02f14",
+  "mp3_sha256": "3090387b52ca91069ccf919ba7e3ad6a2518e7b9f5d7fb41ca152e6aca9fddc7",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 9.132576926000183,
+  "listening_review": false,
+  "asr_review": false
+}

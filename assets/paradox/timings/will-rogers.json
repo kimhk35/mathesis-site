@@ -1,0 +1,222 @@
+{
+  "id": "will-rogers",
+  "title": "윌 로저스 현상",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "2c5d9879e75262f99c790075e92813888e075f82c9b3f8089c21365fe22c11f1",
+  "reviewed_content_sha256": "d6a1d8366a2cd2b56c949c66ddb30fb28ff53445677712467dcaf7d17e63a591",
+  "sample_rate": 44100,
+  "duration": 63.210748299319725,
+  "source_duration": 73.952653,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 6.673582766439909,
+      "start_sample": 11025,
+      "end_sample": 294305,
+      "spoken_text": "에이 집단의 점수는 일, 이, 삼이에요. 비 집단은 사, 오, 육이고요.",
+      "text": "에이 집단의 점수는 일, 이, 삼이에요. 비 집단은 사, 오, 육이고요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 8.108
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 6.893582766439909,
+      "end": 11.82625850340136,
+      "start_sample": 304007,
+      "end_sample": 521538,
+      "spoken_text": "점수는 그대로 두고, 사 점인 사람만 비에서 에이로 옮겨요.",
+      "text": "점수는 그대로 두고, 사 점인 사람만 비에서 에이로 옮겨요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 8.358,
+      "source_end": 14.846
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 12.046258503401361,
+      "end": 15.042993197278912,
+      "start_sample": 531240,
+      "end_sample": 663396,
+      "spoken_text": "두 집단의 평균이 모두 올라갈까요?",
+      "text": "두 집단의 평균이 모두 올라갈까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 15.096,
+      "source_end": 19.002
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 15.262993197278911,
+      "end": 17.496530612244896,
+      "start_sample": 673098,
+      "end_sample": 771597,
+      "spoken_text": "천천히 계산해 보세요.",
+      "text": "천천히 계산해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 19.252,
+      "source_end": 21.858
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 17.7165306122449,
+      "end": 22.7165306122449,
+      "start_sample": 781299,
+      "end_sample": 1001799,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 22.108,
+      "source_end": 27.108
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 22.7165306122449,
+      "end": 26.05984126984127,
+      "start_sample": 1001799,
+      "end_sample": 1149239,
+      "spoken_text": "처음 평균은 에이가 이, 비가 오예요.",
+      "text": "처음 평균은 에이가 이, 비가 오예요.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 27.108,
+      "source_end": 30.915
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 26.33984126984127,
+      "end": 34.556507936507934,
+      "start_sample": 1161587,
+      "end_sample": 1523942,
+      "spoken_text": "옮긴 뒤 에이는 합계 십을 네 명으로 나눠 이 점 오예요. 비는 십일을 두 명으로 나눠 오 점 오죠.",
+      "text": "옮긴 뒤 에이는 합계 십을 네 명으로 나눠 이 점 오예요. 비는 십일을 두 명으로 나눠 오 점 오죠.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 31.165,
+      "source_end": 41.833
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 34.836507936507935,
+      "end": 39.563151927437644,
+      "start_sample": 1536290,
+      "end_sample": 1744735,
+      "spoken_text": "둘 다 올랐지만, 전체 평균은 삼 점 오 그대로예요.",
+      "text": "둘 다 올랐지만, 전체 평균은 삼 점 오 그대로예요.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 42.083,
+      "source_end": 47.339
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 39.84315192743764,
+      "end": 46.08913832199546,
+      "start_sample": 1757083,
+      "end_sample": 2032531,
+      "spoken_text": "옮긴 사람의 사 점은 에이 평균보다 높고, 비 평균보다 낮아서 그래요.",
+      "text": "옮긴 사람의 사 점은 에이 평균보다 높고, 비 평균보다 낮아서 그래요.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 47.589,
+      "source_end": 54.952
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 46.369138321995464,
+      "end": 51.112086167800456,
+      "start_sample": 2044879,
+      "end_sample": 2254043,
+      "spoken_text": "개인의 성과가 좋아진 게 아니라, 집단의 구성만 바뀐 거죠.",
+      "text": "개인의 성과가 좋아진 게 아니라, 집단의 구성만 바뀐 거죠.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 55.202,
+      "source_end": 60.875
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 51.39208616780046,
+      "end": 58.51684807256236,
+      "start_sample": 2266391,
+      "end_sample": 2580593,
+      "spoken_text": "분류를 바꾼 뒤 평균을 볼 때는, 같은 사람들을 같은 기준으로 비교했는지도 살펴보세요.",
+      "text": "분류를 바꾼 뒤 평균을 볼 때는, 같은 사람들을 같은 기준으로 비교했는지도 살펴보세요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 61.125,
+      "source_end": 68.608
+    },
+    {
+      "cue_index": 12,
+      "phase": "closing",
+      "start": 58.796848072562355,
+      "end": 62.56074829931973,
+      "start_sample": 2592941,
+      "end_sample": 2758929,
+      "spoken_text": "사 점 대신 육 점인 사람을 옮기면 어떨까요?",
+      "text": "사 점 대신 육 점인 사람을 옮기면 어떨까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 68.858,
+      "source_end": 73.165
+    }
+  ],
+  "thinkingStart": 17.7165306122449,
+  "thinkingEnd": 22.7165306122449,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.52:measured_TP=-6.75:measured_LRA=3.50:measured_thresh=-37.03:offset=-0.03",
+    "initial": {
+      "input_i": "-26.52",
+      "input_tp": "-6.75",
+      "input_lra": "3.50",
+      "input_thresh": "-37.03",
+      "output_i": "-19.97",
+      "output_tp": "-2.00",
+      "output_lra": "3.50",
+      "output_thresh": "-30.53",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.03"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "04ea9ee577c7b7a5900d31a7cffd523dd6b650fc41013929c0381a411bf760fc",
+  "mp3_sha256": "2ba894e5775ff04ac836f2f2ef8243f9afbbd070d3c156fc2d77f9d286ea7ddf",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 7.3687581660051364,
+  "listening_review": false,
+  "asr_review": false
+}

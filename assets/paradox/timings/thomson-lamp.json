@@ -1,0 +1,207 @@
+{
+  "id": "thomson-lamp",
+  "title": "톰슨의 램프",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "bcae2e2c326187d52efc63ad81a53e966241a08f1cebd72010d362ccf73bdf28",
+  "reviewed_content_sha256": "248ddc5389c5522677b29b64731cc16b71242f7531f6cd330ab0a1c3a10af030",
+  "sample_rate": 44100,
+  "duration": 62.26795918367347,
+  "source_duration": 73.430204,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 7.137777777777778,
+      "start_sample": 11025,
+      "end_sample": 314776,
+      "spoken_text": "꺼진 램프를 반 분 뒤 켜요. 사 분의 일 분 뒤 끄고, 팔 분의 일 분 뒤 다시 켜요.",
+      "text": "꺼진 램프를 반 분 뒤 켜요. 사 분의 일 분 뒤 끄고, 팔 분의 일 분 뒤 다시 켜요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 9.325
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 7.357777777777778,
+      "end": 11.326825396825397,
+      "start_sample": 324478,
+      "end_sample": 499513,
+      "spoken_text": "이렇게 간격을 절반씩 줄이면, 합은 일 분이에요.",
+      "text": "이렇게 간격을 절반씩 줄이면, 합은 일 분이에요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 9.575,
+      "source_end": 13.623
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 11.546825396825398,
+      "end": 14.664965986394558,
+      "start_sample": 509215,
+      "end_sample": 646725,
+      "spoken_text": "정확히 일 분에, 램프는 켜져 있을까요?",
+      "text": "정확히 일 분에, 램프는 켜져 있을까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 13.873,
+      "source_end": 17.435
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 14.884965986394558,
+      "end": 17.854761904761904,
+      "start_sample": 656427,
+      "end_sample": 787395,
+      "spoken_text": "마지막 전환이 있을지 생각해 보세요.",
+      "text": "마지막 전환이 있을지 생각해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 17.685,
+      "source_end": 21.242
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 18.074761904761903,
+      "end": 23.074761904761903,
+      "start_sample": 797097,
+      "end_sample": 1017597,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 21.492,
+      "source_end": 26.492
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 23.074761904761903,
+      "end": 26.056167800453515,
+      "start_sample": 1017597,
+      "end_sample": 1149077,
+      "spoken_text": "전환 시각은 일 분에 가까워져요.",
+      "text": "전환 시각은 일 분에 가까워져요.",
+      "formula_keys": [
+        "main",
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 26.492,
+      "source_end": 30.109
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 26.336167800453516,
+      "end": 32.695510204081636,
+      "start_sample": 1161425,
+      "end_sample": 1441872,
+      "spoken_text": "하지만 상태는 켜짐과 꺼짐을 계속 오가요. 어느 한 상태에 가까워지지 않죠.",
+      "text": "하지만 상태는 켜짐과 꺼짐을 계속 오가요. 어느 한 상태에 가까워지지 않죠.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 30.359,
+      "source_end": 38.662
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 32.97551020408163,
+      "end": 37.680181405895695,
+      "start_sample": 1454220,
+      "end_sample": 1661696,
+      "spoken_text": "시간이 수렴하는 것과, 상태가 수렴하는 것은 다른 일이에요.",
+      "text": "시간이 수렴하는 것과, 상태가 수렴하는 것은 다른 일이에요.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 38.912,
+      "source_end": 44.883
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 37.96018140589569,
+      "end": 46.67616780045351,
+      "start_sample": 1674044,
+      "end_sample": 2058419,
+      "spoken_text": "일 분 전까지의 규칙만으로는 정확히 일 분의 상태를 정할 수 없어요. 끝 시점에 대한 설명이 더 필요하죠.",
+      "text": "일 분 전까지의 규칙만으로는 정확히 일 분의 상태를 정할 수 없어요. 끝 시점에 대한 설명이 더 필요하죠.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 45.133,
+      "source_end": 55.855
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 46.956167800453514,
+      "end": 51.109206349206346,
+      "start_sample": 2070767,
+      "end_sample": 2253916,
+      "spoken_text": "무한히 빠른 전환을 허용한 이상적인 사고실험이에요.",
+      "text": "무한히 빠른 전환을 허용한 이상적인 사고실험이에요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 56.105,
+      "source_end": 60.991
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 51.38920634920635,
+      "end": 61.61795918367347,
+      "start_sample": 2266264,
+      "end_sample": 2717352,
+      "spoken_text": "이것만으로 모든 무한 과업이 불가능하다고 할 수는 없어요. 지금 시간의 극한을 묻는지, 상태의 극한을 묻는지 구별해 보세요.",
+      "text": "이것만으로 모든 무한 과업이 불가능하다고 할 수는 없어요. 지금 시간의 극한을 묻는지, 상태의 극한을 묻는지 구별해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 61.241,
+      "source_end": 72.647
+    }
+  ],
+  "thinkingStart": 18.074761904761903,
+  "thinkingEnd": 23.074761904761903,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.47:measured_TP=-8.13:measured_LRA=3.40:measured_thresh=-36.92:offset=-0.09",
+    "initial": {
+      "input_i": "-26.47",
+      "input_tp": "-8.13",
+      "input_lra": "3.40",
+      "input_thresh": "-36.92",
+      "output_i": "-19.91",
+      "output_tp": "-2.00",
+      "output_lra": "2.60",
+      "output_thresh": "-30.49",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.09"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "4b6db7228532395e2028edf49365a37fc3c7996958c66506cf2eb152f74382d9",
+  "mp3_sha256": "90ac51634f5308380820fce59e5f57e3fcbce9e816c4e8064f23a0f48cbfe794",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 8.749231346009765,
+  "listening_review": false,
+  "asr_review": false
+}

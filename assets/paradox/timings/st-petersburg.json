@@ -1,0 +1,224 @@
+{
+  "id": "st-petersburg",
+  "title": "상트페테르부르크 역설",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "8ca893319aabe902b0e1ff1964b2da23589ddff9eadbb2136cc6b654a9012be0",
+  "reviewed_content_sha256": "b543791ba1431e3bf1ed6969b02057437b2c4b452a2b1faf7d1e47be5fd06549",
+  "sample_rate": 44100,
+  "duration": 70.23061224489796,
+  "source_duration": 76.90449,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 3.991451247165533,
+      "start_sample": 11025,
+      "end_sample": 176023,
+      "spoken_text": "공정한 동전을 첫 앞면이 나올 때까지 던져요.",
+      "text": "공정한 동전을 첫 앞면까지 던집니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 4.596
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 4.211451247165533,
+      "end": 12.036439909297052,
+      "start_sample": 185725,
+      "end_sample": 530807,
+      "spoken_text": "첫 번째면 이 원, 두 번째면 사 원, 세 번째면 팔 원을 받아요. 상금은 두 배씩 늘어나지요.",
+      "text": "첫 앞면이 1·2·3번째면 상금은 2·4·8원입니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 4.846,
+      "source_end": 13.846
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 12.256439909297052,
+      "end": 15.97671201814059,
+      "start_sample": 540509,
+      "end_sample": 704573,
+      "spoken_text": "이 게임에는 얼마를 내고 참가하는 게 적절할까요?",
+      "text": "적절한 참가비는 얼마일까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 14.096,
+      "source_end": 18.653
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 16.19671201814059,
+      "end": 18.944195011337868,
+      "start_sample": 714275,
+      "end_sample": 835439,
+      "spoken_text": "평균 상금부터 생각해 보세요.",
+      "text": "평균 상금을 생각해 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 18.903,
+      "source_end": 21.951
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 19.164195011337867,
+      "end": 24.164195011337867,
+      "start_sample": 845141,
+      "end_sample": 1065641,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 22.201,
+      "source_end": 27.201
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 24.164195011337867,
+      "end": 30.183968253968253,
+      "start_sample": 1065641,
+      "end_sample": 1331113,
+      "spoken_text": "첫 앞면이 나올 확률은 이 분의 일, 사 분의 일, 팔 분의 일로 줄어요.",
+      "text": "첫 앞면의 시행 번호에 따라 확률이 절반씩 줄어듭니다.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 27.201,
+      "source_end": 33.644
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 30.463968253968254,
+      "end": 36.37777777777778,
+      "start_sample": 1343461,
+      "end_sample": 1604260,
+      "spoken_text": "각 확률에 상금을 곱하면 모두 일 원이에요. 이를 더하면 끝없이 커져요.",
+      "text": "각 경우가 기대값에 1원씩 더하므로 부분합이 발산합니다.",
+      "formula_keys": [
+        "step2",
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 33.894,
+      "source_end": 40.157
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 36.65777777777778,
+      "end": 41.169614512471654,
+      "start_sample": 1616608,
+      "end_sample": 1815580,
+      "spoken_text": "그런데 게임은 확률 일로, 유한한 횟수 안에 끝나요.",
+      "text": "유한한 시행에 끝날 확률은 1입니다.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 40.407,
+      "source_end": 45.162
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 41.449614512471655,
+      "end": 47.312335600907026,
+      "start_sample": 1827928,
+      "end_sample": 2086474,
+      "spoken_text": "기대 금액이 무한해도, 한 번에 무한한 상금을 받는다는 뜻은 아니에요.",
+      "text": "무한 기대값과 한 번의 실제 상금은 다릅니다.",
+      "formula_keys": [
+        "main",
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 45.412,
+      "source_end": 51.11
+    },
+    {
+      "cue_index": 10,
+      "phase": "explanation",
+      "start": 47.59233560090703,
+      "end": 54.68551020408163,
+      "start_sample": 2098822,
+      "end_sample": 2411631,
+      "spoken_text": "돈에서 얻는 만족이나 위험, 지급 가능한 상한을 고려하면 판단 기준도 달라져요.",
+      "text": "효용·위험·지급 상한에 따라 판단 모형이 달라집니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.0,
+      "source_start": 51.36,
+      "source_end": 59.489
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 54.96551020408163,
+      "end": 60.1333560090703,
+      "start_sample": 2423979,
+      "end_sample": 2651881,
+      "spoken_text": "계산된 기대 금액과 실제로 내고 싶은 참가비를 구별해 보세요.",
+      "text": "기대 금액과 지불 의사를 구별하세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 59.739,
+      "source_end": 65.442
+    },
+    {
+      "cue_index": 12,
+      "phase": "closing",
+      "start": 60.41335600907029,
+      "end": 69.58061224489796,
+      "start_sample": 2664229,
+      "end_sample": 3068505,
+      "spoken_text": "다섯 번까지만 던지고, 모두 뒷면이면 상금을 주지 않는다고 해 볼까요? 이 변형의 기대 상금은 오 원이에요.",
+      "text": "5번 모두 뒷면이면 0원인 변형의 기대 상금은 5원입니다.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 65.692,
+      "source_end": 76.122
+    }
+  ],
+  "thinkingStart": 19.164195011337867,
+  "thinkingEnd": 24.164195011337867,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-25.82:measured_TP=-5.20:measured_LRA=3.20:measured_thresh=-36.43:offset=-0.02",
+    "initial": {
+      "input_i": "-25.82",
+      "input_tp": "-5.20",
+      "input_lra": "3.20",
+      "input_thresh": "-36.43",
+      "output_i": "-19.98",
+      "output_tp": "-2.00",
+      "output_lra": "3.30",
+      "output_thresh": "-30.65",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.02"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "b7942574d3c216c7abc5335ea69fb9f7afe38a49035afee78df04c190b4ef4b4",
+  "mp3_sha256": "b425f3e880166fa2276ac91dc5bb3078899865d90859c9d26262b51b07db6488",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 9.166337888003909,
+  "listening_review": false,
+  "asr_review": false
+}

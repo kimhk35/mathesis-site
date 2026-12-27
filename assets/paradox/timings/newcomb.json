@@ -1,0 +1,214 @@
+{
+  "id": "newcomb",
+  "title": "뉴컴의 문제",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "944a0dd0e552c286f8e1e04e96bd478a2dbfde9083d92a5326f492d332f01fa4",
+  "reviewed_content_sha256": "56d60e41f7f812006f548b1ed9f9fa451d39b889cb41430eb4ca576550d85c06",
+  "sample_rate": 44100,
+  "duration": 72.95206349206349,
+  "source_duration": 77.635918,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 2.9857369614512472,
+      "start_sample": 11025,
+      "end_sample": 131671,
+      "spoken_text": "투명 상자에는 천 원이 있어요.",
+      "text": "투명 상자에는 1,000원이 있습니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 3.521
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 3.205736961451247,
+      "end": 9.587460317460318,
+      "start_sample": 141373,
+      "end_sample": 422807,
+      "spoken_text": "불투명 상자에는 예측자가 미리 넣어 둔 백만 원이 있거나, 아무것도 없어요.",
+      "text": "불투명 상자는 미리 채워져 있거나 비어 있습니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 3.771,
+      "source_end": 10.725
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 9.807460317460318,
+      "end": 20.01705215419501,
+      "start_sample": 432509,
+      "end_sample": 882752,
+      "spoken_text": "불투명 상자만 고를 거라고 예측했을 때만 백만 원을 넣었어요. 예측이 아주 정확하다면, 하나만 고를까요, 둘 다 고를까요?",
+      "text": "불투명 상자만 고를 것으로 예측한 때에만 100만 원을 넣었습니다. 무엇을 고를까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 10.975,
+      "source_end": 22.427
+    },
+    {
+      "cue_index": 4,
+      "phase": "thinking",
+      "start": 20.237052154195013,
+      "end": 25.237052154195013,
+      "start_sample": 892454,
+      "end_sample": 1112954,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 22.677,
+      "source_end": 27.677
+    },
+    {
+      "cue_index": 5,
+      "phase": "explanation",
+      "start": 25.237052154195013,
+      "end": 32.592403628117914,
+      "start_sample": 1112954,
+      "end_sample": 1437325,
+      "spoken_text": "불투명 상자의 금액을 고정해 비교하면, 두 상자를 받는 쪽이 언제나 천 원 더 많아요.",
+      "text": "같은 불투명 상자 금액을 고정하면 두 상자가 항상 1,000원 더 많습니다.",
+      "formula_keys": [
+        "main",
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 27.677,
+      "source_end": 35.205
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 32.872403628117915,
+      "end": 36.087437641723355,
+      "start_sample": 1449673,
+      "end_sample": 1591456,
+      "spoken_text": "이것이 두 상자를 고르자는 논거예요.",
+      "text": "각 고정 상태에서 두 상자가 유리하다는 지배 논거입니다.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 35.455,
+      "source_end": 38.965
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 36.367437641723356,
+      "end": 46.360952380952384,
+      "start_sample": 1603804,
+      "end_sample": 2044518,
+      "spoken_text": "한편 한 상자를 고르는 선택이, 상자가 채워졌다는 강한 증거라면, 그 선택의 조건부 기대 금액이 높아질 수 있어요.",
+      "text": "선택과 예측의 관련성을 반영하면 행동 조건부 기대 금액이 달라집니다.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 39.215,
+      "source_end": 48.797
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 46.64095238095238,
+      "end": 51.15326530612245,
+      "start_sample": 2056866,
+      "end_sample": 2255859,
+      "spoken_text": "이런 증거를 중시하면, 한 상자를 고를 이유가 생겨요.",
+      "text": "관련성이 충분히 강하면 조건부 기대 금액은 한 상자 쪽이 큽니다.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 49.047,
+      "source_end": 53.7
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 51.43326530612245,
+      "end": 55.731700680272105,
+      "start_sample": 2268207,
+      "end_sample": 2457768,
+      "spoken_text": "현재 선택이 과거의 상자를 바꾼다는 뜻은 아니에요.",
+      "text": "조건부 관련성이 현재 선택의 과거에 대한 인과적 영향을 뜻하지는 않습니다.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 53.95,
+      "source_end": 58.609
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 56.01170068027211,
+      "end": 64.2117006802721,
+      "start_sample": 2470116,
+      "end_sample": 2831736,
+      "spoken_text": "선택이 알려 주는 증거를 볼지, 선택으로 바꿀 수 있는 결과를 볼지에 따라 판단 원칙이 달라져요.",
+      "text": "증거에 따른 비교와 인과적 개입에 따른 비교를 구별합니다.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 58.859,
+      "source_end": 68.61
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 64.4917006802721,
+      "end": 72.3020634920635,
+      "start_sample": 2844084,
+      "end_sample": 3188521,
+      "spoken_text": "어느 쪽도 합의된 정답으로 서두르지 말고, 두 논거가 무엇을 고정해 비교하는지 살펴보세요.",
+      "text": "논쟁 중인 문제입니다. 각 논거가 고정하는 조건을 확인하세요.",
+      "formula_keys": [
+        "step1",
+        "step2"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 68.86,
+      "source_end": 76.854
+    }
+  ],
+  "thinkingStart": 20.237052154195013,
+  "thinkingEnd": 25.237052154195013,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.28:measured_TP=-7.05:measured_LRA=3.40:measured_thresh=-36.89:offset=-0.08",
+    "initial": {
+      "input_i": "-26.28",
+      "input_tp": "-7.05",
+      "input_lra": "3.40",
+      "input_thresh": "-36.89",
+      "output_i": "-19.92",
+      "output_tp": "-2.00",
+      "output_lra": "2.70",
+      "output_thresh": "-30.58",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.08"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "84af307b920dba5d9cbf6d00ab7f466cc45f2266cd7776b5bac6d5cac9008cb9",
+  "mp3_sha256": "ef2ffe34f1f61eeb1c13d0fb04056baf5e32d4a835070f9bbf048a3de1f03266",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 11.599740270001348,
+  "listening_review": false,
+  "asr_review": false
+}

@@ -1,0 +1,207 @@
+{
+  "id": "unexpected-exam",
+  "title": "예고된 깜짝 시험",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "0072432f39fbae0828e3d83fc1f5a4be3707f82371ed1dff78bec2e79855fa38",
+  "reviewed_content_sha256": "4f57da31c98c300ca71438875724101b9ef85e927c2daddb5dd2338c28ad2ed8",
+  "sample_rate": 44100,
+  "duration": 66.91950113378685,
+  "source_duration": 74.24,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 4.998798185941043,
+      "start_sample": 11025,
+      "end_sample": 220447,
+      "spoken_text": "선생님이 다음 주 평일 중 하루, 깜짝 시험을 보겠다고 해요.",
+      "text": "선생님이 다음 주 평일 중 하루, 깜짝 시험을 보겠다고 해요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 5.866
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 5.2187981859410435,
+      "end": 9.656961451247165,
+      "start_sample": 230149,
+      "end_sample": 425872,
+      "spoken_text": "시험 전날까지는 시험일을 알 수 없어야 한다고 덧붙였죠.",
+      "text": "시험 전날까지는 시험일을 알 수 없어야 한다고 덧붙였죠.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 6.116,
+      "source_end": 11.581
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 9.876961451247166,
+      "end": 15.388458049886621,
+      "start_sample": 435574,
+      "end_sample": 678631,
+      "spoken_text": "학생은 금요일부터 거꾸로 지우더니, 시험은 없다고 결론 내렸어요.",
+      "text": "학생은 금요일부터 거꾸로 지우더니, 시험은 없다고 결론 내렸어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 11.831,
+      "source_end": 18.12
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 15.608458049886622,
+      "end": 17.353809523809524,
+      "start_sample": 688333,
+      "end_sample": 765303,
+      "spoken_text": "정말 그럴까요?",
+      "text": "정말 그럴까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 18.37,
+      "source_end": 20.39
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 17.573809523809523,
+      "end": 22.573809523809523,
+      "start_sample": 775005,
+      "end_sample": 995505,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 20.64,
+      "source_end": 25.64
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 22.573809523809523,
+      "end": 31.085578231292516,
+      "start_sample": 995505,
+      "end_sample": 1370874,
+      "spoken_text": "목요일까지 시험이 없었다면 금요일밖에 없죠. 학생은 그래서 금요일은 깜짝 시험일 수 없다고 생각해요.",
+      "text": "목요일까지 시험이 없었다면 금요일밖에 없죠. 학생은 그래서 금요일은 깜짝 시험일 수 없다고 생각해요.",
+      "formula_keys": [
+        "step1",
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 25.64,
+      "source_end": 33.497
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 31.365578231292517,
+      "end": 34.402358276643994,
+      "start_sample": 1383222,
+      "end_sample": 1517144,
+      "spoken_text": "그다음에는 목요일도 지우려고 해요.",
+      "text": "그다음에는 목요일도 지우려고 해요.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 33.747,
+      "source_end": 37.303
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 34.68235827664399,
+      "end": 40.837981859410434,
+      "start_sample": 1529492,
+      "end_sample": 1800955,
+      "spoken_text": "그런데 수요일에 시험을 보면, 시험이 없다고 믿던 학생은 놀랄 수 있죠.",
+      "text": "그런데 수요일에 시험을 보면, 시험이 없다고 믿던 학생은 놀랄 수 있죠.",
+      "formula_keys": [],
+      "synthesis_speed": 1.0,
+      "source_start": 37.553,
+      "source_end": 44.454
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 41.11798185941043,
+      "end": 48.97190476190476,
+      "start_sample": 1813303,
+      "end_sample": 2159661,
+      "spoken_text": "이 분석에서는 발표를 믿는 것과, 그 발표로 미래에 무엇을 알 수 있는지가 서로 얽혀 있어요.",
+      "text": "이 분석에서는 발표를 믿는 것과, 그 발표로 미래에 무엇을 알 수 있는지가 서로 얽혀 있어요.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 44.704,
+      "source_end": 54.46
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 49.25190476190476,
+      "end": 55.10784580498866,
+      "start_sample": 2172009,
+      "end_sample": 2430256,
+      "spoken_text": "안다는 것이 무엇인지, 놀람을 어떻게 정했는지에 따라 해석이 달라져요.",
+      "text": "안다는 것이 무엇인지, 놀람을 어떻게 정했는지에 따라 해석이 달라져요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 54.71,
+      "source_end": 61.567
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 55.387845804988665,
+      "end": 66.26950113378685,
+      "start_sample": 2442604,
+      "end_sample": 2922485,
+      "spoken_text": "역산만으로 모든 문제가 끝났다고 할 수는 없어요. 각 단계에서 무엇을 안다고 가정했는지, 그 가정이 계속 유지되는지 살펴보세요.",
+      "text": "역산만으로 모든 문제가 끝났다고 할 수는 없어요. 각 단계에서 무엇을 안다고 가정했는지, 그 가정이 계속 유지되는지 살펴보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 61.817,
+      "source_end": 73.453
+    }
+  ],
+  "thinkingStart": 17.573809523809523,
+  "thinkingEnd": 22.573809523809523,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.23:measured_TP=-4.77:measured_LRA=3.90:measured_thresh=-36.72:offset=-0.19",
+    "initial": {
+      "input_i": "-26.23",
+      "input_tp": "-4.77",
+      "input_lra": "3.90",
+      "input_thresh": "-36.72",
+      "output_i": "-19.81",
+      "output_tp": "-2.00",
+      "output_lra": "3.60",
+      "output_thresh": "-30.38",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.19"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "64f4cb838e83554fe65ef4064bf084d12316b0943f375e97847fe9ec89410afb",
+  "mp3_sha256": "236b6fb4b12d0728603cee18b86d251637957f48868cde623e6f12dde7e2a98c",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 6.956760439003119,
+  "listening_review": false,
+  "asr_review": false
+}

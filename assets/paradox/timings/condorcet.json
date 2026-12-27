@@ -1,0 +1,240 @@
+{
+  "id": "condorcet",
+  "title": "콩도르세의 투표 역설",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "12031c56c8a73a7ec9cd9e2cde95f6a45222613dcd2f6b0fa59a320fbdd61ba6",
+  "reviewed_content_sha256": "a5d502f5dc961abc56f06994f7aee27ebe3f143b073814a7dacd998227e1c9f3",
+  "sample_rate": 44100,
+  "duration": 66.07537414965986,
+  "source_duration": 75.41551,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 8.629591836734694,
+      "start_sample": 11025,
+      "end_sample": 380565,
+      "spoken_text": "첫 사람의 순위는 에이, 비, 씨. 둘째는 비, 씨, 에이. 셋째는 씨, 에이, 비예요.",
+      "text": "첫 사람의 순위는 에이, 비, 씨. 둘째는 비, 씨, 에이. 셋째는 씨, 에이, 비예요.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 11.973
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 8.849591836734694,
+      "end": 11.487687074829932,
+      "start_sample": 390267,
+      "end_sample": 506607,
+      "spoken_text": "각자의 순위에는 모순이 없어요.",
+      "text": "각자의 순위에는 모순이 없어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 12.223,
+      "source_end": 15.13
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 11.707687074829932,
+      "end": 16.260839002267574,
+      "start_sample": 516309,
+      "end_sample": 717103,
+      "spoken_text": "두 후보씩 다수결로 비교해도, 집단 순위가 일관될까요?",
+      "text": "두 후보씩 다수결로 비교해도, 집단 순위가 일관될까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 15.38,
+      "source_end": 20.794
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 16.480839002267572,
+      "end": 18.427936507936508,
+      "start_sample": 726805,
+      "end_sample": 812672,
+      "spoken_text": "표를 따라가 보세요.",
+      "text": "표를 따라가 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 21.044,
+      "source_end": 23.303
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 18.647936507936507,
+      "end": 23.647936507936507,
+      "start_sample": 822374,
+      "end_sample": 1042874,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 23.553,
+      "source_end": 28.553
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 23.647936507936507,
+      "end": 27.810657596371883,
+      "start_sample": 1042874,
+      "end_sample": 1226450,
+      "spoken_text": "에이와 비를 비교하면, 에이가 이 대 일로 이겨요.",
+      "text": "에이와 비를 비교하면, 에이가 이 대 일로 이겨요.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 28.553,
+      "source_end": 32.961
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 28.090657596371884,
+      "end": 32.14700680272109,
+      "start_sample": 1238798,
+      "end_sample": 1417683,
+      "spoken_text": "비와 씨를 비교하면, 비가 이 대 일로 이겨요.",
+      "text": "비와 씨를 비교하면, 비가 이 대 일로 이겨요.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 33.211,
+      "source_end": 37.636
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 32.42700680272109,
+      "end": 37.18108843537415,
+      "start_sample": 1430031,
+      "end_sample": 1639686,
+      "spoken_text": "그런데 씨와 에이를 비교하면, 씨가 이 대 일로 이기죠.",
+      "text": "그런데 씨와 에이를 비교하면, 씨가 이 대 일로 이기죠.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 37.886,
+      "source_end": 43.063
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 37.46108843537415,
+      "end": 40.11528344671202,
+      "start_sample": 1652034,
+      "end_sample": 1769084,
+      "spoken_text": "다수의 선택이 순환하는 거예요.",
+      "text": "다수의 선택이 순환하는 거예요.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 43.313,
+      "source_end": 46.457
+    },
+    {
+      "cue_index": 10,
+      "phase": "explanation",
+      "start": 40.39528344671202,
+      "end": 48.38804988662132,
+      "start_sample": 1781432,
+      "end_sample": 2133913,
+      "spoken_text": "개인의 순위는 일관돼도, 다수결 결과를 이어 붙인 순위는 같은 성질을 유지하지 않을 수 있어요.",
+      "text": "개인의 순위는 일관돼도, 다수결 결과를 이어 붙인 순위는 같은 성질을 유지하지 않을 수 있어요.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 46.707,
+      "source_end": 55.759
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 48.66804988662132,
+      "end": 51.82501133786848,
+      "start_sample": 2146261,
+      "end_sample": 2285483,
+      "spoken_text": "모든 선거가 이렇다는 뜻은 아니에요.",
+      "text": "모든 선거가 이렇다는 뜻은 아니에요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 56.009,
+      "source_end": 60.093
+    },
+    {
+      "cue_index": 12,
+      "phase": "closing",
+      "start": 52.10501133786848,
+      "end": 58.15374149659864,
+      "start_sample": 2297831,
+      "end_sample": 2564580,
+      "spoken_text": "이 예에서는 어떤 두 후보부터 붙이는지에 따라, 마지막 승자가 달라져요.",
+      "text": "이 예에서는 어떤 두 후보부터 붙이는지에 따라, 마지막 승자가 달라져요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 60.343,
+      "source_end": 67.097
+    },
+    {
+      "cue_index": 13,
+      "phase": "closing",
+      "start": 58.43374149659864,
+      "end": 65.42537414965986,
+      "start_sample": 2576928,
+      "end_sample": 2885259,
+      "spoken_text": "대결 순서를 두 가지로 바꿔 계산해 보세요. 집계 규칙이 결과에 어떤 영향을 주나요?",
+      "text": "대결 순서를 두 가지로 바꿔 계산해 보세요. 집계 규칙이 결과에 어떤 영향을 주나요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 67.347,
+      "source_end": 74.632
+    }
+  ],
+  "thinkingStart": 18.647936507936507,
+  "thinkingEnd": 23.647936507936507,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.46:measured_TP=-7.50:measured_LRA=3.80:measured_thresh=-37.03:offset=-0.35",
+    "initial": {
+      "input_i": "-26.46",
+      "input_tp": "-7.50",
+      "input_lra": "3.80",
+      "input_thresh": "-37.03",
+      "output_i": "-19.65",
+      "output_tp": "-2.00",
+      "output_lra": "3.60",
+      "output_thresh": "-30.29",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.35"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "0f1b0a64d45d8737ec0e88903b526ab6a576758f024647abad7f448991f5716e",
+  "mp3_sha256": "78af24d5a8704b082f2c4e3b42ac84d2d41899cbcda50f6b3fda1f5443e90a30",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 8.976634154998465,
+  "listening_review": false,
+  "asr_review": false
+}

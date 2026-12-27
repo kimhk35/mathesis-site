@@ -1,0 +1,207 @@
+{
+  "id": "monty-hall",
+  "title": "몬티 홀 문제",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "c6ae7147cacca14a92ea56612d5adeb30fa2b36065341475033fe2763bf81fb6",
+  "reviewed_content_sha256": "5a13c63b60d48ef543ffd2b50cccd882ef4cda097354f686412c02ebb19ae1f4",
+  "sample_rate": 44100,
+  "duration": 62.05222222222222,
+  "source_duration": 75.937959,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 3.0895691609977325,
+      "start_sample": 11025,
+      "end_sample": 136250,
+      "spoken_text": "세 문 중 한 곳에 상품이 있어요.",
+      "text": "세 문 중 한 곳에 상품이 있어요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 3.507
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 3.3095691609977322,
+      "end": 10.309433106575964,
+      "start_sample": 145952,
+      "end_sample": 454646,
+      "spoken_text": "문 하나를 골랐어요. 정답을 아는 진행자는 다른 꽝 문을 열고, 늘 바꿀 기회를 줘요.",
+      "text": "문 하나를 골랐어요. 정답을 아는 진행자는 다른 꽝 문을 열고, 늘 바꿀 기회를 줘요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 3.757,
+      "source_end": 12.673
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 10.529433106575963,
+      "end": 13.6215873015873,
+      "start_sample": 464348,
+      "end_sample": 600712,
+      "spoken_text": "두 문이 남았으니, 이제 반반일까요?",
+      "text": "두 문이 남았으니, 이제 반반일까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 12.923,
+      "source_end": 15.973
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 13.841587301587301,
+      "end": 17.50668934240363,
+      "start_sample": 610414,
+      "end_sample": 772045,
+      "spoken_text": "처음에 맞힌 경우와 틀린 경우를 나눠 보세요.",
+      "text": "처음에 맞힌 경우와 틀린 경우를 나눠 보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 16.223,
+      "source_end": 22.024
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 17.726689342403628,
+      "end": 22.726689342403628,
+      "start_sample": 781747,
+      "end_sample": 1002247,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 22.274,
+      "source_end": 27.274
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 22.726689342403628,
+      "end": 27.94061224489796,
+      "start_sample": 1002247,
+      "end_sample": 1232181,
+      "spoken_text": "처음에 맞힐 확률은 삼 분의 일. 틀릴 확률은 삼 분의 이예요.",
+      "text": "처음에 맞힐 확률은 삼 분의 일. 틀릴 확률은 삼 분의 이예요.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 27.274,
+      "source_end": 32.976
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 28.22061224489796,
+      "end": 35.54392290249433,
+      "start_sample": 1244529,
+      "end_sample": 1567487,
+      "spoken_text": "처음에 맞혔다면 바꾸면 져요. 처음에 틀렸다면, 남은 꽝이 열리니까 바꾸면 이기죠.",
+      "text": "처음에 맞혔다면 바꾸면 져요. 처음에 틀렸다면, 남은 꽝이 열리니까 바꾸면 이기죠.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 33.226,
+      "source_end": 42.57
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 35.82392290249433,
+      "end": 40.19839002267574,
+      "start_sample": 1579835,
+      "end_sample": 1772749,
+      "spoken_text": "그러니 늘 바꾸는 전략은 삼 분의 이 확률로 이겨요.",
+      "text": "그러니 늘 바꾸는 전략은 삼 분의 이 확률로 이겨요.",
+      "formula_keys": [
+        "main",
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 42.82,
+      "source_end": 47.951
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 40.47839002267574,
+      "end": 49.86219954648526,
+      "start_sample": 1785097,
+      "end_sample": 2198923,
+      "spoken_text": "상품은 같은 확률로 놓여요. 진행자는 위치를 알고, 늘 고르지 않은 꽝 문을 열고, 바꿀 기회를 줘야 해요.",
+      "text": "상품은 같은 확률로 놓여요. 진행자는 위치를 알고, 늘 고르지 않은 꽝 문을 열고, 바꿀 기회를 줘야 해요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.0,
+      "source_start": 48.201,
+      "source_end": 60.612
+    },
+    {
+      "cue_index": 10,
+      "phase": "closing",
+      "start": 50.14219954648526,
+      "end": 56.04628117913832,
+      "start_sample": 2211271,
+      "end_sample": 2471641,
+      "spoken_text": "진행자가 아무 문이나 열었다가 우연히 꽝이 나온 상황은 다른 문제예요.",
+      "text": "진행자가 아무 문이나 열었다가 우연히 꽝이 나온 상황은 다른 문제예요.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 60.862,
+      "source_end": 68.272
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 56.32628117913832,
+      "end": 61.40222222222222,
+      "start_sample": 2483989,
+      "end_sample": 2707838,
+      "spoken_text": "남은 문만 보지 말고, 그 문이 남은 과정을 함께 살펴보세요.",
+      "text": "남은 문만 보지 말고, 그 문이 남은 과정을 함께 살펴보세요.",
+      "formula_keys": [],
+      "synthesis_speed": 1.02,
+      "source_start": 68.522,
+      "source_end": 75.146
+    }
+  ],
+  "thinkingStart": 17.726689342403628,
+  "thinkingEnd": 22.726689342403628,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-26.38:measured_TP=-6.65:measured_LRA=4.10:measured_thresh=-36.98:offset=-0.15",
+    "initial": {
+      "input_i": "-26.38",
+      "input_tp": "-6.65",
+      "input_lra": "4.10",
+      "input_thresh": "-36.98",
+      "output_i": "-19.85",
+      "output_tp": "-2.00",
+      "output_lra": "3.40",
+      "output_thresh": "-30.54",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.15"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "d9253368eee8b10a67909a1cd7abef37e881f40d2bbc7b06dcf9241d13531360",
+  "mp3_sha256": "8122a50cf8c0f122f9d9a429ce1906867a3f9e105166bc35953b13a15e14272d",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 6.327185319998534,
+  "listening_review": false,
+  "asr_review": false
+}

@@ -1,0 +1,227 @@
+{
+  "id": "sleeping-beauty",
+  "title": "잠자는 숲속의 미녀 문제",
+  "voice": "M1",
+  "synthetic": true,
+  "input_fingerprint": "4efee131444539c6c4024d871100cb3e259be396c1c4e48879b8a10644439f96",
+  "reviewed_content_sha256": "45fbbb0093b981d61c3f9d05ef8eb2957a1f410430fc704f90a72e3e73246a47",
+  "sample_rate": 44100,
+  "duration": 67.45566893424036,
+  "source_duration": 74.475102,
+  "captions": [
+    {
+      "cue_index": 1,
+      "phase": "question",
+      "start": 0.25,
+      "end": 6.414784580498866,
+      "start_sample": 11025,
+      "end_sample": 282892,
+      "spoken_text": "공정한 동전이 앞면이면 월요일 한 번, 뒷면이면 월요일과 화요일에 깨워요.",
+      "text": "공정한 동전: 앞면은 월요일 한 번, 뒷면은 월·화요일 두 번 깨어납니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 0.3,
+      "source_end": 7.565
+    },
+    {
+      "cue_index": 2,
+      "phase": "question",
+      "start": 6.6347845804988665,
+      "end": 10.270113378684806,
+      "start_sample": 292594,
+      "end_sample": 452912,
+      "spoken_text": "깨어나면 앞서 깬 기억도, 요일 정보도 없어요.",
+      "text": "이전 각성의 기억과 요일 정보가 없습니다.",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 7.815,
+      "source_end": 11.572
+    },
+    {
+      "cue_index": 3,
+      "phase": "question",
+      "start": 10.490113378684807,
+      "end": 15.104625850340136,
+      "start_sample": 462614,
+      "end_sample": 666114,
+      "spoken_text": "지금 깨어난 사람은 앞면일 가능성을 얼마라고 믿어야 할까요?",
+      "text": "깨어난 지금, 앞면에 대한 믿음은 얼마여야 할까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 11.822,
+      "source_end": 17.539
+    },
+    {
+      "cue_index": 4,
+      "phase": "question",
+      "start": 15.324625850340135,
+      "end": 17.888049886621314,
+      "start_sample": 675816,
+      "end_sample": 788863,
+      "spoken_text": "무엇을 세는지 생각해 보세요.",
+      "text": "실험을 셀까요, 각성 기록을 셀까요?",
+      "formula_keys": [],
+      "synthesis_speed": 1.06,
+      "source_start": 17.789,
+      "source_end": 21.067
+    },
+    {
+      "cue_index": 5,
+      "phase": "thinking",
+      "start": 18.108049886621316,
+      "end": 23.108049886621316,
+      "start_sample": 798565,
+      "end_sample": 1019065,
+      "spoken_text": "",
+      "text": "잠깐 생각해 보세요. 5초 뒤 해설이 이어집니다.",
+      "formula_keys": [],
+      "synthesis_speed": null,
+      "source_start": 21.317,
+      "source_end": 26.317
+    },
+    {
+      "cue_index": 6,
+      "phase": "explanation",
+      "start": 23.108049886621316,
+      "end": 28.442290249433107,
+      "start_sample": 1019065,
+      "end_sample": 1254305,
+      "spoken_text": "백 번의 실험에서 앞면과 뒷면이 쉰 번씩 나왔다고 해 볼게요.",
+      "text": "앞면 50회·뒷면 50회인 예시 기록을 가정합니다.",
+      "formula_keys": [
+        "main"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 26.317,
+      "source_end": 32.119
+    },
+    {
+      "cue_index": 7,
+      "phase": "explanation",
+      "start": 28.722290249433108,
+      "end": 33.50240362811791,
+      "start_sample": 1266653,
+      "end_sample": 1477456,
+      "spoken_text": "실험 하나를 고르게 뽑으면, 앞면 비율은 이 분의 일이에요.",
+      "text": "100개 실험을 균등 추출하면 앞면 비율은 이 분의 일입니다.",
+      "formula_keys": [
+        "step1"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 32.369,
+      "source_end": 37.03
+    },
+    {
+      "cue_index": 8,
+      "phase": "explanation",
+      "start": 33.78240362811791,
+      "end": 39.57922902494331,
+      "start_sample": 1489804,
+      "end_sample": 1745444,
+      "spoken_text": "깨어난 기록을 모으면, 앞면에서 쉰 개, 뒷면에서 백 개가 생겨요.",
+      "text": "앞면 실험은 기록 50개, 뒷면 실험은 기록 100개를 만듭니다.",
+      "formula_keys": [
+        "step2"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 37.28,
+      "source_end": 44.672
+    },
+    {
+      "cue_index": 9,
+      "phase": "explanation",
+      "start": 39.85922902494331,
+      "end": 44.65210884353741,
+      "start_sample": 1757792,
+      "end_sample": 1969158,
+      "spoken_text": "기록 하나를 고르게 뽑으면, 앞면 비율은 삼 분의 일이에요.",
+      "text": "150개 각성 기록을 균등 추출하면 앞면 비율은 삼 분의 일입니다.",
+      "formula_keys": [
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 44.922,
+      "source_end": 49.498
+    },
+    {
+      "cue_index": 10,
+      "phase": "explanation",
+      "start": 44.932108843537414,
+      "end": 49.39997732426304,
+      "start_sample": 1981506,
+      "end_sample": 2178539,
+      "spoken_text": "둘 다 맞는 계산이지만, 서로 다른 대상을 고른 거예요.",
+      "text": "두 값은 서로 다른 표본에 대한 정확한 계산입니다.",
+      "formula_keys": [
+        "step1",
+        "result"
+      ],
+      "synthesis_speed": 1.0,
+      "source_start": 49.748,
+      "source_end": 54.672
+    },
+    {
+      "cue_index": 11,
+      "phase": "closing",
+      "start": 49.679977324263035,
+      "end": 55.473333333333336,
+      "start_sample": 2190887,
+      "end_sample": 2446374,
+      "spoken_text": "깨어난 당사자의 믿음에 어느 관점을 적용할지는 논쟁으로 남아 있어요.",
+      "text": "원래의 믿음 문제에 어느 관점을 적용할지는 논쟁입니다.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 54.922,
+      "source_end": 60.898
+    },
+    {
+      "cue_index": 12,
+      "phase": "closing",
+      "start": 55.75333333333333,
+      "end": 66.80566893424036,
+      "start_sample": 2458722,
+      "end_sample": 2946130,
+      "spoken_text": "절반이라는 입장과 삼 분의 일이라는 입장이 왜 갈리는지 살펴보세요. 깨어났다는 사실에서 어떤 정보를 얻었는지가 쟁점이에요.",
+      "text": "절반주의와 삼분의일주의의 쟁점은 각성이 주는 정보와 믿음의 갱신입니다.",
+      "formula_keys": [
+        "caution"
+      ],
+      "synthesis_speed": 1.02,
+      "source_start": 61.148,
+      "source_end": 73.677
+    }
+  ],
+  "thinkingStart": 18.108049886621316,
+  "thinkingEnd": 23.108049886621316,
+  "settings": {
+    "lang": "ko",
+    "total_steps": 8,
+    "max_chunk_length": 115,
+    "silence_duration": 0.18
+  },
+  "normalization": {
+    "filter": "loudnorm=I=-20:TP=-2:LRA=9:linear=true:measured_I=-25.92:measured_TP=-7.89:measured_LRA=3.50:measured_thresh=-36.43:offset=-0.06",
+    "initial": {
+      "input_i": "-25.92",
+      "input_tp": "-7.89",
+      "input_lra": "3.50",
+      "input_thresh": "-36.43",
+      "output_i": "-19.94",
+      "output_tp": "-2.00",
+      "output_lra": "3.40",
+      "output_thresh": "-30.51",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.06"
+    }
+  },
+  "source_style_sha256": "a04c823cbda6dd1c7de131ec68fea83bbb70d7f29d61623304eb871e3b83b5a1",
+  "wav_sha256": "0cead6a0ffeb9c88167ab7b3d28636057bb38426e6935c6e416d5c11985df0dd",
+  "mp3_sha256": "800f0432f3f3d6b40a46016e2a1a8ca2fbe1d4752f7861cfb79bf7fdf22c4d7f",
+  "clipped_samples": 0,
+  "privacy": "ORT_DISABLE_TELEMETRY=1 present before Python startup; local-only model; existing network restrictions retained",
+  "runtime_seconds": 9.542746850987896,
+  "listening_review": false,
+  "asr_review": false
+}
