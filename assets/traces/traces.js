@@ -57,10 +57,10 @@
     const people = (x.p || []).map(id => { const p = D.people[id]; return `<a class='tr-person' href='${root}biography/index.html#${id}'><img src='${root}assets/portraits/2026-10/${id}-120.webp' alt='' width='45' height='60' loading='lazy'><span><b>${esc(p.ko)}</b><small>AI 회화 · ${esc(p.label)}</small></span></a>`; }).join('');
     box.innerHTML = `<div class='tr-watch'>
       <div class='tr-bar'><a class='tr-btn' href='#'>← 전시실로</a><span>${esc(D.rooms[x.r])}</span></div>
-      <video id='tr-v' controls playsinline preload='metadata' poster='../assets/traces/thumbs/${x.n}.webp' src='https://mathesis-traces-media.vercel.app/v/${x.n}.mp4'></video>
+      <video id='tr-v' controls playsinline preload='metadata' poster='../assets/traces/thumbs/${x.n}.webp' src='https://github.com/kimhk35/mathesis-site/releases/download/media-4.0/traces--v--${x.n}.mp4'></video>
       <p class='tr-err' id='tr-err' hidden>영상을 불러오지 못했어요. 잠시 뒤 다시 누르거나 아래에서 내려받아 보세요.</p>
       <h3><small>수학의 흔적 ${x.n} · ${esc(x.d)}</small>${esc(x.t)}</h3>
-      <div class='tr-btns'>${docs || "<span class='tr-soon'>수업 자료 준비 중</span>"}<a class='tr-btn' href='https://mathesis-traces-media.vercel.app/v/${x.n}.mp4' download>영상 내려받기</a></div>
+      <div class='tr-btns'>${docs || "<span class='tr-soon'>수업 자료 준비 중</span>"}<a class='tr-btn' href='https://github.com/kimhk35/mathesis-site/releases/download/media-4.0/traces--v--${x.n}.mp4' download>영상 내려받기</a></div>
       ${people ? `<div class='tr-people'><p>이 편과 이어지는 인물</p><div>${people}</div></div>` : ''}
       <div class='tr-nav'>${prev ? `<a class='tr-btn' href='#${prev.n}'>← ${prev.n} ${esc(prev.t)}</a>` : '<span></span>'}${next ? `<a class='tr-btn pri' href='#${next.n}'>${next.n} ${esc(next.t)} →</a>` : "<span class='tr-soon'>마지막 편까지 왔어요</span>"}</div>
     </div>`;
