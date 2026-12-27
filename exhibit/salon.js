@@ -8,6 +8,7 @@ const scenes={people:'bust',chronology:'clock',theorems:'gem',listen:'music',wor
 const url=n=>(window.MXFiles.mount+'/exhibit/scenes/')+n+'.webp';
 const point=link=>{
  if(!link||!link.href)return;
+ if(window.MXFiles.gallerySite&&link.href.startsWith(window.MXFiles.gallerySite))return 'gallery';
  const p=new URL(link.href,doc.baseURI).pathname.replace(/^\/mathesis-site\//,'/').replace(/\/index\.html$/,'').replace(/^\/|\/$/g,'')||'index';
  return catalog[p]?p:null;
 };

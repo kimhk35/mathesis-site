@@ -7,7 +7,7 @@ let en=H.lang==='en';try{en=localStorage.getItem('mathesis-lang')==='en'}catch{}
 const t=(a,b)=>en?b:a;
 const path=name=>window.MXFiles.mount+'/'+name+'/index.html';
 const art=(el,key)=>{if(data[key])el.dataset.portrait=key};
-function key(a){const p=new URL(a.href,location.href).pathname.replace(/^\/mathesis-site\//,'/').replace(/^\//,'').replace(/\/?index\.html$/,'').replace(/\/$/,'');return data[p]?p:p.split('/')[0]}
+function key(a){if(window.MXFiles.gallerySite&&a.href.startsWith(window.MXFiles.gallerySite))return 'gallery';const p=new URL(a.href,location.href).pathname.replace(/^\/mathesis-site\//,'/').replace(/^\//,'').replace(/\/?index\.html$/,'').replace(/\/$/,'');return data[p]?p:p.split('/')[0]}
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
 function link(name,cls,txt){const a=node('a',cls,txt||data[name][en?2:1]);a.href=path(name);art(a,name);return a}
 function icon(a,name){

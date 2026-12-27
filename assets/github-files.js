@@ -3,6 +3,7 @@
   'use strict';
   const base = new URL('../', document.currentScript.src);
   const mount = base.pathname.replace(/\/$/, '');
+  const gallerySite = 'https://kimhk35.github.io/mathesis-gallery/';
   const library = 'https://kimhk35.github.io/mathesis-library/';
   const docs = 'https://raw.githubusercontent.com/kimhk35/mathesis-library/materials/';
   const media = 'https://github.com/kimhk35/mathesis-site/releases/download/media-4.0/';
@@ -19,16 +20,38 @@
     try { u = new URL(value, document.baseURI); } catch { return value; }
     if (u.origin !== location.origin) return value;
     const path = localPath(u);
+    if (/^gallery(?:\/(?:index\.html)?)?$/.test(path)) {
+      const list = u.searchParams.get('menu') === 'awards' || ['grid','list'].includes(u.searchParams.get('view')) ||
+        ['#collection','#pg-archive-bar'].includes(u.hash);
+      return gallerySite + (list ? 'catalog.html' : u.hash ? 'index.html' : '') + u.search + u.hash;
+    }
     if (valid.has(path) || /^webtoon\/img\/[a-z0-9_/-]+\.webp$/i.test(path)) return direct(path) + u.hash;
     if (mount && !u.pathname.startsWith(mount + '/')) return mount + u.pathname + u.search + u.hash;
     return value;
   }
-  window.MXFiles = {url, base, library, docs, media, mount};
+  window.MXFiles = {url, base, library, docs, media, mount, gallerySite};
+  // The map reuses its Enter link for several destinations.
+  const former = new WeakMap();
   const fix = a => {
     const raw = a.getAttribute('href');
+    if (former.has(a) && !raw?.startsWith(gallerySite)) {
+      const previous = former.get(a);
+      for (const [key,value] of Object.entries(previous)) {
+        if (value === null) a.removeAttribute(key);
+        else a.setAttribute(key,value);
+      }
+      former.delete(a);
+    }
     if (!raw || !/^(?:\/|\.{0,2}\/)|\.(?:pdf|pptx|epub|mp4|mp3|html)(?:$|[?#])/i.test(raw)) return;
     const next = url(raw);
     if (raw !== next) a.setAttribute('href',next);
+    if (next.startsWith(gallerySite) && !former.has(a)) {
+      former.set(a, {target:a.getAttribute('target'),rel:a.getAttribute('rel'),title:a.getAttribute('title')});
+      a.target='_blank';
+      a.relList.add('noopener');
+      if (!a.title) a.title = document.documentElement.lang === 'en'
+        ? 'Open the portrait gallery in a new tab' : '독립 초상 갤러리에서 보기 (새 탭)';
+    }
   };
   const scan = el => {
     if (el.nodeType !== 1) return;
