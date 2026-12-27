@@ -4,11 +4,11 @@
 <meta charset='utf-8'>
 <meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover'>
 <meta name='theme-color' content='#080c15'>
-<title>MATHESIS 4.0 수학사 아틀라스 소개 영상</title>
-<meta name='description' content='피타고라스에서 테렌스 타오까지 2600년 수학사를 잇는 MATHESIS의 지도와 명예의 전당을 영상으로 만나 보세요.'>
+<title>별에 닿지 않고 | MATHESIS 공식 티저</title>
+<meta name='description' content='별까지의 거리에서 시작해 2600년의 수학사를 만나는 온라인 수학박물관 MATHESIS의 54초 티저입니다.'>
 <link rel='canonical' href='https://mathesis.mathmckay.kr/intro/'>
-<meta property='og:title' content='MATHESIS 수학사 아틀라스 소개 영상'>
-<meta property='og:image' content='https://mathesis.mathmckay.kr/intro/poster.jpg'>
+<meta property='og:title' content='별에 닿지 않고 | MATHESIS 공식 티저'>
+<meta property='og:image' content='https://mathesis.mathmckay.kr/intro/parallax.jpg'>
 <meta property='og:type' content='video.other'>
 <meta property='og:url' content='https://mathesis.mathmckay.kr/intro/'>
 <link rel='icon' href='../assets/favicon.svg'>
@@ -40,6 +40,12 @@ p{color:#c4ccda;font-size:1rem;line-height:1.6;margin:.45rem 0 0}
 #failure a{text-decoration:underline}
 @media(max-width:600px){.brand{font-size:1rem;letter-spacing:.11em;gap:6px}.brand svg{width:25px}.meta{gap:7px;font-size:.875rem}time{padding-left:7px;font-size:.875rem}footer{align-items:flex-start;flex-direction:column}.explore{width:100%}#watch span{font-size:.92rem;padding:.65rem 1.05rem}}
 @media(orientation:landscape) and (max-height:540px){body{padding-block:8px}header{padding-bottom:5px}video{max-height:calc(100svh - 58px)}footer{padding-top:10px}.frame{border-radius:5px}}
+.paths{display:flex;align-items:center;justify-content:flex-start;gap:14px 22px;flex-wrap:wrap;font-size:15px}
+.paths a:hover{text-decoration:underline;text-underline-offset:5px}
+.paths .explore{font-weight:600;background:#edce91;border:1px solid #f5dfb4;color:#101722}
+.paths .explore:hover{text-decoration:none;background:#f6e1b4}
+.meta{font-size:14px}
+@media(max-width:600px){.paths{width:100%;font-size:14px}.paths a:not(.explore){padding:7px 0}.meta span{display:none}.frame{border-radius:5px}}
 </style>
 <link rel="stylesheet" href="../exhibit/materials.css"><link rel="stylesheet" href="../exhibit/museum.css"><link rel="stylesheet" href="../exhibit/salon.css"><script src="../exhibit/before.js"></script><script defer src="../exhibit/catalog.js"></script><script defer src="../exhibit/salon.js"></script><script defer src="../exhibit/museum.js"></script>
 </head>
@@ -49,19 +55,23 @@ p{color:#c4ccda;font-size:1rem;line-height:1.6;margin:.45rem 0 0}
     <a class='brand' href='../' aria-label='MATHESIS 홈'>
       <svg aria-hidden='true' viewBox='0 0 32 32' stroke='currentColor' fill='none' stroke-width='1.4'><circle cx='12' cy='18' r='8'/><circle cx='20' cy='18' r='8'/><path d='M12 18 L20 18 L16 11.07 Z'/></svg>MATHESIS
     </a>
-    <div class='meta'><span data-en='Korean audio and captions'>한국어 음성 및 자막</span><time datetime='PT53.6S'>0:54</time></div>
+    <div class='meta'><span data-en='Original teaser'>오리지널 티저</span><time datetime='PT54S'>0:54</time></div>
   </header>
   <div class='frame'>
-    <video width='1280' height='720' aria-labelledby='title' controls playsinline preload='none' poster='poster.jpg' src='mathesis-intro.mp4'><a href='mathesis-intro.mp4'>MP4</a></video>
+    <video width='1920' height='1080' aria-labelledby='title' controls playsinline preload='none' poster='parallax.jpg' src='parallax.mp4'><a href='parallax.mp4'>MP4</a></video>
     <button id='watch' type='button' hidden>
-      <span><svg width='16' height='16' viewBox='0 0 20 20' aria-hidden='true'><path fill='currentColor' d='M4 2 18 10 4 18Z'/></svg><b data-en='Play video'>영상 재생</b></span>
+      <span><svg width='16' height='16' viewBox='0 0 20 20' aria-hidden='true'><path fill='currentColor' d='M4 2 18 10 4 18Z'/></svg><b data-en='Play teaser'>티저 재생</b></span>
     </button>
   </div>
-  <p id='failure' role='status' hidden><a href='mathesis-intro.mp4' data-en='Open the video file directly'>영상 파일 직접 열기</a></p>
+  <p id='failure' role='status' hidden><a href='parallax.mp4' data-en='Open the video file directly'>영상 파일 직접 열기</a></p>
   <footer>
-    <div><h1 id='title' data-en='Introducing the Atlas of Mathematical Lineage'>수학사 아틀라스 소개 영상</h1>
-    <p data-en='Follow the links between thinkers from Pythagoras to Terence Tao.'>피타고라스에서 테렌스 타오까지 2600년 수학사의 계보를 따라가 보세요.</p></div>
-    <a class='explore' href='../atlas/index.html' data-en='Open the atlas'>수학의 지도 열기</a>
+    <div><h1 id='title' data-en='Beyond Our Reach'>별에 닿지 않고</h1>
+    <p data-en='How do you measure the distance to a star without ever reaching it?'>별에 닿지 않고 거리를 잴 수 있을까?</p></div>
+    <nav class='paths' aria-label='관람 바로가기'>
+      <a class='explore' href='../gallery/' data-en='Enter the portrait gallery'>초상 갤러리 걷기</a>
+      <a href='../atlas/index.html' data-en='Open the atlas'>수학의 지도 열기</a>
+      <a href='mathesis-intro.mp4' data-en='Previous narrated film'>기존 해설 영상</a>
+    </nav>
   </footer>
 </main>
 <script src='player.js'></script>

@@ -1,3 +1,5 @@
+import {Promenade} from './promenade.js';
+let tour;
 import {PortraitRoom} from './space.js';
 
 const collection=window.portraitCollection;
@@ -60,9 +62,10 @@ function select(position,options={}){
   if(!options.initial&&!viewer.open)savePosition()
 }
 function savePosition(){
+  if(tour?.active){tour.writeLink(tour.focus?.p);return}
   try{
     const url=new URL(location.href);
-    url.searchParams.delete('view');url.searchParams.delete('menu');url.searchParams.delete('era');
+    url.searchParams.delete('walk');url.searchParams.delete('view');url.searchParams.delete('menu');url.searchParams.delete('era');
     url.searchParams.set('portrait',walk[active].id);url.hash='';
     history.replaceState(null,'',url)
   }catch{}
@@ -101,6 +104,7 @@ get('seek').oninput=e=>{
 };
 
 function showDirectory(search){
+  tour?.cancel();
   stop();
   get('query').value='';
   text('directory-title',search?'인물 찾기':'전시실 선택');
@@ -133,8 +137,15 @@ function entries(){
 function choose(btn){
   if(!btn)return;
   directory.close();
-  if(space.close)zoom(false);
-  select(Number(btn.dataset.position));stage.focus({preventScroll:true})
+  const pos=Number(btn.dataset.position);
+  if(tour?.active){
+    const piece=tour.atlas.art.get(walk[pos].id);
+    tour.enter(piece.room,get('query').value.trim()?piece:null)
+  }else{
+    if(space.close)zoom(false);
+    select(pos)
+  }
+  stage.focus({preventScroll:true})
 }
 get('options').onclick=e=>choose(e.target.closest('button[data-position]'));
 get('close').onclick=()=>directory.close();
@@ -163,7 +174,7 @@ async function full(state){
 document.addEventListener('fullscreenchange',()=>screenIcon(!!document.fullscreenElement));
 get('screen').onclick=()=>full(!expanded());
 function catalog(event){
-  event?.preventDefault();stop();
+  event?.preventDefault();stop();tour?.cancel();
   if(expanded())full(false);
   const target=get('archive-bar');
   target.scrollIntoView({block:'start',behavior:reduced()?'instant':'smooth'});
@@ -175,6 +186,12 @@ get('return').onclick=e=>{
   e.preventDefault();savePosition();window.scrollTo({top:0,behavior:reduced()?'instant':'smooth'});stage.focus({preventScroll:true})
 };
 window.addEventListener('gallery-return',e=>{
+  if(tour?.active){
+    const item=tour.atlas.art.get(e.detail);
+    if(item&&tour.focus!==item)tour.enter(item.room,item,false);
+    if(item)tour.writeLink(item.p);
+    return
+  }
   if(positions.has(e.detail))select(positions.get(e.detail),{instant:true})
 });
 const visit=document.createElement('button');
@@ -184,20 +201,23 @@ visit.onclick=()=>{
   const id=decodeURIComponent(location.hash.slice(1));
   if(!positions.has(id))return;
   viewer.addEventListener('close',()=>{
-    select(positions.get(id),{instant:true});
+    if(tour?.active){const item=tour.atlas.art.get(id);tour.enter(item.room,item)}
+    else select(positions.get(id),{instant:true});
     window.scrollTo({top:0,behavior:'instant'});stage.focus({preventScroll:true})
   },{once:true});
   viewer.close()
 };
 viewer.addEventListener('close',()=>{
-  if(visible)savePosition()
+  if(visible&&!tour?.active)savePosition()
 });
 
 stage.addEventListener('pointerdown',e=>{
+  if(tour?.active)return;
   if(e.target.closest('button')||e.button!==0||!e.isPrimary)return;
   stop();drag={x:e.clientX,y:e.clientY,id:e.pointerId,dir:0};stage.setPointerCapture(e.pointerId)
 });
 stage.addEventListener('pointermove',e=>{
+  if(tour?.active)return;
   if(!drag){
     if(e.pointerType==='mouse')stage.style.cursor=space.hit(e.clientX,e.clientY)?'pointer':'grab';
     return
@@ -221,7 +241,7 @@ function endDrag(e){if(drag&&e.pointerId===drag.id){drag=null;space.go(walk[acti
 stage.addEventListener('pointercancel',endDrag);
 stage.addEventListener('lostpointercapture',endDrag);
 document.addEventListener('keydown',e=>{
-  if(!visible||directory.open||viewer.open||e.metaKey||e.altKey||e.ctrlKey||e.isComposing||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+  if(tour?.active||!visible||directory.open||viewer.open||e.metaKey||e.altKey||e.ctrlKey||e.isComposing||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
   switch(e.key){
     case 'ArrowLeft':step(-1);break;
     case 'ArrowRight':step(1);break;
@@ -237,8 +257,37 @@ document.addEventListener('keydown',e=>{
 new IntersectionObserver(([entry])=>{
   visible=entry.intersectionRatio>.36;
   document.body.classList.toggle('pg-active',visible);
-  if(!visible)stop()
+  if(!visible){stop();tour?.cancel()}
 },{threshold:[0,.36,1]}).observe(hall);
 if(params.get('menu')==='awards'||['grid','list'].includes(params.get('view'))||location.hash==='#collection'||location.hash==='#pg-archive-bar'){
   if(!viewer.open)requestAnimationFrame(()=>get('archive-bar').scrollIntoView({behavior:'instant'}))
+}
+
+// Walk-in visitors enter the connected museum. Portrait permalinks keep their close-up.
+function walking(id,code){
+  stop();drag=null;
+  if(space.close){space.close=false;get('near').setAttribute('aria-pressed','false');icon(get('near'),'plus','가까이 보기');get('near').querySelector('span').textContent='가까이'}
+  if(!tour)tour=new Promenade({
+    hall,stage,eras:rooms,visible:()=>visible,reduced,
+    onRoom:place=>{
+      room=place.row;active=positions.get(place.members[0].id);hall.dataset.roomId=room.id;
+      text('room-num','GALLERY '+place.code);text('era',room.ko);
+      get('rooms').setAttribute('aria-label',room.ko+' 전시실 변경')
+    },
+    onFind:()=>showDirectory(true),
+    onRead:p=>collection.openViewer(p.id,walk.map(x=>x.id)),
+    onEscape:()=>{if(expanded())full(false)},
+    onSwitch:p=>{
+      tour.stop();wing='';select(positions.get(p.id),{instant:true});
+      stage.focus({preventScroll:true})
+    }
+  });
+  tour.start(id,code)
+}
+document.getElementById('mw-enter').onclick=()=>{
+  walking(walk[active].id);tour.writeLink(walk[active]);stage.focus({preventScroll:true})
+};
+if(params.has('walk')||(!params.has('portrait')&&!viewer.open&&!params.has('menu')&&!params.has('view')&&!location.hash)){
+  const code=params.get('walk')||(params.has('era')?numbers(room.index+1)+'A':null);
+  walking(params.get('portrait'),code)
 }
