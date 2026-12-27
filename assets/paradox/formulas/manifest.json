@@ -1,0 +1,1410 @@
+{
+  "common/frac13": {
+    "tex": "\\frac{1}{3}",
+    "svg": "common--frac13.svg",
+    "png": "common--frac13.png",
+    "width": 138,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "common/frac23": {
+    "tex": "\\frac{2}{3}",
+    "svg": "common--frac23.svg",
+    "png": "common--frac23.png",
+    "width": 138,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "common/frac12": {
+    "tex": "\\frac{1}{2}",
+    "svg": "common--frac12.svg",
+    "png": "common--frac12.png",
+    "width": 140,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "common/frac14": {
+    "tex": "\\frac{1}{4}",
+    "svg": "common--frac14.svg",
+    "png": "common--frac14.png",
+    "width": 140,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "common/frac59": {
+    "tex": "\\frac{5}{9}",
+    "svg": "common--frac59.svg",
+    "png": "common--frac59.png",
+    "width": 138,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "common/frac16": {
+    "tex": "\\frac{1}{6}",
+    "svg": "common--frac16.svg",
+    "png": "common--frac16.png",
+    "width": 138,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "common/frac1009": {
+    "tex": "\\frac{100}{9}",
+    "svg": "common--frac1009.svg",
+    "png": "common--frac1009.png",
+    "width": 284,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "common/infinity": {
+    "tex": "\\infty",
+    "svg": "common--infinity.svg",
+    "png": "common--infinity.png",
+    "width": 663,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "common/n": {
+    "tex": "n",
+    "svg": "common--n.svg",
+    "png": "common--n.png",
+    "width": 398,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "common/nplus1": {
+    "tex": "n+1",
+    "svg": "common--nplus1.svg",
+    "png": "common--nplus1.png",
+    "width": 932,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "common/twon": {
+    "tex": "2n",
+    "svg": "common--twon.svg",
+    "png": "common--twon.png",
+    "width": 488,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "common/nsquared": {
+    "tex": "n^2",
+    "svg": "common--nsquared.svg",
+    "png": "common--nsquared.png",
+    "width": 348,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "monty-hall/main": {
+    "tex": "P(W_{\\mathrm{switch}})=\\frac{2}{3}",
+    "svg": "monty-hall--main.svg",
+    "png": "monty-hall--main.png",
+    "width": 995,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "monty-hall/step1": {
+    "tex": "P(C)=\\frac{1}{3},\\quad P(C^{c})=\\frac{2}{3}",
+    "svg": "monty-hall--step1.svg",
+    "png": "monty-hall--step1.png",
+    "width": 1612,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "monty-hall/step2": {
+    "tex": "W_{\\mathrm{switch}}=C^{c}",
+    "svg": "monty-hall--step2.svg",
+    "png": "monty-hall--step2.png",
+    "width": 1879,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "monty-hall/result": {
+    "tex": "P(W_{\\mathrm{stay}})=\\frac{1}{3}<\\frac{2}{3}=P(W_{\\mathrm{switch}})",
+    "svg": "monty-hall--result.svg",
+    "png": "monty-hall--result.png",
+    "width": 2085,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "monty-hall/caution": {
+    "tex": "P(C\\mid G,\\mathrm{random\\ host})=\\frac{1\\cdot\\frac13}{1\\cdot\\frac13+\\frac12\\cdot\\frac23}=\\frac12",
+    "svg": "monty-hall--caution.svg",
+    "png": "monty-hall--caution.png",
+    "width": 2025,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "zeno-achilles/main": {
+    "tex": "t=\\frac{d}{v_A-v_T}",
+    "svg": "zeno-achilles--main.svg",
+    "png": "zeno-achilles--main.png",
+    "width": 750,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "zeno-achilles/step1": {
+    "tex": "x_A(t)=10t,\\qquad x_T(t)=100+t",
+    "svg": "zeno-achilles--step1.svg",
+    "png": "zeno-achilles--step1.png",
+    "width": 4252,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "zeno-achilles/step2": {
+    "tex": "T_N=\\sum_{k=0}^{N-1}10\\left(\\frac1{10}\\right)^k=\\frac{100}{9}\\left(1-10^{-N}\\right)",
+    "svg": "zeno-achilles--step2.svg",
+    "png": "zeno-achilles--step2.png",
+    "width": 1688,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "zeno-achilles/result": {
+    "tex": "\\lim_{N\\to\\infty}T_N=\\frac{100}{9}\\ \\mathrm{s}\\approx11.11\\ \\mathrm{s}",
+    "svg": "zeno-achilles--result.svg",
+    "png": "zeno-achilles--result.png",
+    "width": 1669,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "zeno-achilles/caution": {
+    "tex": "d>0,\\quad v_A>v_T;\\qquad v_A=v_T\\Rightarrow x_T(t)-x_A(t)=d",
+    "svg": "zeno-achilles--caution.svg",
+    "png": "zeno-achilles--caution.png",
+    "width": 6746,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "hilbert-hotel/main": {
+    "tex": "\\lvert\\mathbb N\\rvert=\\lvert\\mathbb N\\sqcup\\mathbb N\\rvert",
+    "svg": "hilbert-hotel--main.svg",
+    "png": "hilbert-hotel--main.png",
+    "width": 1719,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "hilbert-hotel/step1": {
+    "tex": "f(n)=n+1,\\qquad f(\\mathbb N)=\\{2,3,4,\\ldots\\}",
+    "svg": "hilbert-hotel--step1.svg",
+    "png": "hilbert-hotel--step1.png",
+    "width": 4926,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "hilbert-hotel/step2": {
+    "tex": "f(n)=2n,\\qquad g(k)=2k-1",
+    "svg": "hilbert-hotel--step2.svg",
+    "png": "hilbert-hotel--step2.png",
+    "width": 3798,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "hilbert-hotel/result": {
+    "tex": "2\\mathbb N\\sqcup(2\\mathbb N-1)=\\mathbb N",
+    "svg": "hilbert-hotel--result.svg",
+    "png": "hilbert-hotel--result.png",
+    "width": 2434,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "hilbert-hotel/caution": {
+    "tex": "\\mathbb N=\\{1,2,3,\\ldots\\},\\qquad \\nexists\\max\\mathbb N",
+    "svg": "hilbert-hotel--caution.svg",
+    "png": "hilbert-hotel--caution.png",
+    "width": 3894,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "birthday/main": {
+    "tex": "P(\\mathrm{match})=1-\\prod_{k=0}^{22}\\frac{365-k}{365}",
+    "svg": "birthday--main.svg",
+    "png": "birthday--main.png",
+    "width": 1250,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "birthday/step1": {
+    "tex": "\\binom{23}{2}=\\frac{23\\cdot22}{2}=253",
+    "svg": "birthday--step1.svg",
+    "png": "birthday--step1.png",
+    "width": 1226,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "birthday/step2": {
+    "tex": "P(\\mathrm{distinct})=1\\cdot\\frac{364}{365}\\cdot\\frac{363}{365}\\cdots\\frac{343}{365}",
+    "svg": "birthday--step2.svg",
+    "png": "birthday--step2.png",
+    "width": 2245,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "birthday/result": {
+    "tex": "P(\\mathrm{match})\\approx0.507297\\approx50.73\\%",
+    "svg": "birthday--result.svg",
+    "png": "birthday--result.png",
+    "width": 4143,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "birthday/caution": {
+    "tex": "P(\\mathrm{match\\ my\\ date})=1-\\left(\\frac{364}{365}\\right)^{22}\\approx5.86\\%",
+    "svg": "birthday--caution.svg",
+    "png": "birthday--caution.png",
+    "width": 2219,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "banach-tarski/main": {
+    "tex": "B\\sim B_1\\sqcup B_2,\\qquad B_1\\cong B_2\\cong B",
+    "svg": "banach-tarski--main.svg",
+    "png": "banach-tarski--main.png",
+    "width": 4741,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "banach-tarski/step1": {
+    "tex": "B=\\bigsqcup_{i=1}^{m}A_i,\\qquad m<\\infty",
+    "svg": "banach-tarski--step1.svg",
+    "png": "banach-tarski--step1.png",
+    "width": 1084,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "banach-tarski/step2": {
+    "tex": "\\bigsqcup_{i=1}^{m}g_i(A_i)=B_1\\sqcup B_2",
+    "svg": "banach-tarski--step2.svg",
+    "png": "banach-tarski--step2.png",
+    "width": 941,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "banach-tarski/result": {
+    "tex": "\\left(\\forall i,\\ A_i\\in\\mathcal L^3\\right)\\Rightarrow V(B)=\\sum_i V(A_i)=2V(B)",
+    "svg": "banach-tarski--result.svg",
+    "png": "banach-tarski--result.png",
+    "width": 2732,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "banach-tarski/caution": {
+    "tex": "0<V(B)<\\infty\\quad\\Rightarrow\\quad\\exists i:\\ A_i\\notin\\mathcal L^3",
+    "svg": "banach-tarski--caution.svg",
+    "png": "banach-tarski--caution.png",
+    "width": 4088,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "bertrand-box/main": {
+    "tex": "P(GG\\mid G)=\\frac{P(G\\mid GG)P(GG)}{P(G)}",
+    "svg": "bertrand-box--main.svg",
+    "png": "bertrand-box--main.png",
+    "width": 1775,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "bertrand-box/step1": {
+    "tex": "P(\\mathrm{box},\\mathrm{coin})=\\frac13\\cdot\\frac12=\\frac16",
+    "svg": "bertrand-box--step1.svg",
+    "png": "bertrand-box--step1.png",
+    "width": 1690,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "bertrand-box/step2": {
+    "tex": "P(G)=\\frac13\\cdot1+\\frac13\\cdot\\frac12+\\frac13\\cdot0=\\frac12",
+    "svg": "bertrand-box--step2.svg",
+    "png": "bertrand-box--step2.png",
+    "width": 2239,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "bertrand-box/result": {
+    "tex": "P(GG\\mid G)=\\frac{1\\cdot\\frac{1}{3}}{\\frac{1}{2}}=\\frac{2}{3}",
+    "svg": "bertrand-box--result.svg",
+    "png": "bertrand-box--result.png",
+    "width": 1133,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "bertrand-box/caution": {
+    "tex": "P_{\\mathrm{guide}}(GG\\mid G)=\\frac{1\\cdot\\frac{1}{2}}{1}=\\frac{1}{2}",
+    "svg": "bertrand-box--caution.svg",
+    "png": "bertrand-box--caution.png",
+    "width": 1581,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "bertrand/main": {
+    "tex": "L=2\\sqrt{R^2-r^2}>\\sqrt{3}R\\iff r<\\frac{R}{2}",
+    "svg": "bertrand--main.svg",
+    "png": "bertrand--main.png",
+    "width": 2383,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "bertrand/step1": {
+    "tex": "P_{\\mathrm{end}}(L>\\sqrt{3}R)=\\frac{\\frac{2\\pi R}{3}}{2\\pi R}=\\frac{1}{3}",
+    "svg": "bertrand--step1.svg",
+    "png": "bertrand--step1.png",
+    "width": 1573,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "bertrand/step2": {
+    "tex": "P_{\\mathrm{dist}}\\!\\left(r<\\frac{R}{2}\\right)=\\frac{\\frac{R}{2}}{R}=\\frac{1}{2}",
+    "svg": "bertrand--step2.svg",
+    "png": "bertrand--step2.png",
+    "width": 1294,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "bertrand/result": {
+    "tex": "P_{\\mathrm{area}}\\!\\left(r<\\frac{R}{2}\\right)=\\frac{\\pi\\left(\\frac{R}{2}\\right)^2}{\\pi R^2}=\\frac{1}{4}",
+    "svg": "bertrand--result.svg",
+    "png": "bertrand--result.png",
+    "width": 1422,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "bertrand/caution": {
+    "tex": "U\\sim\\operatorname{Unif}(0,1):\\quad r_{\\mathrm{dist}}=RU,\\qquad r_{\\mathrm{area}}=R\\sqrt U",
+    "svg": "bertrand--caution.svg",
+    "png": "bertrand--caution.png",
+    "width": 4931,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "boy-girl/main": {
+    "tex": "P(BB\\mid B_1\\cup B_2)=\\frac{P(BB)}{P(B_1\\cup B_2)}=\\frac{\\frac{1}{4}}{\\frac{3}{4}}=\\frac{1}{3}",
+    "svg": "boy-girl--main.svg",
+    "png": "boy-girl--main.png",
+    "width": 2011,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "boy-girl/step1": {
+    "tex": "\\Omega=\\{BB,BG,GB,GG\\},\\qquad P(\\omega)=\\frac14",
+    "svg": "boy-girl--step1.svg",
+    "png": "boy-girl--step1.png",
+    "width": 2580,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "boy-girl/step2": {
+    "tex": "\\Omega_{\\ge1B}=\\{BB,BG,GB\\},\\qquad P(B_1\\cup B_2)=\\frac34",
+    "svg": "boy-girl--step2.svg",
+    "png": "boy-girl--step2.png",
+    "width": 2935,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "boy-girl/result": {
+    "tex": "P(BB\\mid B_1)=\\frac{\\frac{1}{4}}{\\frac{1}{2}}=\\frac{1}{2}",
+    "svg": "boy-girl--result.svg",
+    "png": "boy-girl--result.png",
+    "width": 1048,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "boy-girl/caution": {
+    "tex": "P(BB\\mid B_{\\mathrm{observed}})=\\frac{\\frac{1}{4}\\cdot1}{\\frac{1}{4}\\cdot1+\\frac{1}{2}\\cdot\\frac{1}{2}}=\\frac{1}{2}",
+    "svg": "boy-girl--caution.svg",
+    "png": "boy-girl--caution.png",
+    "width": 1798,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "braess/main": {
+    "tex": "t(x)=\\frac{x}{100},\\qquad D=4000",
+    "svg": "braess--main.svg",
+    "png": "braess--main.png",
+    "width": 1905,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "braess/step1": {
+    "tex": "T_{\\mathrm{before}}=\\frac{2000}{100}+45=65",
+    "svg": "braess--step1.svg",
+    "png": "braess--step1.png",
+    "width": 1590,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "braess/step2": {
+    "tex": "T_{\\mathrm{after}}=\\frac{4000}{100}+0+\\frac{4000}{100}=80",
+    "svg": "braess--step2.svg",
+    "png": "braess--step2.png",
+    "width": 1979,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "braess/result": {
+    "tex": "T_{\\mathrm{deviate}}=40+45=85>80",
+    "svg": "braess--result.svg",
+    "png": "braess--result.png",
+    "width": 4352,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "braess/caution": {
+    "tex": "\\bar T(z)=65-\\frac{z}{800}+\\frac{z^2}{800000},\\quad\\min_{0\\le z\\le4000}\\bar T(z)=64.6875",
+    "svg": "braess--caution.svg",
+    "png": "braess--caution.png",
+    "width": 2993,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "coastline/main": {
+    "tex": "L_n=L_0\\left(\\frac43\\right)^n",
+    "svg": "coastline--main.svg",
+    "png": "coastline--main.png",
+    "width": 807,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "coastline/step1": {
+    "tex": "N_n=4^n,\\qquad\\ell_n=\\frac{L_0}{3^n}",
+    "svg": "coastline--step1.svg",
+    "png": "coastline--step1.png",
+    "width": 1439,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "coastline/step2": {
+    "tex": "L_n=N_n\\ell_n=4^n\\frac{L_0}{3^n}",
+    "svg": "coastline--step2.svg",
+    "png": "coastline--step2.png",
+    "width": 1257,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "coastline/result": {
+    "tex": "\\frac{L_{n+1}}{L_n}=\\frac43>1,\\qquad\\lim_{n\\to\\infty}L_n=\\infty",
+    "svg": "coastline--result.svg",
+    "png": "coastline--result.png",
+    "width": 1990,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "coastline/caution": {
+    "tex": "L(\\varepsilon)=N(\\varepsilon)\\varepsilon,\\qquad\\varepsilon>0",
+    "svg": "coastline--caution.svg",
+    "png": "coastline--caution.png",
+    "width": 3181,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "condorcet/main": {
+    "tex": "A\\succ_M B,\\quad B\\succ_M C,\\quad C\\succ_M A",
+    "svg": "condorcet--main.svg",
+    "png": "condorcet--main.png",
+    "width": 4585,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "condorcet/step1": {
+    "tex": "1:A\\succ B\\succ C,\\quad2:B\\succ C\\succ A,\\quad3:C\\succ A\\succ B",
+    "svg": "condorcet--step1.svg",
+    "png": "condorcet--step1.png",
+    "width": 7154,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "condorcet/step2": {
+    "tex": "N(A\\succ B)=N(B\\succ C)=N(C\\succ A)=2",
+    "svg": "condorcet--step2.svg",
+    "png": "condorcet--step2.png",
+    "width": 5412,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "condorcet/result": {
+    "tex": "A\\succ_M B\\ \\wedge\\ B\\succ_M C\\quad\\nRightarrow\\quad A\\succ_M C",
+    "svg": "condorcet--result.svg",
+    "png": "condorcet--result.png",
+    "width": 5607,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "condorcet/caution": {
+    "tex": "(A\\text{ vs }B)\\to A,\\ (A\\text{ vs }C)\\to C;\\quad(B\\text{ vs }C)\\to B,\\ (B\\text{ vs }A)\\to A",
+    "svg": "condorcet--caution.svg",
+    "png": "condorcet--caution.png",
+    "width": 8077,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "curry/main": {
+    "tex": "C\\leftrightarrow(C\\to Q),\\qquad Q:\\ 2+2=5",
+    "svg": "curry--main.svg",
+    "png": "curry--main.png",
+    "width": 4373,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "curry/step1": {
+    "tex": "C\\vdash C\\to Q,\\qquad C\\vdash Q",
+    "svg": "curry--step1.svg",
+    "png": "curry--step1.png",
+    "width": 3403,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "curry/step2": {
+    "tex": "\\vdash C\\to Q",
+    "svg": "curry--step2.svg",
+    "png": "curry--step2.png",
+    "width": 1334,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "curry/result": {
+    "tex": "\\vdash C,\\qquad\\vdash Q",
+    "svg": "curry--result.svg",
+    "png": "curry--result.png",
+    "width": 1927,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "curry/caution": {
+    "tex": "\\Gamma\\vdash C\\leftrightarrow(C\\to Q)\\quad\\text{for arbitrary }Q",
+    "svg": "curry--caution.svg",
+    "png": "curry--caution.png",
+    "width": 4623,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "friendship/main": {
+    "tex": "E_{\\mathrm{edge}}[K]=\\frac{E[K^2]}{E[K]}",
+    "svg": "friendship--main.svg",
+    "png": "friendship--main.png",
+    "width": 972,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "friendship/step1": {
+    "tex": "q_k=\\frac{kp_k}{\\sum_j jp_j}",
+    "svg": "friendship--step1.svg",
+    "png": "friendship--step1.png",
+    "width": 665,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "friendship/step2": {
+    "tex": "E[K]=\\frac{4+1+1+1+1}{5}=\\frac85=1.6",
+    "svg": "friendship--step2.svg",
+    "png": "friendship--step2.png",
+    "width": 2367,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "friendship/result": {
+    "tex": "E_{\\mathrm{edge}}[K]=\\frac{4^2+1^2+1^2+1^2+1^2}{4+1+1+1+1}=\\frac{20}{8}=2.5",
+    "svg": "friendship--result.svg",
+    "png": "friendship--result.png",
+    "width": 2683,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "friendship/caution": {
+    "tex": "E_{\\mathrm{edge}}[K]-E[K]=\\frac{\\operatorname{Var}(K)}{E[K]}\\ge0",
+    "svg": "friendship--caution.svg",
+    "png": "friendship--caution.png",
+    "width": 1735,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "gabriel-horn/main": {
+    "tex": "y=\\frac1x,\\qquad x\\ge1",
+    "svg": "gabriel-horn--main.svg",
+    "png": "gabriel-horn--main.png",
+    "width": 1131,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "gabriel-horn/step1": {
+    "tex": "A(x)=\\pi\\left(\\frac1x\\right)^2=\\frac{\\pi}{x^2}",
+    "svg": "gabriel-horn--step1.svg",
+    "png": "gabriel-horn--step1.png",
+    "width": 1122,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "gabriel-horn/step2": {
+    "tex": "V_R=\\pi\\int_1^R\\frac{dx}{x^2}=\\pi\\left(1-\\frac1R\\right)",
+    "svg": "gabriel-horn--step2.svg",
+    "png": "gabriel-horn--step2.png",
+    "width": 1556,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "gabriel-horn/result": {
+    "tex": "S_R=2\\pi\\int_1^R\\frac{\\sqrt{1+x^{-4}}}{x}\\,dx\\ge2\\pi\\ln R\\longrightarrow\\infty",
+    "svg": "gabriel-horn--result.svg",
+    "png": "gabriel-horn--result.png",
+    "width": 2237,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "gabriel-horn/caution": {
+    "tex": "\\lim_{R\\to\\infty}V_R=\\pi,\\qquad\\lim_{R\\to\\infty}S_R=\\infty",
+    "svg": "gabriel-horn--caution.svg",
+    "png": "gabriel-horn--caution.png",
+    "width": 2726,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "galileo/main": {
+    "tex": "f:\\mathbb N\\longrightarrow S,\\quad f(n)=n^2,\\quad S=\\{1,4,9,\\ldots\\}",
+    "svg": "galileo--main.svg",
+    "png": "galileo--main.png",
+    "width": 5058,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "galileo/step1": {
+    "tex": "\\lvert S\\rvert=\\lvert\\mathbb N\\rvert=\\aleph_0",
+    "svg": "galileo--step1.svg",
+    "png": "galileo--step1.png",
+    "width": 1860,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "galileo/step2": {
+    "tex": "\\#(S\\cap\\{1,\\ldots,N\\})=\\lfloor\\sqrt N\\rfloor",
+    "svg": "galileo--step2.svg",
+    "png": "galileo--step2.png",
+    "width": 2830,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "galileo/result": {
+    "tex": "\\lim_{N\\to\\infty}\\frac{\\lfloor\\sqrt N\\rfloor}{N}=0",
+    "svg": "galileo--result.svg",
+    "png": "galileo--result.png",
+    "width": 876,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "galileo/caution": {
+    "tex": "\\lvert S\\rvert=\\aleph_0,\\quad d(S)=0;\\qquad\\lvert\\mathbb R\\rvert>\\aleph_0",
+    "svg": "galileo--caution.svg",
+    "png": "galileo--caution.png",
+    "width": 4473,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "gamblers-ruin/main": {
+    "tex": "u(i)=\\frac{i}{N},\\qquad 0\\le i\\le N",
+    "svg": "gamblers-ruin--main.svg",
+    "png": "gamblers-ruin--main.png",
+    "width": 1662,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "gamblers-ruin/step1": {
+    "tex": "u(i)=\\frac{u(i-1)+u(i+1)}2\\iff u(i+1)-u(i)=u(i)-u(i-1)",
+    "svg": "gamblers-ruin--step1.svg",
+    "png": "gamblers-ruin--step1.png",
+    "width": 3984,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "gamblers-ruin/step2": {
+    "tex": "u(0)=0,\\qquad u(N)=1",
+    "svg": "gamblers-ruin--step2.svg",
+    "png": "gamblers-ruin--step2.png",
+    "width": 3060,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "gamblers-ruin/result": {
+    "tex": "P(\\mathrm{win})=u(3)=\\frac3{10},\\qquad P(\\mathrm{ruin})=1-u(3)=\\frac7{10}",
+    "svg": "gamblers-ruin--result.svg",
+    "png": "gamblers-ruin--result.png",
+    "width": 3274,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "gamblers-ruin/caution": {
+    "tex": "\\mathbb E[X_{\\mathrm{final}}]=10\\cdot\\frac3{10}+0\\cdot\\frac7{10}=3=X_{\\mathrm{initial}}",
+    "svg": "gamblers-ruin--caution.svg",
+    "png": "gamblers-ruin--caution.png",
+    "width": 2587,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "inspection/main": {
+    "tex": "\\mathbb E[W]=\\frac{\\mathbb E[L^2]}{2\\mathbb E[L]}",
+    "svg": "inspection--main.svg",
+    "png": "inspection--main.png",
+    "width": 773,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "inspection/step1": {
+    "tex": "P(L^*=5)=\\frac5{20}=\\frac14,\\qquad P(L^*=15)=\\frac{15}{20}=\\frac34",
+    "svg": "inspection--step1.svg",
+    "png": "inspection--step1.png",
+    "width": 3220,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "inspection/step2": {
+    "tex": "\\mathbb E[W\\mid L^*=\\ell]=\\frac{\\ell}{2},\\qquad\\ell\\in\\{5,15\\}",
+    "svg": "inspection--step2.svg",
+    "png": "inspection--step2.png",
+    "width": 2217,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "inspection/result": {
+    "tex": "\\mathbb E[W]=\\frac14\\cdot2.5+\\frac34\\cdot7.5=6.25\\;\\mathrm{min}",
+    "svg": "inspection--result.svg",
+    "png": "inspection--result.png",
+    "width": 2333,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "inspection/caution": {
+    "tex": "\\mathbb E[W]=\\frac{\\mathbb E[L]}2+\\frac{\\operatorname{Var}(L)}{2\\mathbb E[L]}=5+\\frac{25}{20}",
+    "svg": "inspection--caution.svg",
+    "png": "inspection--caution.png",
+    "width": 1886,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "liar/main": {
+    "tex": "L\\Longleftrightarrow\\neg L",
+    "svg": "liar--main.svg",
+    "png": "liar--main.png",
+    "width": 1886,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "liar/step1": {
+    "tex": "L\\Rightarrow\\neg L",
+    "svg": "liar--step1.svg",
+    "png": "liar--step1.png",
+    "width": 1522,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "liar/step2": {
+    "tex": "\\neg L\\Rightarrow L",
+    "svg": "liar--step2.svg",
+    "png": "liar--step2.png",
+    "width": 1522,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "liar/result": {
+    "tex": "(L\\vee\\neg L)\\ \\wedge\\ (L\\leftrightarrow\\neg L)\\ \\vdash\\ L\\wedge\\neg L",
+    "svg": "liar--result.svg",
+    "png": "liar--result.png",
+    "width": 4410,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "liar/caution": {
+    "tex": "T(\\ulcorner A\\urcorner)\\leftrightarrow A",
+    "svg": "liar--caution.svg",
+    "png": "liar--caution.png",
+    "width": 1662,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "newcomb/main": {
+    "tex": "V(O,s)=s,\\quad V(T,s)=s+1000,\\quad s\\in\\{0,10^6\\}",
+    "svg": "newcomb--main.svg",
+    "png": "newcomb--main.png",
+    "width": 5604,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "newcomb/step1": {
+    "tex": "V(T,s)-V(O,s)=1000\\quad\\text{for each fixed }s",
+    "svg": "newcomb--step1.svg",
+    "png": "newcomb--step1.png",
+    "width": 5526,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "newcomb/step2": {
+    "tex": "\\begin{aligned}\\mathbb E[V\\mid O]&=10^6p_1\\\\\\mathbb E[V\\mid T]&=10^6p_2+1000\\end{aligned}",
+    "svg": "newcomb--step2.svg",
+    "png": "newcomb--step2.png",
+    "width": 1230,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "newcomb/result": {
+    "tex": "\\mathbb E[V\\mid O]>\\mathbb E[V\\mid T]\\iff p_1-p_2>\\frac{1000}{10^6}=0.001",
+    "svg": "newcomb--result.svg",
+    "png": "newcomb--result.png",
+    "width": 3004,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "newcomb/caution": {
+    "tex": "P(F\\mid A=a)\\not\\equiv P(F\\mid\\operatorname{do}(A=a))",
+    "svg": "newcomb--caution.svg",
+    "png": "newcomb--caution.png",
+    "width": 4385,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "nontransitive-dice/main": {
+    "tex": "P(A>B)=P(B>C)=P(C>A)=\\frac59>\\frac12",
+    "svg": "nontransitive-dice--main.svg",
+    "png": "nontransitive-dice--main.png",
+    "width": 2977,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "nontransitive-dice/step1": {
+    "tex": "\\begin{aligned}A&=(2,2,4,4,9,9)\\\\B&=(1,1,6,6,8,8)\\\\C&=(3,3,5,5,7,7)\\end{aligned}",
+    "svg": "nontransitive-dice--step1.svg",
+    "png": "nontransitive-dice--step1.png",
+    "width": 675,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "nontransitive-dice/step2": {
+    "tex": "P(A>B)=\\frac{1+1+3}{3\\cdot3}=\\frac59",
+    "svg": "nontransitive-dice--step2.svg",
+    "png": "nontransitive-dice--step2.png",
+    "width": 1810,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "nontransitive-dice/result": {
+    "tex": "\\mathbb E[A]=\\frac{2+4+9}{3}=\\mathbb E[B]=\\frac{1+6+8}{3}=\\mathbb E[C]=\\frac{3+5+7}{3}=5",
+    "svg": "nontransitive-dice--result.svg",
+    "png": "nontransitive-dice--result.png",
+    "width": 4017,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "nontransitive-dice/caution": {
+    "tex": "P(A>B)>\\frac12,\\ P(B>C)>\\frac12\\quad\\not\\Rightarrow\\quad P(A>C)>\\frac12",
+    "svg": "nontransitive-dice--caution.svg",
+    "png": "nontransitive-dice--caution.png",
+    "width": 3580,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "russell/main": {
+    "tex": "R=\\{x\\mid x\\notin x\\}",
+    "svg": "russell--main.svg",
+    "png": "russell--main.png",
+    "width": 2060,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "russell/step1": {
+    "tex": "R\\in R\\Rightarrow R\\notin R",
+    "svg": "russell--step1.svg",
+    "png": "russell--step1.png",
+    "width": 2268,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "russell/step2": {
+    "tex": "R\\notin R\\Rightarrow R\\in R",
+    "svg": "russell--step2.svg",
+    "png": "russell--step2.png",
+    "width": 2268,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "russell/result": {
+    "tex": "R\\in R\\Longleftrightarrow R\\notin R",
+    "svg": "russell--result.svg",
+    "png": "russell--result.png",
+    "width": 2544,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "russell/caution": {
+    "tex": "R_A=\\{x\\in A\\mid x\\notin x\\},\\qquad R_A\\notin A",
+    "svg": "russell--caution.svg",
+    "png": "russell--caution.png",
+    "width": 4573,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "simpson/main": {
+    "tex": "p_A=\\frac{81+2}{90+10}=0.83,\\qquad p_B=\\frac{19+24}{20+80}=0.43",
+    "svg": "simpson--main.svg",
+    "png": "simpson--main.png",
+    "width": 2956,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "simpson/step1": {
+    "tex": "\\frac{81}{90}=0.90<0.95=\\frac{19}{20},\\qquad\\frac{2}{10}=0.20<0.30=\\frac{24}{80}",
+    "svg": "simpson--step1.svg",
+    "png": "simpson--step1.png",
+    "width": 3395,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "simpson/step2": {
+    "tex": "p=\\sum_g w_gp_g,\\qquad w_g=\\frac{n_g}{\\sum_h n_h}",
+    "svg": "simpson--step2.svg",
+    "png": "simpson--step2.png",
+    "width": 1646,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "simpson/result": {
+    "tex": "p_A^{*}=\\frac{0.90+0.20}{2}=0.55<0.625=\\frac{0.95+0.30}{2}=p_B^{*}",
+    "svg": "simpson--result.svg",
+    "png": "simpson--result.png",
+    "width": 3462,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "simpson/caution": {
+    "tex": "P(Y\\mid X,Z)\\ \\not\\equiv\\ P(Y\\mid\\mathrm{do}(X),Z)",
+    "svg": "simpson--caution.svg",
+    "png": "simpson--caution.png",
+    "width": 4188,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "sleeping-beauty/main": {
+    "tex": "P(H)=P(T)=\\frac12,\\qquad N(H)=1,\\quad N(T)=2",
+    "svg": "sleeping-beauty--main.svg",
+    "png": "sleeping-beauty--main.png",
+    "width": 3068,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "sleeping-beauty/step1": {
+    "tex": "P_{\\mathrm{trial}}(H)=\\frac{50}{50+50}=\\frac12",
+    "svg": "sleeping-beauty--step1.svg",
+    "png": "sleeping-beauty--step1.png",
+    "width": 1559,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "sleeping-beauty/step2": {
+    "tex": "n_H=50\\cdot1=50,\\qquad n_T=50\\cdot2=100",
+    "svg": "sleeping-beauty--step2.svg",
+    "png": "sleeping-beauty--step2.png",
+    "width": 6006,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "sleeping-beauty/result": {
+    "tex": "P_{\\mathrm{record}}(H)=\\frac{n_H}{n_H+n_T}=\\frac{50}{150}=\\frac13",
+    "svg": "sleeping-beauty--result.svg",
+    "png": "sleeping-beauty--result.png",
+    "width": 2115,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "sleeping-beauty/caution": {
+    "tex": "\\begin{aligned}\\operatorname{Cr}_{\\mathrm{halfer}}(H\\mid\\mathrm{awake})&=\\frac12\\\\\\operatorname{Cr}_{\\mathrm{thirder}}(H\\mid\\mathrm{awake})&=\\frac13\\end{aligned}",
+    "svg": "sleeping-beauty--caution.svg",
+    "png": "sleeping-beauty--caution.png",
+    "width": 740,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "sorites/main": {
+    "tex": "H(N),\\qquad\\neg H(0)",
+    "svg": "sorites--main.svg",
+    "png": "sorites--main.png",
+    "width": 2350,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "sorites/step1": {
+    "tex": "\\forall n\\in\\{1,\\ldots,N\\},\\quad H(n)\\Rightarrow H(n-1)",
+    "svg": "sorites--step1.svg",
+    "png": "sorites--step1.png",
+    "width": 4875,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "sorites/step2": {
+    "tex": "H(N)\\Rightarrow H(N-1)\\Rightarrow\\cdots\\Rightarrow H(0)",
+    "svg": "sorites--step2.svg",
+    "png": "sorites--step2.png",
+    "width": 4451,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "sorites/result": {
+    "tex": "H(0)\\wedge\\neg H(0)",
+    "svg": "sorites--result.svg",
+    "png": "sorites--result.png",
+    "width": 1834,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "sorites/caution": {
+    "tex": "H_{100}(n)\\Longleftrightarrow n\\ge100,\\qquad H_{100}(100)\\wedge\\neg H_{100}(99)",
+    "svg": "sorites--caution.svg",
+    "png": "sorites--caution.png",
+    "width": 6429,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "st-petersburg/main": {
+    "tex": "\\mathbb E[X]=\\sum_{n=1}^{\\infty}2^{-n}2^n=\\sum_{n=1}^{\\infty}1=\\infty",
+    "svg": "st-petersburg--main.svg",
+    "png": "st-petersburg--main.png",
+    "width": 1428,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "st-petersburg/step1": {
+    "tex": "P(N=n)=\\left(\\frac{1}{2}\\right)^{n-1}\\frac{1}{2}=2^{-n},\\quad X=2^n\\ \\ (N=n)",
+    "svg": "st-petersburg--step1.svg",
+    "png": "st-petersburg--step1.png",
+    "width": 2551,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "st-petersburg/step2": {
+    "tex": "\\sum_{n=1}^{m}P(N=n)\\,2^n=m\\xrightarrow[m\\to\\infty]{}\\infty",
+    "svg": "st-petersburg--step2.svg",
+    "png": "st-petersburg--step2.png",
+    "width": 1445,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "st-petersburg/result": {
+    "tex": "P(N<\\infty)=1-\\lim_{m\\to\\infty}2^{-m}=1",
+    "svg": "st-petersburg--result.svg",
+    "png": "st-petersburg--result.png",
+    "width": 2661,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "st-petersburg/caution": {
+    "tex": "X_5=\\begin{cases}2^N&N\\le5\\\\0&N>5\\end{cases},\\qquad\\mathbb E[X_5]=\\sum_{n=1}^{5}2^{-n}2^n=5",
+    "svg": "st-petersburg--caution.svg",
+    "png": "st-petersburg--caution.png",
+    "width": 2079,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "thomson-lamp/main": {
+    "tex": "t_n=\\sum_{k=1}^{n}2^{-k}=1-2^{-n}",
+    "svg": "thomson-lamp--main.svg",
+    "png": "thomson-lamp--main.png",
+    "width": 1054,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "thomson-lamp/step1": {
+    "tex": "\\lim_{n\\to\\infty}t_n=1",
+    "svg": "thomson-lamp--step1.svg",
+    "png": "thomson-lamp--step1.png",
+    "width": 1008,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "thomson-lamp/step2": {
+    "tex": "s_n=\\frac{1-(-1)^n}{2}",
+    "svg": "thomson-lamp--step2.svg",
+    "png": "thomson-lamp--step2.png",
+    "width": 984,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "thomson-lamp/result": {
+    "tex": "\\lim_{n\\to\\infty}s_n\\ \\mathrm{does\\ not\\ exist}",
+    "svg": "thomson-lamp--result.svg",
+    "png": "thomson-lamp--result.png",
+    "width": 1949,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "thomson-lamp/caution": {
+    "tex": "s(1)=0\\quad\\mathrm{or}\\quad s(1)=1\\quad\\text{requires an endpoint rule}",
+    "svg": "thomson-lamp--caution.svg",
+    "png": "thomson-lamp--caution.png",
+    "width": 6538,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "thomson-lamp/time1": {
+    "tex": "\\frac12",
+    "svg": "thomson-lamp--time1.svg",
+    "png": "thomson-lamp--time1.png",
+    "width": 140,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "thomson-lamp/time2": {
+    "tex": "\\frac34",
+    "svg": "thomson-lamp--time2.svg",
+    "png": "thomson-lamp--time2.png",
+    "width": 140,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "thomson-lamp/time3": {
+    "tex": "\\frac78",
+    "svg": "thomson-lamp--time3.svg",
+    "png": "thomson-lamp--time3.png",
+    "width": 137,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "thomson-lamp/interval1": {
+    "tex": "\\frac12",
+    "svg": "thomson-lamp--interval1.svg",
+    "png": "thomson-lamp--interval1.png",
+    "width": 140,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "thomson-lamp/interval2": {
+    "tex": "\\frac14",
+    "svg": "thomson-lamp--interval2.svg",
+    "png": "thomson-lamp--interval2.png",
+    "width": 140,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "thomson-lamp/interval3": {
+    "tex": "\\frac18",
+    "svg": "thomson-lamp--interval3.svg",
+    "png": "thomson-lamp--interval3.png",
+    "width": 138,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "two-envelopes/main": {
+    "tex": "\\mathbb E[B\\mid A=a]=2a\\,q(a)+\\frac a2[1-q(a)],\\quad q(a)=P(B=2a\\mid A=a)",
+    "svg": "two-envelopes--main.svg",
+    "png": "two-envelopes--main.png",
+    "width": 4760,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "two-envelopes/step1": {
+    "tex": "\\mathbb E[A\\mid X=x]=\\mathbb E[B\\mid X=x]=\\frac{x+2x}{2}=\\frac{3x}{2}",
+    "svg": "two-envelopes--step1.svg",
+    "png": "two-envelopes--step1.png",
+    "width": 2953,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "two-envelopes/step2": {
+    "tex": "\\mathbb E[B\\mid A=10]=20,\\qquad\\mathbb E[B\\mid A=40]=20",
+    "svg": "two-envelopes--step2.svg",
+    "png": "two-envelopes--step2.png",
+    "width": 5673,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "two-envelopes/result": {
+    "tex": "\\mathbb E[B\\mid A=20]=\\frac12\\cdot10+\\frac12\\cdot40=25",
+    "svg": "two-envelopes--result.svg",
+    "png": "two-envelopes--result.png",
+    "width": 2384,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "two-envelopes/caution": {
+    "tex": "\\mathbb E[B-A]=\\frac14(10)+\\frac12(5)+\\frac14(-20)=0",
+    "svg": "two-envelopes--caution.svg",
+    "png": "two-envelopes--caution.png",
+    "width": 2663,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "unexpected-exam/main": {
+    "tex": "\\bigvee_{d=1}^{5}E_d,\\qquad E_d\\Rightarrow\\neg K_{d-1}E_d",
+    "svg": "unexpected-exam--main.svg",
+    "png": "unexpected-exam--main.png",
+    "width": 1193,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "unexpected-exam/step1": {
+    "tex": "\\left(\\bigvee_{d=1}^{5}E_d\\right)\\wedge\\bigwedge_{d=1}^{4}\\neg E_d\\Rightarrow E_5",
+    "svg": "unexpected-exam--step1.svg",
+    "png": "unexpected-exam--step1.png",
+    "width": 1129,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "unexpected-exam/step2": {
+    "tex": "K_4\\left(\\bigvee_{d=1}^{5}E_d\\right)\\wedge\\bigwedge_{d=1}^{4}K_4\\neg E_d\\Rightarrow K_4 E_5",
+    "svg": "unexpected-exam--step2.svg",
+    "png": "unexpected-exam--step2.png",
+    "width": 1530,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "unexpected-exam/result": {
+    "tex": "K_t A\\quad\\nRightarrow\\quad K_u A\\qquad(t<u)",
+    "svg": "unexpected-exam--result.svg",
+    "png": "unexpected-exam--result.png",
+    "width": 3788,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "unexpected-exam/caution": {
+    "tex": "K_t E_d\\not\\equiv E_d,\\qquad E_d\\not\\equiv\\neg K_{d-1}E_d",
+    "svg": "unexpected-exam--caution.svg",
+    "png": "unexpected-exam--caution.png",
+    "width": 4487,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "will-rogers/main": {
+    "tex": "\\mu_A=\\frac{1+2+3}{3}=2,\\qquad\\mu_B=\\frac{4+5+6}{3}=5",
+    "svg": "will-rogers--main.svg",
+    "png": "will-rogers--main.png",
+    "width": 2910,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "will-rogers/step1": {
+    "tex": "\\mu_A<4<\\mu_B",
+    "svg": "will-rogers--step1.svg",
+    "png": "will-rogers--step1.png",
+    "width": 1884,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "will-rogers/step2": {
+    "tex": "\\mu_A^{\\prime}=\\frac{1+2+3+4}{4}=2.5,\\qquad\\mu_B^{\\prime}=\\frac{5+6}{2}=5.5",
+    "svg": "will-rogers--step2.svg",
+    "png": "will-rogers--step2.png",
+    "width": 3170,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "will-rogers/result": {
+    "tex": "\\mu_{\\mathrm{all}}=\\frac{21}{6}=3.5",
+    "svg": "will-rogers--result.svg",
+    "png": "will-rogers--result.png",
+    "width": 998,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "will-rogers/caution": {
+    "tex": "\\mu_A<q<\\mu_B\\Rightarrow\\mu_A^{\\prime}>\\mu_A\\ \\wedge\\ \\mu_B^{\\prime}>\\mu_B",
+    "svg": "will-rogers--caution.svg",
+    "png": "will-rogers--caution.png",
+    "width": 4625,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "yablo/main": {
+    "tex": "S_n\\leftrightarrow\\forall k>n\\;\\neg S_k",
+    "svg": "yablo--main.svg",
+    "png": "yablo--main.png",
+    "width": 2676,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "yablo/step1": {
+    "tex": "S_n\\Rightarrow\\neg S_{n+1}\\ \\wedge\\ \\forall k>n+1\\;\\neg S_k",
+    "svg": "yablo--step1.svg",
+    "png": "yablo--step1.png",
+    "width": 4509,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "yablo/step2": {
+    "tex": "\\forall k>n+1\\;\\neg S_k\\Rightarrow S_{n+1}",
+    "svg": "yablo--step2.svg",
+    "png": "yablo--step2.png",
+    "width": 3392,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "yablo/result": {
+    "tex": "\\forall n\\;\\neg S_n\\Rightarrow\\forall n\\;S_n",
+    "svg": "yablo--result.svg",
+    "png": "yablo--result.png",
+    "width": 2550,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "yablo/caution": {
+    "tex": "S_3=\\top,\\qquad S_2=S_1=\\bot",
+    "svg": "yablo--caution.svg",
+    "png": "yablo--caution.png",
+    "width": 3721,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "curry/implication": {
+    "tex": "C\\to Q",
+    "svg": "curry--implication.svg",
+    "png": "curry--implication.png",
+    "width": 1037,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "yablo/statement_n": {
+    "tex": "S_n",
+    "svg": "yablo--statement_n.svg",
+    "png": "yablo--statement_n.png",
+    "width": 390,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "yablo/statement_next": {
+    "tex": "S_{n+1}",
+    "svg": "yablo--statement_next.svg",
+    "png": "yablo--statement_next.png",
+    "width": 666,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "yablo/statement_next2": {
+    "tex": "S_{n+2}",
+    "svg": "yablo--statement_next2.svg",
+    "png": "yablo--statement_next2.png",
+    "width": 666,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "yablo/statement_next3": {
+    "tex": "S_{n+3}",
+    "svg": "yablo--statement_next3.svg",
+    "png": "yablo--statement_next3.png",
+    "width": 666,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "yablo/statement_1": {
+    "tex": "S_1",
+    "svg": "yablo--statement_1.svg",
+    "png": "yablo--statement_1.png",
+    "width": 369,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "yablo/statement_2": {
+    "tex": "S_2",
+    "svg": "yablo--statement_2.svg",
+    "png": "yablo--statement_2.png",
+    "width": 369,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  },
+  "yablo/statement_3": {
+    "tex": "S_3",
+    "svg": "yablo--statement_3.svg",
+    "png": "yablo--statement_3.png",
+    "width": 362,
+    "height": 300,
+    "source": "MathJax TeX to SVG; transparent PNG from native vector"
+  }
+}

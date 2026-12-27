@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mathesis Paradox Lab Chapters",
+  "type": "array",
+  "minItems": 10,
+  "maxItems": 10,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title",
+      "subtitle",
+      "category",
+      "era",
+      "question",
+      "intuition",
+      "explanation",
+      "conditions",
+      "activity",
+      "answer",
+      "sources"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "subtitle": {
+        "type": "string",
+        "minLength": 1
+      },
+      "era": {
+        "type": "string",
+        "minLength": 1
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1
+      },
+      "intuition": {
+        "type": "string",
+        "minLength": 1
+      },
+      "activity": {
+        "type": "string",
+        "minLength": 1
+      },
+      "answer": {
+        "type": "string",
+        "minLength": 1
+      },
+      "formula": {
+        "type": "string",
+        "minLength": 1
+      },
+      "takeaway": {
+        "type": "string",
+        "minLength": 1
+      },
+      "difficulty": {
+        "type": "string",
+        "minLength": 1
+      },
+      "diagram": {
+        "type": "string",
+        "minLength": 1
+      },
+      "category": {
+        "enum": [
+          "논리적 모순",
+          "겉보기 역설",
+          "확률 퍼즐"
+        ]
+      },
+      "explanation": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string"
+        }
+      },
+      "conditions": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string"
+        }
+      },
+      "guidedQuestions": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string"
+        }
+      },
+      "sources": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "label",
+            "url"
+          ],
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            }
+          }
+        }
+      }
+    }
+  }
+}

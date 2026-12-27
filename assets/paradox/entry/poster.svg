@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" fill="none">
+<title>Paradox Lab — luminous question chamber</title><desc>Original vector fallback: glass and metal portals converge on a Möbius ribbon sculpture, with cool cyan and violet light.</desc>
+<defs><linearGradient id="mple-bg" x2="0" y2="1"><stop stop-color="#071120"/><stop offset=".6" stop-color="#152939"/><stop offset="1" stop-color="#081526"/></linearGradient><linearGradient id="mple-floor" x2="0" y2="1"><stop stop-color="#263c4c"/><stop offset="1" stop-color="#07131d"/></linearGradient><linearGradient id="mple-metal"><stop stop-color="#304f62"/><stop offset=".5" stop-color="#7599ac"/><stop offset="1" stop-color="#263d54"/></linearGradient><linearGradient id="mple-ribbon" x1="700" y1="340" x2="1030" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#9df3f9"/><stop offset=".33" stop-color="#307487"/><stop offset=".67" stop-color="#8b77db"/><stop offset="1" stop-color="#cfceff"/></linearGradient><radialGradient id="mple-halo"><stop stop-color="#318097" stop-opacity=".32"/><stop offset="1" stop-color="#071120" stop-opacity="0"/></radialGradient><filter id="mple-glow"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<path fill="url(#mple-bg)" d="M0 0h1600v1000H0z"/><ellipse cx="900" cy="400" rx="530" ry="460" fill="url(#mple-halo)"/>
+<path d="M0 830 730 590h270l600 240v170H0z" fill="url(#mple-floor)"/>
+<g stroke="#7291a5" stroke-opacity=".17"><path d="m0 1000 830-410m210 410 640-410m-380 410 360-410m-80 410 100-410m180 410L900 590m460 410L930 590m670 410-630-410M0 894h1600M235 768h1100M500 680h662M667 621h412"/></g>
+<g stroke="url(#mple-metal)" stroke-width="18"><path d="M114 965V38h1372v927"/><path d="M325 870V180h960v690"/><path d="M506 790V278h651v512"/><path d="M639 726V348h438v378"/><path d="M733 677V398h279v279"/></g>
+<g stroke="#9beef7" stroke-width="3"><path d="M127 963V51h1346v912"/><path d="M519 788V291h625v497"/><path d="M746 675V411h253v264"/></g>
+<g stroke="#9d89f3" stroke-width="3"><path d="M338 868V193h934v675"/><path d="M652 724V361h412v363"/></g>
+<g stroke="#63d9ed" stroke-opacity=".3" stroke-width="11" filter="url(#mple-glow)"><path d="M127 963V51h1346v912M519 788V291h625v497M746 675V411h253v264"/></g>
+<g stroke="#617c91" stroke-opacity=".3"><path d="m0 40 740 379M0 197l740 219M0 385l740 97M0 617l740-37M1600 10l-590 366m590-180-590 220m590-8-590 74m590 168-590-66"/></g>
+<ellipse cx="878" cy="681" rx="151" ry="33" fill="#091423"/><path d="M727 661v12c0 21 68 37 151 37s151-16 151-37v-12" fill="#536e7d"/><ellipse cx="878" cy="661" rx="151" ry="33" fill="#7c919d"/><ellipse cx="878" cy="661" rx="151" ry="33" stroke="#80ebf1" stroke-width="2"/>
+<path d="M809 620h129v34H809z" fill="url(#mple-metal)"/><ellipse cx="878" cy="527" rx="131" ry="131" stroke="#63e2ed" stroke-opacity=".2"/>
+<path d="M784 545c-41-87-16-148 41-152 82-5 62 188 136 191 40 1 59-41 22-92-28-39-117-15-158 68-37 75-63 65-41-15Z" stroke="url(#mple-ribbon)" stroke-width="36" stroke-linejoin="round"/>
+<path d="M777 540c-31-76-5-130 48-135 61-5 68 164 136 176 37 7 52-34 17-76-24-28-118 14-153 68-37 57-58 43-48-33Z" stroke="#b8a4fc" stroke-width="1.5"/>
+<path d="M103 1000 761 686m740 314-489-314" stroke="#63dded" stroke-opacity=".65" stroke-width="2"/>
+</svg>

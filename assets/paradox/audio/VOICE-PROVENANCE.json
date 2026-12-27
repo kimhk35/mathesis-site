@@ -1,0 +1,11 @@
+{
+  "repo": "supertone-oss-archive/supertonic-2",
+  "revision": "7edbcd0bba8cd579100a353a9e0b2b49cad7c875",
+  "modelLicense": "OpenRAIL-M",
+  "codePackage": "supertonic==1.3.1",
+  "codeLicense": "MIT",
+  "voice": "M5",
+  "inference": "local CPU only",
+  "paidServiceUsed": false,
+  "authenticationUsed": false
+}
