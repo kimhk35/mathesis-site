@@ -1,0 +1,33 @@
+/* 영상 아래 '자료 받기' 상자 · download-kit.js 와 짝 */
+.mx-kit{--kit-bg:#0f1f2a;--kit-card:#162c39;--kit-line:#c9a96a33;--kit-ink:#f1ead9;--kit-muted:#9fb4bd;--kit-gold:#dcbd83;
+  margin:0;padding:22px 26px 18px;background:linear-gradient(180deg,#13283a 0%,var(--kit-bg) 100%);color:var(--kit-ink);border-top:1px solid var(--kit-line)}
+.mx-kit.is-light{--kit-bg:#f4efe4;--kit-card:#fffdf8;--kit-line:#d6cbb5;--kit-ink:#173341;--kit-muted:#5c6d74;--kit-gold:#a8673a;background:var(--kit-bg);border:1px solid var(--kit-line);border-radius:14px;margin:16px 0}
+.mx-kit-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:14px}
+.mx-kit-head p{margin:0;width:100%;font-size:11px;letter-spacing:.22em;color:var(--kit-gold);font-weight:700}
+.mx-kit-head h3{margin:0;font-size:19px;letter-spacing:-.01em;color:var(--kit-ink)}
+.mx-kit-head span{font-size:13px;color:var(--kit-muted)}
+.mx-kit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mx-kit .mx-kit-card{display:flex;align-items:center;gap:14px;min-height:74px;padding:14px 16px;border-radius:12px;background:var(--kit-card);border:1px solid var(--kit-line);color:var(--kit-ink);text-decoration:none;font-size:15px!important;font-weight:400;white-space:normal;justify-content:flex-start;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.mx-kit .mx-kit-card:hover{transform:translateY(-2px);border-color:var(--kit-gold);box-shadow:0 10px 24px #0004}
+.mx-kit .mx-kit-card:focus-visible{outline:3px solid var(--kit-gold);outline-offset:3px}
+.mx-kit-ic{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:11px}
+.mx-kit-ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.mx-kit-ic svg .f{fill:currentColor;stroke:none}
+.is-mp4 .mx-kit-ic{background:#5fc6e033;color:#8fe0f2}.is-ppt .mx-kit-ic{background:#e8875633;color:#f3a57b}.is-html .mx-kit-ic{background:#8fcf9a33;color:#a9e2b2}
+.mx-kit.is-light .is-mp4 .mx-kit-ic{color:#1b7b93}.mx-kit.is-light .is-ppt .mx-kit-ic{color:#b4552a}.mx-kit.is-light .is-html .mx-kit-ic{color:#2f7d43}
+.mx-kit-t{display:flex;flex-direction:column;min-width:0;line-height:1.35}
+.mx-kit-t b{font-size:15.5px;font-weight:700}
+.mx-kit-t small{font-size:12.5px;color:var(--kit-muted);margin-top:3px}
+.mx-kit-dl{margin-left:auto;flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid var(--kit-line);color:var(--kit-gold);font-size:15px}
+.mx-kit-more{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px}
+.mx-kit-more a{color:var(--kit-muted);font-size:13px!important;text-decoration:underline;text-underline-offset:3px;background:none;border:0;padding:4px 0;min-height:0}
+.mx-kit-more a:hover{color:var(--kit-gold)}
+@media (max-width:860px){.mx-kit-grid{grid-template-columns:1fr}.mx-kit{padding:18px 16px 14px}.mx-kit .mx-kit-card{min-height:62px}}
+@media (prefers-reduced-motion:reduce){.mx-kit .mx-kit-card{transition:none}.mx-kit .mx-kit-card:hover{transform:none}}
+@media print{.mx-kit{display:none}}
+/* 수학사 극장 위쪽 내려받기 막대 */
+.ct-offline-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ct-offline .ct-offline-alt{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border-radius:7px;border:1px solid #b6edfa88;color:#e6f7fb;font-size:16px!important;font-weight:700;text-decoration:none;white-space:nowrap}
+.ct-offline .ct-offline-alt:hover{background:#b6edfa1f}
+.ct-offline .ct-offline-alt:focus-visible{outline:3px solid #a4e9ff;outline-offset:4px}
+@media (max-width:640px){.ct-offline-actions{width:100%}.ct-offline-actions a{flex:1 1 0}}

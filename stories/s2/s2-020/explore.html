@@ -1,0 +1,33 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hat 한 조각 · 회전과 반사</title><style>body{margin:0;background:#faf7ef;color:#173b3c;font:18px/1.7 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:28px}h1{font-size:32px}input,button{font:inherit;padding:8px;margin:5px}.result{background:#e6eee6;padding:20px;margin:18px 0}small{display:block;margin-top:25px}svg{width:100%;max-width:700px;background:#fffdf5}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}</style><main><h1>Hat 한 조각 · 회전과 반사</h1><p>공개된 13꼭짓점의 단일 Hat을 그립니다. 평면을 채운 그림이 아니며 일반 비주기성 증명도 아닙니다.</p><label>회전 각도 <input id="angle" type="range" min="0" max="360" value="0"></label><label><input id="reflect" type="checkbox">x좌표 부호 반전 후 회전</label><div id="result" class="result" aria-live="polite"></div><svg id="pic" viewBox="0 0 600 600" role="img" aria-label="꼭짓점 번호가 표시된 단일 Hat"></svg><p>회전은 부호 있는 넓이를 보존하고 반사는 부호를 반전합니다. 길이와 넓이의 크기는 같습니다. 이것만으로 여러 타일의 배치나 무한 평면의 정리를 검증한 것은 아닙니다.</p><small>좌표 출처: Craig S. Kaplan(2023), https://github.com/isohedral/hatviz/blob/main/geometry.js. 좌표를 재표현하여 회전·반사 기능과 한국어 설명을 작성했습니다. 아래 BSD-3-Clause 조건을 보존합니다.</small><details><summary>좌표 제공 코드의 라이선스</summary><pre>BSD 3-Clause License
+
+Copyright (c) 2023, Craig S. Kaplan
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS &quot;AS IS&quot;
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+</pre></details></main><script>const points=[[0.0, 0.0], [-1.5, -0.8660254037844386], [-1.0, -1.7320508075688772], [1.0, -1.7320508075688772], [1.5, -0.8660254037844386], [3.0, -1.7320508075688772], [4.5, -0.8660254037844386], [4.0, 0.0], [3.0, 0.0], [3.0, 1.7320508075688772], [1.5, 2.598076211353316], [1.0, 1.7320508075688772], [0.0, 1.7320508075688772]];
+function area(ps){return ps.reduce((s,p,i)=>{let q=ps[(i+1)%ps.length];return s+p[0]*q[1]-p[1]*q[0]},0)/2;}
+function transform(ps,a,reflect){let t=a*Math.PI/180,c=Math.cos(t),s=Math.sin(t);return ps.map(([x,y])=>{if(reflect)x=-x;return [c*x-s*y,s*x+c*y]});}
+function run(){let a=Number(document.getElementById('angle').value),r=document.getElementById('reflect').checked;if(!Number.isFinite(a)||a<0||a>360){document.getElementById('result').textContent='각도는 0~360으로 입력하세요.';return;}let ps=transform(points,a,r),cx=1.5,cy=0;let shifted=ps.map(([x,y])=>[300+45*x,300-45*y]);document.getElementById('pic').innerHTML='<polygon points="'+shifted.map(p=>p.join(',')).join(' ')+'" fill="#c3a45a" stroke="#173b3c" stroke-width="3"/>'+shifted.map((p,i)=>'<text x="'+(p[0]+5)+'" y="'+(p[1]-5)+'" font-size="14">'+(i+1)+'</text>').join('');let A=area(ps);document.getElementById('result').textContent='각도 '+a+'° / 반사 '+(r?'있음':'없음')+' / 부호 있는 넓이 '+A.toFixed(6)+' / 넓이 크기 '+Math.abs(A).toFixed(6)+' / 좌표의 수학적 y축은 위쪽입니다.';}
+for(const id of ['angle','reflect'])document.getElementById(id).oninput=run;run();</script></html>

@@ -1,0 +1,241 @@
+/* 중앙홀 · 유리 천장 아래 긴 석조 홀 (국립중앙박물관 '역사의 길'처럼)
+   1400×820 크기로 설계한 입체 무대를 화면에 맞춰 키우고 줄인다 · 단위는 모두 무대 위의 px */
+#v-plaza{ padding-top:0; }
+.pz{ position:relative; height:min(88vh, 920px); min-height:520px; overflow:hidden; isolation:isolate; user-select:none; -webkit-user-select:none; touch-action:pan-y;
+  background:radial-gradient(60% 50% at 50% 42%, #fff8ea 0%, #e9dfcb 55%, #c6b89c 100%); }
+.pz-view{ position:absolute; inset:0; perspective:1000px; perspective-origin:50% 50%; }
+.pz-world{ position:absolute; left:50%; top:50%; width:0; height:0; transform-style:preserve-3d; transform-origin:0 0 0; }
+.pz-world > *{ position:absolute; left:0; top:0; }
+
+/* 바닥 · 윤나는 돌, 가운데 짙은 띠, 문 앞에 고인 빛 (위쪽 = 먼 곳) */
+.pz-floor{ width:1400px; height:4400px; transform:translate(-50%,-50%) translateY(260px) translateZ(-1000px) rotateX(90deg);
+  background:
+    linear-gradient(180deg, rgba(236,228,212,.95) 0%, rgba(236,228,212,0) 45%),
+    repeating-linear-gradient(90deg, transparent 0 199px, rgba(90,78,58,.16) 199px 201px),
+    repeating-linear-gradient(0deg, transparent 0 199px, rgba(90,78,58,.16) 199px 201px),
+    radial-gradient(40% 30% at 50% 60%, rgba(255,255,255,.55), transparent 70%),
+    linear-gradient(0deg, #cdbfa4, #e2d8c4); }
+.pz-runner{ position:absolute; left:50%; top:0; bottom:0; width:380px; margin-left:-190px; background:linear-gradient(180deg, rgba(60,52,44,0) 0%, rgba(60,52,44,.22) 40%, rgba(60,52,44,.34) 100%); box-shadow:0 0 0 2px rgba(150,120,70,.25); }
+.pz-pool{ position:absolute; width:520px; height:520px; margin:-260px; border-radius:50%; background:radial-gradient(closest-side, rgba(255,214,140,.45), transparent); }
+
+/* 천장 · 강철 격자의 유리 지붕 */
+.pz-ceil{ width:1400px; height:4400px; transform:translate(-50%,-50%) translateY(-700px) translateZ(-1000px) rotateX(-90deg);
+  background:
+    linear-gradient(0deg, rgba(236,228,212,.9) 0%, rgba(236,228,212,0) 40%),
+    repeating-linear-gradient(90deg, #6f6758 0 8px, transparent 8px 175px),
+    repeating-linear-gradient(0deg, #6f6758 0 8px, transparent 8px 200px),
+    linear-gradient(90deg, #e7eef2, #fbfaf4 50%, #e7eef2); }
+
+/* 벽 · 돌 켜와 기둥, 위의 처마돌, 아래 걸레받이 · 먼 쪽은 안개에 잠긴다 */
+.pz-wall{ width:4400px; height:960px;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 360px, rgba(255,255,255,.28) 360px 384px, rgba(70,60,45,.1) 384px 400px),
+    repeating-linear-gradient(0deg, transparent 0 119px, rgba(80,70,55,.16) 119px 120px),
+    repeating-linear-gradient(90deg, transparent 0 239px, rgba(80,70,55,.1) 239px 240px),
+    linear-gradient(180deg, #efe7d6 0%, #ddd1b9 70%, #c9bb9f 100%);
+  border-top:28px solid #cbbfa6; box-shadow:inset 0 -46px 0 #8f8471, inset 0 -50px 0 #b9ac93; }
+.pz-wall::after{ content:''; position:absolute; inset:-28px 0 0; pointer-events:none; }
+.pz-l{ transform:translate(-50%,-50%) translateX(-700px) translateY(-220px) translateZ(-1000px) rotateY(90deg); }
+.pz-l::after{ background:linear-gradient(90deg, rgba(0,0,0,.1) 0%, rgba(236,228,212,0) 45%, rgba(236,228,212,.5) 100%); }
+.pz-r{ transform:translate(-50%,-50%) translateX(700px) translateY(-220px) translateZ(-1000px) rotateY(-90deg); }
+.pz-r::after{ background:linear-gradient(270deg, rgba(0,0,0,.1) 0%, rgba(236,228,212,0) 45%, rgba(236,228,212,.5) 100%); }
+.pz-end{ width:1400px; height:960px; transform:translate(-50%,-50%) translateY(-220px) translateZ(-3200px);
+  background:radial-gradient(50% 60% at 50% 60%, rgba(255,240,205,.9), transparent 70%), repeating-linear-gradient(0deg, transparent 0 119px, rgba(80,70,55,.14) 119px 120px), linear-gradient(180deg, #efe7d6, #ddd1b9 75%, #c9bb9f);
+  border-top:28px solid #cbbfa6; }
+.pz-end-k{ position:absolute; top:60px; left:0; right:0; margin:0; text-align:center; font:600 26px/1 'Noto Serif KR', serif; letter-spacing:.5em; color:#7a6740; }
+
+/* 빛 기둥 · 유리 지붕에서 비스듬히 떨어지는 빛 */
+.pz-shaft{ width:300px; height:980px; transform:translate(-50%,-50%) translateX(var(--x)) translateY(-230px) translateZ(var(--z)) skewX(-10deg); pointer-events:none;
+  background:linear-gradient(180deg, rgba(255,251,238,.75), rgba(255,251,238,.12) 70%, transparent); opacity:.7; animation:pz-shaft 9s ease-in-out infinite alternate; }
+@keyframes pz-shaft{ from{ opacity:.45; } to{ opacity:.85; } }
+
+/* 석탑 */
+.pz-pagoda{ width:300px; height:610px; transform:translate(-50%,-100%) translateX(-430px) translateY(260px) translateZ(-2420px); }
+.pz-pagoda svg{ width:100%; height:100%; display:block; }
+
+/* 문 · 위에 이름판, 돌테 아치 속에 그 방의 풍경, 아래 안내 */
+.pz-door{ position:absolute; bottom:46px; width:420px; height:700px; transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; text-decoration:none; color:#fff; cursor:pointer; }
+.pz-sign{ display:grid; justify-items:center; gap:6px; padding:14px 26px 12px; margin-bottom:22px; border-radius:6px; background:linear-gradient(180deg, #3a2f1f, #241c12); box-shadow:0 0 0 2px #a8894f, 0 0 0 6px #3a2f1f, 0 14px 30px -10px rgba(0,0,0,.6); }
+.pz-sign b{ font:700 34px/1.1 'Noto Serif KR', serif; color:#f1d9a0; letter-spacing:.04em; }
+.pz-sign small{ font:600 12px/1 'IBM Plex Mono', monospace; letter-spacing:.28em; color:#cbb27a; }
+.pz-arch{ position:relative; width:360px; flex:1; border-radius:180px 180px 0 0; padding:16px 16px 0; background:linear-gradient(180deg, #d9cdb3, #b9aa8c); box-shadow:inset 0 0 0 2px #9d8e70, 0 0 70px -10px color-mix(in srgb, var(--c2) 55%, transparent); transition:box-shadow .4s; }
+.pz-in{ position:relative; display:block; width:100%; height:100%; border-radius:164px 164px 0 0; overflow:hidden;
+  background:radial-gradient(70% 50% at 50% 75%, color-mix(in srgb, var(--c2) 45%, transparent), transparent 70%), linear-gradient(180deg, color-mix(in srgb, var(--c) 70%, #000), var(--c)); box-shadow:inset 0 0 40px rgba(0,0,0,.6); }
+.pz-cap{ position:absolute; left:50%; bottom:22px; transform:translateX(-50%); white-space:nowrap; padding:10px 18px; border-radius:999px; font:500 17px/1 'IBM Plex Sans KR', sans-serif; background:rgba(0,0,0,.55); box-shadow:0 0 0 1px color-mix(in srgb, var(--c2) 60%, transparent); }
+.pz-cap em{ font-style:normal; color:var(--c2); margin-left:6px; }
+.pz-door:hover .pz-arch, .pz-door:focus-visible .pz-arch, .pz-door.hot .pz-arch{ box-shadow:inset 0 0 0 2px #9d8e70, 0 0 120px 10px color-mix(in srgb, var(--c2) 70%, transparent); }
+.pz-door:focus-visible{ outline:none; }
+.pz-door:focus-visible .pz-sign{ box-shadow:0 0 0 3px #fff, 0 0 0 7px #3a2f1f; }
+
+/* 현수막 · 문 옆에 길게 늘어뜨린 전시 깃발 */
+.pz-banner{ position:absolute; top:30px; width:150px; height:600px; transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; gap:18px; padding:46px 0 24px; box-sizing:border-box;
+  background:linear-gradient(180deg, var(--c), color-mix(in srgb, var(--c) 60%, #000)); box-shadow:0 20px 30px -16px rgba(0,0,0,.5); border-top:10px solid #6d5b3a;
+  clip-path:polygon(0 0,100% 0,100% 100%,50% 94%,0 100%); animation:pz-sway 7s ease-in-out infinite alternate; transform-origin:50% 0; }
+.pz-banner b{ writing-mode:vertical-rl; font:700 40px/1 'Noto Serif KR', serif; letter-spacing:.14em; color:var(--c2); }
+.pz-banner small{ writing-mode:vertical-rl; font:600 13px/1 'IBM Plex Mono', monospace; letter-spacing:.3em; color:rgba(255,255,255,.75); }
+@keyframes pz-sway{ from{ transform:translateX(-50%) skewY(-.6deg); } to{ transform:translateX(-50%) skewY(.6deg); } }
+
+/* ─ 방마다 아치 속 풍경 */
+/* 수학사 극장 · 붉은 막이 살짝 열리고 스크린이 깜빡인다 */
+.pz-curt{ position:absolute; top:0; bottom:0; width:54%; z-index:2; background:repeating-linear-gradient(90deg, #6d0c1c 0 14px, #a5182f 14px 27px, #520815 27px 36px); box-shadow:inset 0 -30px 40px rgba(0,0,0,.5); animation:pz-curt 6s ease-in-out infinite alternate; }
+.pz-curt.l{ left:0; transform-origin:0 0; } .pz-curt.r{ right:0; transform-origin:100% 0; animation-name:pz-curt-r; }
+@keyframes pz-curt{ from{ transform:translateX(-10%); } to{ transform:translateX(-40%) skewX(4deg); } }
+@keyframes pz-curt-r{ from{ transform:translateX(10%); } to{ transform:translateX(40%) skewX(-4deg); } }
+.pz-screen{ position:absolute; left:16%; right:16%; top:30%; height:34%; background:linear-gradient(180deg, #fff3d6, #e9cf96); box-shadow:0 0 50px rgba(255,230,170,.8); animation:pz-flick 3s steps(1) infinite; }
+.pz-screen svg{ width:100%; height:100%; display:block; }
+@keyframes pz-flick{ 0%,100%{ opacity:1; } 47%{ opacity:.82; } 49%{ opacity:1; } 76%{ opacity:.9; } }
+.pz-bulbs i{ position:absolute; left:50%; top:52%; width:9px; height:9px; margin:-4.5px; border-radius:50%; z-index:3; background:#ffe6a8; box-shadow:0 0 10px #ffd27a;
+  transform:rotate(calc(var(--k) * 13.85deg - 90deg)) translateX(150px); animation:pz-bulb 1.4s ease-in-out infinite; animation-delay:calc(var(--k) * -.1s); }
+@keyframes pz-bulb{ 50%{ opacity:.25; } }
+/* 감상실 · 도는 음반과 출렁이는 막대 */
+.pz-disc{ position:absolute; left:50%; top:22%; width:210px; height:210px; margin-left:-105px; border-radius:50%; animation:pz-spin 6s linear infinite;
+  background:radial-gradient(circle, #e9c46a 0 16%, #1a1420 16.5% 18%, transparent 18.5%), repeating-radial-gradient(circle, #0d0b10 0 2px, #1f1a26 2px 4px); box-shadow:0 0 0 3px #000, 0 0 60px rgba(233,196,106,.35); }
+.pz-disc i{ position:absolute; inset:0; border-radius:50%; background:linear-gradient(120deg, transparent 40%, rgba(255,255,255,.14) 50%, transparent 60%); }
+@keyframes pz-spin{ to{ transform:rotate(360deg); } }
+.pz-eq{ position:absolute; left:20%; right:20%; bottom:84px; height:70px; display:flex; align-items:flex-end; gap:6px; }
+.pz-eq i{ flex:1; height:30%; border-radius:3px 3px 0 0; background:linear-gradient(0deg, #e9c46a, #fff1c4); animation:pz-eq 1.2s ease-in-out infinite; animation-delay:calc(var(--k) * -.17s); }
+@keyframes pz-eq{ 0%,100%{ height:20%; } 30%{ height:90%; } 60%{ height:45%; } }
+/* Paradox Lab · 불가능한 삼각형, 떠오르는 물음표, 빛나는 격자 바닥 */
+.pz-penrose{ position:absolute; left:50%; top:20%; width:190px; margin-left:-95px; color:#7fe3d6; filter:drop-shadow(0 0 12px #7fe3d6); animation:pz-turn 14s linear infinite; }
+@keyframes pz-turn{ to{ transform:rotate(360deg); } }
+.pz-q i{ position:absolute; bottom:20%; left:calc(14% + var(--k) * 13%); font:700 26px/1 'Noto Serif KR', serif; color:#bdf5ee; opacity:0; animation:pz-q 5s ease-in infinite; animation-delay:calc(var(--k) * -.85s); }
+@keyframes pz-q{ 0%{ opacity:0; transform:translateY(0); } 20%{ opacity:.9; } 100%{ opacity:0; transform:translateY(-220px) rotate(20deg); } }
+.pz-grid{ position:absolute; left:-20%; right:-20%; bottom:0; height:30%; background:repeating-linear-gradient(90deg, rgba(127,227,214,.5) 0 1px, transparent 1px 34px), repeating-linear-gradient(0deg, rgba(127,227,214,.5) 0 1px, transparent 1px 22px); transform:perspective(200px) rotateX(55deg); transform-origin:50% 100%; }
+/* 세계 수학관 · 도는 지구와 일곱 관의 작은 문 */
+.pz-globe{ position:absolute; left:50%; top:16%; width:200px; margin-left:-100px; color:#e4c58a; filter:drop-shadow(0 0 14px rgba(228,197,138,.6)); }
+.pz-globe ellipse:first-of-type{ animation:pz-globe 6s ease-in-out infinite alternate; transform-origin:50px 50px; }
+@keyframes pz-globe{ from{ transform:scaleX(.2); } to{ transform:scaleX(1.9); } }
+.pz-mini{ position:absolute; left:8%; right:8%; bottom:84px; display:flex; gap:6px; align-items:flex-end; }
+.pz-mini i{ flex:1; height:62px; border-radius:30px 30px 2px 2px; background:linear-gradient(180deg, color-mix(in srgb, var(--c) 60%, #000), var(--c)); box-shadow:inset 0 0 0 2px rgba(228,197,138,.6); animation:pz-mini 3s ease-in-out infinite; }
+.pz-mini i:nth-child(odd){ animation-delay:-1.5s; }
+@keyframes pz-mini{ 50%{ box-shadow:inset 0 0 0 2px rgba(255,230,170,1), 0 0 16px rgba(255,220,150,.6); } }
+
+/* 판테온 정면 · 수학자 명예의 전당과 수학교육 명예의 전당 */
+.pz-pan{ position:absolute; bottom:40px; left:50%; transform:translateX(-50%); display:block; text-decoration:none; filter:drop-shadow(0 24px 30px rgba(70,55,30,.35)); }
+.pz-pan svg{ display:block; width:100%; height:auto; }
+.pz-pan-t{ position:absolute; left:0; right:0; top:21.6%; text-align:center; font:700 31px/1 'Noto Serif KR', serif; letter-spacing:.22em; color:#8a6a2e; text-shadow:0 1px 0 #fff8e6, 0 -1px 0 rgba(90,70,30,.4); }
+.pz-pan-door{ position:absolute; z-index:-1; left:30%; right:30%; bottom:4%; height:58%; background:radial-gradient(60% 60% at 50% 70%, #fff4d2, #e7b866 60%, #9a6a24); box-shadow:0 0 80px 20px rgba(255,214,140,.7); animation:pz-glow 4s ease-in-out infinite alternate; }
+@keyframes pz-glow{ from{ opacity:.75; } to{ opacity:1; } }
+.pz-pan-l{ position:absolute; left:50%; bottom:5%; transform:translateX(-50%); display:grid; justify-items:center; gap:4px; padding:12px 22px; border-radius:6px; white-space:nowrap; background:rgba(40,30,15,.82); box-shadow:0 0 0 2px #b8954f; }
+.pz-pan-l b{ font:700 26px/1.1 'Noto Serif KR', serif; color:#f3dca3; } .pz-pan-l small{ font:500 14px/1 'IBM Plex Sans KR', sans-serif; color:#d9c79a; }
+.pz-pan.edu{ left:calc(50% + 515px); transform:translateX(-50%) scale(.62); transform-origin:50% 100%; }
+.pz-pan.edu .pz-pan-t{ font-size:21px; letter-spacing:.14em; }
+.pz-pan.edu .pz-pan-l b{ font-size:30px; } .pz-pan.edu .pz-pan-l small{ font-size:18px; }
+.pz-pan:hover .pz-pan-door, .pz-pan.hot .pz-pan-door{ box-shadow:0 0 140px 40px rgba(255,214,140,.9); }
+
+/* ─ 화면 위 안내 */
+.pz-dust{ position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:2; }
+.pz-fade{ position:absolute; inset:0; z-index:6; pointer-events:none; opacity:0; background:var(--fc, #000); transition:opacity .7s ease; }
+.pz[data-state='enter'] .pz-fade{ opacity:1; background:#1a140c; transition:opacity 1.6s ease; }
+.pz.leave .pz-fade{ opacity:1; }
+.pz-title{ position:absolute; z-index:4; left:max(20px, 4vw); top:26px; max-width:min(520px, 80vw); padding:20px 24px 18px; border-radius:18px; color:#2b2318;
+  background:rgba(255,250,238,.72); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); box-shadow:0 20px 40px -24px rgba(60,40,10,.5); }
+.pz-title .eyebrow{ color:#8a6a2e; margin:0; }
+.pz-title h2{ margin:4px 0 6px; font:700 clamp(36px, 4.6vw, 54px)/1.1 'Noto Serif KR', serif; color:#2b2318; }
+.pz-title p:last-child{ margin:0; font-size:17px; line-height:1.65; color:#4a3d2a; }
+.pz-hud{ position:absolute; z-index:4; left:50%; bottom:22px; transform:translateX(-50%); display:flex; gap:8px; align-items:center; padding:8px; border-radius:999px; max-width:calc(100% - 24px); overflow-x:auto; scrollbar-width:none;
+  background:rgba(30,24,16,.72); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); box-shadow:0 18px 40px -16px rgba(0,0,0,.6); }
+.pz-hud::-webkit-scrollbar{ display:none; }
+.pz-chip{ display:inline-flex; align-items:center; gap:8px; flex:none; padding:10px 16px; border-radius:999px; font-size:16px; font-weight:600; color:#f6ecd6; text-decoration:none; transition:background .2s; }
+.pz-chip i{ width:10px; height:10px; border-radius:50%; background:var(--c2); box-shadow:0 0 0 3px color-mix(in srgb, var(--c) 80%, transparent); }
+.pz-chip:hover, .pz-chip:focus-visible, .pz-chip.hot{ background:color-mix(in srgb, var(--c) 75%, transparent); outline:none; }
+.pz-walk{ flex:none; width:42px; height:42px; border-radius:50%; border:0; cursor:pointer; color:#f6ecd6; background:rgba(255,255,255,.12); font-size:15px; }
+.pz-walk:hover{ background:rgba(255,255,255,.22); }
+.pz-help{ position:absolute; z-index:4; right:22px; top:30px; margin:0; padding:8px 14px; border-radius:999px; font-size:14px; color:#4a3d2a; background:rgba(255,250,238,.66); }
+
+/* 아래 · 화면을 읽는 프로그램과 작은 화면을 위한 카드 목록 */
+.pz-h{ margin:40px 0 16px; font:700 26px/1.3 'Noto Serif KR', serif; }
+.pz-cards{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px; }
+.pz-card{ display:grid; gap:6px; padding:22px 24px; border-radius:18px; text-decoration:none; color:#fff; background:radial-gradient(80% 90% at 100% 100%, color-mix(in srgb, var(--c2) 30%, transparent), transparent 60%), linear-gradient(135deg, color-mix(in srgb, var(--c) 70%, #000), var(--c)); transition:transform .25s; }
+.pz-card:hover{ transform:translateY(-4px); }
+.pz-card small{ font:600 12px/1 'IBM Plex Mono', monospace; letter-spacing:.24em; color:var(--c2); }
+.pz-card b{ font:700 26px/1.25 'Noto Serif KR', serif; } .pz-card span{ font-size:16px; color:rgba(255,255,255,.82); }
+
+@media (max-width:900px){ .pz-cards{ grid-template-columns:1fr 1fr; } .pz-help{ display:none; } }
+@media (max-width:600px){
+  .pz{ height:78vh; min-height:480px; }
+  .pz-title{ top:14px; left:12px; right:12px; padding:14px 16px; } .pz-title p:last-child{ font-size:15px; }
+  .pz-cards{ grid-template-columns:1fr; }
+}
+@media (prefers-reduced-motion:reduce){ .pz *, .pz-banner{ animation:none !important; } }
+
+/* 문과 현수막은 안개 위로 · 아치 속 막 위로 안내 글 */
+.pz-door, .pz-banner{ z-index:1; }
+.pz-cap{ z-index:5; }
+/* 한 번 둘러보기 시작하면 제목 판은 작게 접힌다 */
+.pz-title{ transition:padding .5s, opacity .5s, transform .5s; }
+.pz.moved .pz-title{ padding:12px 18px; transform:scale(.86); transform-origin:0 0; }
+.pz.moved .pz-title p:last-child{ display:none; }
+.pz.moved .pz-help{ opacity:0; transition:opacity .6s; }
+
+/* 3D(WebGL) 홀이 켜지면 CSS 판과 먼지 판을 감춘다 */
+.pz-gl{ position:absolute; inset:0; width:100%; height:100%; display:block; z-index:0; touch-action:none; }
+.pz.gl .pz-view, .pz.gl .pz-dust{ display:none; }
+.pz.gl .pz-help::after{ content:' · 끌어서 둘러보기'; }
+
+/* 길잡이 테오의 말풍선 · 3D 테오의 머리 위를 따라다닌다 */
+.pz-say{ position:absolute; left:0; top:0; z-index:5; width:320px; padding:14px 18px 12px; border-radius:4px 18px 18px 18px; color:#2b2318; background:rgba(255,250,238,.94);
+  box-shadow:0 18px 40px -18px rgba(40,25,5,.55), 0 0 0 1px rgba(184,149,79,.5); transition:opacity .35s, transform .25s linear; pointer-events:auto; will-change:transform; }
+.pz-say b{ display:block; font:700 14px/1 'IBM Plex Sans KR', sans-serif; color:#8a6a2e; letter-spacing:.04em; margin-bottom:6px; }
+.pz-say p{ margin:0; font-size:16px; line-height:1.6; }
+.pz-say button{ margin-top:8px; font:inherit; font-size:14px; font-weight:600; color:#8a6a2e; background:none; border:0; padding:0; cursor:pointer; }
+.pz-say.in p{ animation:pz-say .45s ease; }
+@keyframes pz-say{ from{ opacity:0; transform:translateY(4px); } }
+.pz:not(.gl) .pz-say{ display:none; }
+/* 3D 테오가 있는 중앙홀에서는 화면 구석의 2D 테오 안내를 쉬게 한다 */
+html:has(.pz.gl) #theo-guide, html:has(.pz.gl) .tg{ display:none !important; }
+@media (max-width:600px){ .pz-say{ width:250px; } .pz-say p{ font-size:14.5px; } }
+.pz-say.docked{ border-radius:18px; }
+.pz-say.docked b::before{ content:'☺ '; }
+
+/* 단추 줄바꿈 · 옆으로 밀어 보지 않아도 모든 문이 한눈에 */
+.pz-hud{ flex-wrap:wrap; justify-content:center; overflow:visible; border-radius:26px; width:max-content; max-width:min(1180px, calc(100% - 24px)); row-gap:4px; }
+.pz-chip{ padding:9px 14px; font-size:15.5px; }
+@media (max-width:760px){ .pz-hud{ gap:4px; padding:6px; border-radius:20px; } .pz-chip{ padding:7px 11px; font-size:14px; } .pz-walk{ width:36px; height:36px; } }
+
+/* 문 열기 단추 · 대문 앞 가운데 */
+.pz-open{ display:inline-flex; align-items:center; gap:10px; padding:16px 30px; border-radius:999px; border:0; cursor:pointer;
+  font:700 20px/1 'Noto Serif KR', serif; letter-spacing:.08em; color:#1b1408; background:linear-gradient(180deg, #f3d68e, #c99a45); box-shadow:0 0 0 2px rgba(255,240,200,.6), 0 18px 40px -12px rgba(120,80,20,.7); animation:pz-open 2.2s ease-in-out infinite; }
+.pz-open i{ font-style:normal; }
+@keyframes pz-open{ 50%{ box-shadow:0 0 0 8px rgba(255,220,150,.25), 0 18px 40px -12px rgba(120,80,20,.7); } }
+.pz:not(.gl) .pz-open{ display:none; }
+@media (max-width:760px){ .pz-walk{ display:none; } .pz-open{ font-size:18px; padding:14px 24px; } }
+
+/* 나레이션 자막 · 화면 아래 가운데 */
+.pz-sub{ position:absolute; z-index:5; left:50%; bottom:110px; transform:translate(-50%, 8px); margin:0; max-width:min(860px, calc(100% - 32px)); padding:12px 24px; border-radius:14px; text-align:center;
+  font:600 clamp(18px, 2.2vw, 26px)/1.5 'Noto Serif KR', serif; color:#fff8e6; background:rgba(20,14,8,.66); opacity:0; transition:opacity .4s, transform .4s; pointer-events:none; }
+.pz-sub.on{ opacity:1; transform:translate(-50%, 0); }
+@media (max-width:760px){ .pz-sub{ bottom:160px; } }
+
+/* 대문 앞 단추 줄 · 입장하기 / 그냥 들어가기 / 문 열기 */
+.pz-gatebar{ position:absolute; z-index:4; left:50%; bottom:112px; transform:translateX(-50%); display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:12px; }
+.pz-gatebar[hidden]{ display:none; }
+.pz-skip{ padding:14px 22px; border-radius:999px; cursor:pointer; font:600 17px/1 'IBM Plex Sans KR', sans-serif; color:#fff8e6; background:rgba(30,22,12,.62); border:1px solid rgba(243,214,142,.55); backdrop-filter:blur(6px); }
+.pz-skip:hover{ background:rgba(30,22,12,.8); }
+.pz:not(.gl) .pz-gatebar{ display:none; }
+@media (max-width:760px){ .pz-gatebar{ bottom:150px; } }
+/* 말풍선 · 테오 얼굴과 단추 */
+.pz-say{ padding-left:18px; }
+.pz-say-face{ position:absolute; left:-30px; top:-30px; width:62px; height:62px; border-radius:50%; background:#2a2014 url(theo-face.webp) center 18% / cover no-repeat; box-shadow:0 0 0 3px #b8954f, 0 8px 18px -6px rgba(0,0,0,.4); display:none; }
+.pz-say.docked{ margin-left:30px; margin-top:30px; }
+.pz-say.docked .pz-say-face{ display:block; }
+.pz-say-act{ display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+.pz-say-act button{ font:inherit; font-size:14px; font-weight:600; padding:7px 12px; border-radius:999px; cursor:pointer; color:#8a6a2e; background:transparent; border:1px solid rgba(184,149,79,.6); }
+.pz-say-act button.main{ color:#1b1408; background:linear-gradient(180deg, #f3d68e, #c99a45); border-color:transparent; }
+
+/* 안내도 · 오른쪽 위 */
+.pz-map{ position:absolute; z-index:4; right:22px; top:84px; padding:10px 12px 12px; border-radius:16px; background:rgba(30,22,12,.55); backdrop-filter:blur(6px); box-shadow:0 14px 30px -14px rgba(0,0,0,.6); }
+.pz-map p{ margin:0 0 6px; font:600 12px/1 'IBM Plex Sans KR', sans-serif; letter-spacing:.12em; color:#f3dca3; }
+.pz-map svg{ display:block; }
+.pz-map a circle, .pz-map a rect{ cursor:pointer; transition:transform .2s; transform-box:fill-box; transform-origin:center; }
+.pz-map a:hover circle, .pz-map a:hover rect{ transform:scale(1.35); }
+.pz:not(.gl) .pz-map{ display:none; }
+@media (max-width:760px){ .pz-map{ display:none; } }
+
+/* 이름표 · 가리킨 것의 이름이 마우스 옆에 */
+.pz-tip{ position:absolute; z-index:6; left:0; top:0; padding:7px 12px; border-radius:10px; font:600 14px/1.3 'IBM Plex Sans KR', sans-serif; color:#fff8e6; background:rgba(20,14,8,.78); box-shadow:0 0 0 1px rgba(201,162,83,.5); pointer-events:none; white-space:nowrap; opacity:0; transition:opacity .15s; }
+.pz-tip.on{ opacity:1; }
+@media (pointer:coarse){ .pz-tip{ display:none; } }
+
+/* 줄바꿈 · 짧은 낱말이 줄 끝에 혼자 남지 않게 */
+p, li, dd, small{ text-wrap:pretty; }

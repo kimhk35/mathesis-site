@@ -1,0 +1,560 @@
+/* 오디오 감상실 · 밤하늘 무대, 돌아가는 음반, 노래를 따라 흐르는 가사 */
+#v-listen .vh{ max-width:760px; }
+.ls-lead{ margin:0; color:var(--ink-2); font-size:18px; line-height:1.7; }
+
+.ls-stage{
+  --hue:#9c8cff; --hue2:#e3c27a;
+  position:relative; isolation:isolate; overflow:hidden;
+  display:grid; grid-template-columns:minmax(220px,380px) 1fr; grid-template-rows:1fr auto;
+  gap:28px 44px; align-items:center;
+  min-height:520px; padding:44px 48px 0;
+  border-radius:22px; color:#eef0f8;
+  background:
+    radial-gradient(120% 80% at 18% 30%, color-mix(in srgb, var(--hue) 26%, transparent) 0%, transparent 60%),
+    radial-gradient(90% 70% at 85% 90%, color-mix(in srgb, var(--hue2) 16%, transparent) 0%, transparent 65%),
+    linear-gradient(180deg,#05070e 0%,#0a0e1c 55%,#0d1022 100%);
+  box-shadow:0 30px 80px -30px rgba(4,6,16,.75), inset 0 0 0 1px rgba(255,255,255,.06);
+  transition:background .9s ease;
+}
+.ls-stage[data-album='dedicatio']{ --hue:#7f8be8; --hue2:#e9d9a6; }
+.ls-stage[data-album='traditio']{ --hue:#e0a050; --hue2:#ffe0a8; }
+.ls-stage[data-album='cogitatio']{ --hue:#4fa6c8; --hue2:#c9e6f2; }
+.ls-stage[data-album='schola']{ --hue:#6fae6a; --hue2:#f0dc9c; }
+.ls-stage[data-album='calor']{ --hue:#e2775a; --hue2:#ffd5b8; }
+.ls-stage[data-song='stars']{ --hue:#9c8cff; --hue2:#e3c27a; }
+.ls-stage[data-song='light']{ --hue:#f1a95b; --hue2:#ffd9a0; }
+.ls-stage[data-song='road']{ --hue:#5fc4b2; --hue2:#b7e3d6; }
+.ls-stage[data-song='anthem']{ --hue:#6f9dff; --hue2:#e8cf8f; }
+.ls-stage[data-song='dawn']{ --hue:#6b7bd6; --hue2:#ffcf8a; }
+.ls-stage[data-song='unsolved']{ --hue:#4f6bd8; --hue2:#c3d2ff; }
+.ls-stage[data-song='passing']{ --hue:#e0884a; --hue2:#ffd9a0; }
+.ls-stage[data-song='magistri']{ --hue:#3f8f7a; --hue2:#e8d29a; }
+.ls-stage[data-song='septem']{ --hue:#8a6a2e; --hue2:#ffe2a0; }
+#ls-sky{ position:absolute; inset:0; width:100%; height:100%; z-index:-1; }
+
+/* 음반 */
+.ls-disc-wrap{ position:relative; aspect-ratio:1; width:100%; max-width:380px; justify-self:center; }
+.ls-disc{
+  position:absolute; inset:0; border-radius:50%;
+  background:
+    radial-gradient(circle at 50% 50%, transparent 0 30.5%, rgba(255,255,255,.10) 31% 31.6%, transparent 32.2% 96%, rgba(255,255,255,.18) 97.6%, transparent 99%),
+    repeating-radial-gradient(circle at 50% 50%, #15151d 0 1.2px, #24242f 1.8px 3px),
+    #1a1a22;
+  box-shadow:0 22px 60px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.14), 0 0 90px -6px color-mix(in srgb, var(--hue) 55%, transparent);
+  animation:ls-spin 4.2s linear infinite; animation-play-state:paused;
+}
+.ls-disc::after{ /* 빛 반사 */
+  content:''; position:absolute; inset:0; border-radius:50%;
+  background:conic-gradient(from 20deg, transparent 0 8%, rgba(255,255,255,.16) 14%, transparent 21% 55%, color-mix(in srgb, var(--hue2) 22%, transparent) 61%, transparent 68%);
+  animation:ls-spin 4.2s linear infinite reverse; animation-play-state:inherit;
+}
+.ls-playing .ls-disc{ animation-play-state:running; }
+.ls-label{
+  position:absolute; inset:31%; border-radius:50%; display:grid; place-items:center;
+  background:radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--hue2) 70%, #fff) 0%, var(--hue) 55%, color-mix(in srgb, var(--hue) 60%, #000) 100%);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.25), inset 0 -10px 24px rgba(0,0,0,.25);
+}
+.ls-label::after{ content:''; position:absolute; width:6%; aspect-ratio:1; border-radius:50%; background:#07080d; box-shadow:0 0 0 2px rgba(255,255,255,.3); }
+.ls-label svg{ width:52%; height:52%; fill:none; stroke:rgba(20,16,30,.78); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+.ls-arm{
+  position:absolute; right:-6%; top:-5%; width:30%; height:62%; pointer-events:none;
+  transform-origin:72% 12%; transform:rotate(-22deg); transition:transform .9s cubic-bezier(.3,.7,.2,1);
+}
+.ls-arm::before{ content:''; position:absolute; left:52%; top:4%; width:40%; aspect-ratio:1; border-radius:50%; background:radial-gradient(circle,#e9ebf2 0 22%,#8d909c 26% 55%,#3b3d47 60%); box-shadow:0 6px 14px rgba(0,0,0,.55); }
+.ls-arm::after{ content:''; position:absolute; left:68%; top:12%; width:5px; height:86%; border-radius:3px; background:linear-gradient(#f0f1f6,#a3a6b3 70%,#d8b56f 70% 100%); transform-origin:top center; transform:rotate(16deg); box-shadow:2px 3px 8px rgba(0,0,0,.5); }
+.ls-playing .ls-arm{ transform:rotate(4deg); }
+
+/* 곡 정보와 가사 */
+.ls-side{ min-width:0; display:grid; gap:10px; align-content:center; }
+.ls-no{ margin:0; font:600 12px/1 'IBM Plex Mono',monospace; letter-spacing:.22em; color:color-mix(in srgb, var(--hue2) 85%, #fff); }
+.ls-title{ margin:0; font-family:'Noto Serif KR',serif; font-weight:700; font-size:clamp(30px,4.2vw,52px); line-height:1.15; letter-spacing:-.01em; color:#fff; text-wrap:balance; }
+.ls-sub{ margin:0 0 14px; color:rgba(230,233,245,.78); font-size:17px; }
+.ls-lyr{ position:relative; height:320px; overflow:hidden; mask-image:linear-gradient(transparent, #000 22%, #000 74%, transparent); -webkit-mask-image:linear-gradient(transparent, #000 22%, #000 74%, transparent); }
+.ls-lyr-in{ position:absolute; left:0; right:0; top:0; transition:transform .7s cubic-bezier(.25,.8,.25,1); }
+.ls-ln{
+  margin:0; padding:7px 0; font-family:'Noto Serif KR',serif; font-weight:600; font-size:clamp(20px,2.3vw,28px); line-height:1.45;
+  color:rgba(225,228,242,.34); transition:color .5s, transform .5s, opacity .5s; transform-origin:left center; cursor:pointer;
+}
+.ls-ln.sec{ font:600 13px/1 'IBM Plex Mono',monospace; letter-spacing:.2em; padding:16px 0 4px; color:color-mix(in srgb, var(--hue2) 60%, transparent); cursor:default; }
+.ls-ln.now{
+  color:transparent; transform:scale(1.06);
+  background:linear-gradient(90deg, #fff 0 var(--p,0%), rgba(255,255,255,.55) var(--p,0%));
+  -webkit-background-clip:text; background-clip:text;
+  text-shadow:0 0 28px color-mix(in srgb, var(--hue) 55%, transparent);
+}
+.ls-ln.past{ color:rgba(225,228,242,.5); }
+.ls-idle{ margin:0; font-family:'Noto Serif KR',serif; font-size:21px; color:rgba(225,228,242,.55); padding-top:96px; }
+
+/* 재생 막대 */
+.ls-bar{
+  grid-column:1 / -1; display:grid; grid-template-columns:auto auto auto 1fr auto auto auto; align-items:center; gap:10px 16px;
+  margin:0 -48px; padding:16px 48px 18px;
+  background:linear-gradient(transparent, rgba(4,5,12,.55) 40%); border-top:1px solid rgba(255,255,255,.07);
+}
+.ls-btn{
+  width:42px; height:42px; border-radius:50%; border:1px solid rgba(255,255,255,.16); background:rgba(255,255,255,.05);
+  color:#f4f5fb; display:grid; place-items:center; cursor:pointer; transition:background .2s, transform .15s, border-color .2s;
+}
+.ls-btn:hover{ background:rgba(255,255,255,.12); border-color:rgba(255,255,255,.3); }
+.ls-btn:active{ transform:scale(.94); }
+.ls-btn svg{ width:18px; height:18px; fill:currentColor; }
+.ls-btn.play{ width:58px; height:58px; border:0; background:linear-gradient(135deg, var(--hue2), var(--hue)); color:#10111a; box-shadow:0 8px 26px -6px color-mix(in srgb, var(--hue) 70%, transparent); }
+.ls-btn.play svg{ width:22px; height:22px; }
+.ls-btn:focus-visible, .ls-ln:focus-visible{ outline:2px solid var(--hue2); outline-offset:3px; }
+.ls-seek{ display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:12px; font:500 14px/1 'IBM Plex Mono',monospace; color:rgba(230,233,245,.7); min-width:0; }
+.ls-range{ -webkit-appearance:none; appearance:none; width:100%; height:22px; background:transparent; cursor:pointer; margin:0; --v:0%; }
+.ls-range::-webkit-slider-runnable-track{ height:4px; border-radius:4px; background:linear-gradient(90deg, var(--hue2) 0 var(--v), rgba(255,255,255,.16) var(--v)); }
+.ls-range::-moz-range-track{ height:4px; border-radius:4px; background:linear-gradient(90deg, var(--hue2) 0 var(--v), rgba(255,255,255,.16) var(--v)); }
+.ls-range::-webkit-slider-thumb{ -webkit-appearance:none; width:14px; height:14px; margin-top:-5px; border-radius:50%; background:#fff; box-shadow:0 0 0 4px color-mix(in srgb, var(--hue) 35%, transparent); }
+.ls-range::-moz-range-thumb{ width:14px; height:14px; border:0; border-radius:50%; background:#fff; }
+.ls-vol{ display:flex; align-items:center; gap:8px; width:130px; color:rgba(230,233,245,.7); }
+.ls-vol svg{ width:18px; height:18px; fill:currentColor; flex:none; }
+
+/* 곡 목록 */
+.ls-list{ list-style:none; margin:28px 0 0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:14px; }
+.ls-card{
+  --hue:#9c8cff; position:relative; width:100%; text-align:left; cursor:pointer; display:grid; gap:6px; align-content:start; min-height:100%;
+  padding:18px 18px 16px; border-radius:16px; border:1px solid var(--line); background:var(--surface); color:var(--ink);
+  transition:transform .2s, box-shadow .25s, border-color .25s; font:inherit;
+}
+.ls-card[data-i='1']{ --hue:#e39a4c; } .ls-card[data-i='2']{ --hue:#3fae9b; } .ls-card[data-i='3']{ --hue:#5b86e6; }
+.ls-card:hover{ transform:translateY(-2px); box-shadow:0 14px 30px -18px var(--shadow, rgba(0,0,0,.4)); border-color:color-mix(in srgb, var(--hue) 55%, var(--line)); }
+.ls-card[aria-current='true']{ border-color:var(--hue); box-shadow:0 0 0 1px var(--hue), 0 16px 34px -20px color-mix(in srgb, var(--hue) 80%, transparent); }
+.ls-card .n{ font:600 12px/1 'IBM Plex Mono',monospace; letter-spacing:.18em; color:var(--hue); display:flex; justify-content:space-between; align-items:center; }
+.ls-card .n i{ font-style:normal; display:flex; gap:2px; height:12px; align-items:flex-end; opacity:0; }
+.ls-card .n i b{ width:3px; background:var(--hue); border-radius:1px; height:30%; animation:ls-eq .9s ease-in-out infinite; }
+.ls-card .n i b:nth-child(2){ animation-delay:.25s; } .ls-card .n i b:nth-child(3){ animation-delay:.5s; }
+.ls-playing ~ .ls-list .ls-card[aria-current='true'] .n i, .ls-list.on .ls-card[aria-current='true'] .n i{ opacity:1; }
+.ls-card strong{ font-family:'Noto Serif KR',serif; font-size:22px; line-height:1.3; }
+.ls-card .k{ font-size:15px; color:var(--ink-2); }
+.ls-card .d{ font:500 13px/1 'IBM Plex Mono',monospace; color:var(--ink-3); margin-top:4px; }
+
+/* 노랫말 이야기 */
+.ls-notes{ margin-top:30px; display:grid; align-items:start; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:20px; }
+.ls-note{ padding:24px 26px; border-radius:18px; border:1px solid var(--line); background:var(--surface); }
+.ls-note h4{ margin:0 0 12px; font-family:'Noto Serif KR',serif; font-size:23px; }
+.ls-note p{ margin:0 0 12px; font-size:17.5px; line-height:1.8; color:var(--ink-2); }
+.ls-note dl{ margin:12px 0 0; display:grid; gap:10px; }
+.ls-note dt{ font-family:'Noto Serif KR',serif; font-weight:600; font-size:18px; color:var(--ink); }
+.ls-note dd{ margin:3px 0 0; font-size:17px; color:var(--ink-2); line-height:1.7; }
+.ls-note dd a{ color:var(--accent); }
+.ls-full summary{ cursor:pointer; font-weight:600; font-size:18px; color:var(--ink); }
+.ls-full pre{ margin:14px 0 0; white-space:pre-wrap; font-family:'Noto Serif KR',serif; font-size:17px; line-height:1.9; color:var(--ink-2); max-height:520px; overflow:auto; }
+.ls-credit{ margin:26px 0 0; font-size:15px; color:var(--ink-3); }
+
+@keyframes ls-spin{ to{ transform:rotate(360deg); } }
+@keyframes ls-eq{ 0%,100%{ height:25%; } 50%{ height:100%; } }
+
+@media (max-width:980px){
+  .ls-list{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .ls-notes{ grid-template-columns:1fr; }
+}
+@media (max-width:760px){
+  .ls-stage{ grid-template-columns:1fr; padding:26px 18px 0; gap:18px; min-height:0; border-radius:18px; }
+  .ls-disc-wrap{ max-width:230px; }
+  .ls-side{ text-align:center; }
+  .ls-sub{ margin-bottom:4px; }
+  .ls-lyr{ height:230px; }
+  .ls-ln{ font-size:20px; }
+  .ls-ln{ transform-origin:center; }
+  .ls-idle{ padding-top:60px; }
+  .ls-bar{ grid-template-columns:auto auto auto auto auto; justify-content:center; margin:0 -18px; padding:14px 18px 16px; }
+  .ls-seek{ grid-column:1 / -1; grid-row:1; }
+  .ls-vol{ display:none; }
+  .ls-list{ grid-template-columns:1fr; }
+}
+@media (prefers-reduced-motion:reduce){
+  .ls-disc, .ls-disc::after, .ls-card .n i b{ animation:none; }
+  .ls-lyr-in, .ls-arm{ transition:none; }
+}
+
+/* 박자에 맞춰 · --beat 는 박자 순간 1 에서 0 으로 잦아드는 값, --lvl 은 저음 크기 */
+.ls-label{ transform:scale(calc(1 + var(--beat,0) * .05)); transition:transform .08s; }
+.ls-ln.now{ text-shadow:0 0 calc(24px + var(--beat,0) * 26px) color-mix(in srgb, var(--hue) 65%, transparent); }
+.ls-stage::after{ content:''; position:absolute; inset:0; pointer-events:none; z-index:-1; border-radius:inherit;
+  background:radial-gradient(60% 50% at 25% 50%, color-mix(in srgb, var(--hue) 22%, transparent), transparent 70%); opacity:calc(var(--beat,0) * .9); }
+@media (prefers-reduced-motion:reduce){ .ls-label{ transform:none; } .ls-stage::after{ display:none; } }
+
+/* ── 입구 · 벨벳 커튼과 핀 조명, 입장권 ─────────────────────────────── */
+html.ls-gate-on, html.ls-gate-on body{ overflow:hidden; }
+.ls-gate{
+  position:fixed; inset:0; z-index:100000; display:grid; place-items:center; overflow:hidden; color:#f3efe6;
+  background:#06070d; transition:opacity .9s ease 1.3s, visibility 0s linear 2.2s;
+}
+.ls-gate[hidden]{ display:none; }
+.ls-gate.open{ opacity:0; visibility:hidden; pointer-events:none; }
+.ls-gate-sky{ position:absolute; inset:0;
+  background:
+    radial-gradient(1px 1px at 12% 18%, #fff8 50%, transparent 51%), radial-gradient(1px 1px at 72% 12%, #fff9 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 38% 8%, #fffb 50%, transparent 51%), radial-gradient(1px 1px at 88% 30%, #fff7 50%, transparent 51%),
+    radial-gradient(120% 70% at 50% 0%, #1b1a3a 0%, #0a0b16 60%, #05060b 100%);
+}
+/* 커튼 · 세로 주름 + 가장자리 그늘 + 아래 금술 */
+.ls-curtain{
+  position:absolute; top:0; bottom:0; width:51%; z-index:1;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.55), transparent 18%, transparent 82%, rgba(0,0,0,.55)),
+    linear-gradient(180deg, rgba(255,255,255,.05), transparent 30%, rgba(0,0,0,.35)),
+    repeating-linear-gradient(90deg, #3b1030 0 10px, #5a1a48 22px, #7a2a60 30px, #5a1a48 38px, #3b1030 50px);
+  box-shadow:inset 0 -14px 0 -4px #c9a35a, inset 0 -18px 0 -4px #6b4a1c;
+  transition:transform 1.7s cubic-bezier(.7,0,.25,1) .45s;
+}
+.ls-curtain.l{ left:0; }
+.ls-curtain.r{ right:0; }
+.ls-curtain.l::after, .ls-curtain.r::after{ /* 묶음 끈 */
+  content:''; position:absolute; top:58%; width:14px; height:46px; border-radius:7px;
+  background:linear-gradient(#f2d48a,#a47a2c); box-shadow:0 4px 10px rgba(0,0,0,.5);
+}
+.ls-curtain.l::after{ right:6%; } .ls-curtain.r::after{ left:6%; }
+.ls-gate.open .ls-curtain.l{ transform:translateX(-104%) skewX(4deg); }
+.ls-gate.open .ls-curtain.r{ transform:translateX(104%) skewX(-4deg); }
+/* 위 휘장 · 물결 끝단과 금선 */
+.ls-valance{
+  position:absolute; left:-2%; right:-2%; top:0; height:96px; z-index:2;
+  background:repeating-linear-gradient(90deg, #4a1340 0 30px, #6a2058 60px, #4a1340 90px);
+  -webkit-mask:radial-gradient(48px 26px at 50% 100%, transparent 98%, #000) 0 0 / 96px 100%;
+          mask:radial-gradient(48px 26px at 50% 100%, transparent 98%, #000) 0 0 / 96px 100%;
+  transition:transform 1.4s cubic-bezier(.7,0,.25,1) .6s;
+}
+.ls-valance::after{ content:''; position:absolute; left:0; right:0; bottom:26px; height:3px; background:linear-gradient(90deg,#8a6420,#f0cf82,#8a6420); }
+.ls-gate.open .ls-valance{ transform:translateY(-110%); }
+/* 핀 조명 · 위에서 아래로 떨어지는 빛 기둥 하나 (사방으로 뻗는 빛살은 쓰지 않는다) */
+.ls-spot{
+  position:absolute; z-index:3; left:50%; top:-10%; width:min(900px,120vw); height:120%; transform:translateX(-50%); pointer-events:none;
+  background:linear-gradient(180deg, rgba(255,236,196,.20), rgba(255,236,196,.06) 70%, transparent);
+  clip-path:polygon(44% 0, 56% 0, 86% 100%, 14% 100%);
+  animation:ls-sway 7s ease-in-out infinite alternate;
+}
+.ls-spot i{ position:absolute; width:3px; height:3px; border-radius:50%; background:#fff3d6; opacity:0; animation:ls-dust 9s linear infinite; }
+.ls-spot i:nth-child(1){ left:48%; animation-delay:0s; } .ls-spot i:nth-child(2){ left:53%; animation-delay:-1s; }
+.ls-spot i:nth-child(3){ left:41%; animation-delay:-2.2s; } .ls-spot i:nth-child(4){ left:58%; animation-delay:-3.1s; }
+.ls-spot i:nth-child(5){ left:45%; animation-delay:-4s; } .ls-spot i:nth-child(6){ left:61%; animation-delay:-5.2s; }
+.ls-spot i:nth-child(7){ left:36%; animation-delay:-6s; } .ls-spot i:nth-child(8){ left:50%; animation-delay:-7.1s; }
+.ls-spot i:nth-child(9){ left:56%; animation-delay:-8s; } .ls-spot i:nth-child(10){ left:39%; animation-delay:-2.7s; }
+.ls-gate.open .ls-spot{ opacity:0; transition:opacity .8s ease .2s; }
+@keyframes ls-sway{ from{ transform:translateX(-51.5%) rotate(-1.2deg); } to{ transform:translateX(-48.5%) rotate(1.2deg); } }
+@keyframes ls-dust{ 0%{ top:12%; opacity:0; } 15%{ opacity:.8; } 85%{ opacity:.6; } 100%{ top:88%; opacity:0; transform:translateX(18px); } }
+
+/* 가운데 · 제목과 입장권 */
+.ls-gate-in{ position:relative; z-index:4; width:min(760px, calc(100vw - 32px)); text-align:center; display:grid; justify-items:center; gap:12px; padding-top:40px;
+  transition:opacity .45s ease, transform .6s cubic-bezier(.5,0,.3,1); animation:ls-rise 1.1s cubic-bezier(.2,.8,.2,1) both; }
+.ls-gate.open .ls-gate-in{ opacity:0; transform:translateY(-18px) scale(.97); transition-delay:.25s; }
+@keyframes ls-rise{ from{ opacity:0; transform:translateY(18px); } to{ opacity:1; transform:none; } }
+.ls-gate-k{ margin:0; font:600 12px/1 'IBM Plex Mono',monospace; letter-spacing:.42em; color:#e2c584; }
+.ls-gate-t{ margin:0; font-family:'Noto Serif KR',serif; font-weight:700; font-size:clamp(40px,7vw,78px); line-height:1.15; letter-spacing:.02em;
+  background:linear-gradient(180deg,#fff8e6 30%,#e6c27a); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.ls-gate-s{ margin:0 0 10px; font-size:clamp(15px,2vw,19px); color:rgba(243,239,230,.82); }
+/* 입장권 */
+.ls-ticket{ display:grid; grid-template-columns:1fr auto; width:100%; max-width:620px; text-align:left; color:#2a2014;
+  filter:drop-shadow(0 22px 40px rgba(0,0,0,.6)); }
+.ls-ticket-main, .ls-ticket-stub{ background:linear-gradient(135deg,#fbf3df,#f1e2bd); position:relative; }
+.ls-ticket-main{ padding:20px 24px 18px; border-radius:12px 0 0 12px; box-shadow:inset 0 0 0 1px #c9a35a, inset 0 0 0 5px #fbf3df, inset 0 0 0 6px #d9b874; }
+.ls-ticket-main .h{ margin:0 0 10px; font:600 12px/1 'IBM Plex Mono',monospace; letter-spacing:.3em; color:#8a6420; }
+.ls-ticket-main ol{ list-style:none; margin:0; padding:0; display:grid; gap:7px; }
+.ls-ticket-main li{ display:grid; grid-template-columns:auto 1fr auto; align-items:baseline; gap:12px; border-bottom:1px dotted #cdb27a; padding-bottom:6px; }
+.ls-ticket-main li:last-child{ border-bottom:0; padding-bottom:0; }
+.ls-ticket-main li b{ font:600 12px/1 'IBM Plex Mono',monospace; color:#a47a2c; }
+.ls-ticket-main li span{ font-family:'Noto Serif KR',serif; font-weight:700; font-size:18px; }
+.ls-ticket-main li small{ font-size:13px; color:#6f5a36; }
+.ls-ticket-stub{ width:132px; display:grid; align-content:center; justify-items:center; gap:6px; padding:16px 10px; border-radius:0 12px 12px 0;
+  border-left:2px dashed #b8955a; box-shadow:inset 0 0 0 1px #c9a35a; transform-origin:0 0; }
+.ls-ticket-stub span{ font:600 10px/1 'IBM Plex Mono',monospace; letter-spacing:.25em; color:#8a6420; }
+.ls-ticket-stub b{ font-family:'Noto Serif KR',serif; font-size:22px; }
+.ls-ticket-stub small{ font:500 11px/1.3 'IBM Plex Mono',monospace; color:#6f5a36; text-align:center; }
+/* 단추 */
+.ls-gate-btns{ display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:12px; }
+.ls-enter{ font:700 18px/1 'Noto Serif KR',serif; padding:17px 34px; border-radius:999px; border:0; cursor:pointer; color:#1c1406;
+  background:linear-gradient(180deg,#f7dc98,#d4a64f); box-shadow:0 0 0 1px rgba(255,255,255,.2) inset, 0 12px 30px -8px rgba(230,180,90,.7); transition:transform .15s, box-shadow .2s; }
+.ls-enter:hover{ transform:translateY(-2px); box-shadow:0 0 0 1px rgba(255,255,255,.3) inset, 0 16px 38px -8px rgba(240,190,100,.9); }
+.ls-quiet{ font-size:15px; line-height:1; padding:16px 22px; border-radius:999px; cursor:pointer; color:#f3efe6; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.22); }
+.ls-quiet:hover{ background:rgba(255,255,255,.12); }
+.ls-enter:focus-visible, .ls-quiet:focus-visible{ outline:2px solid #f0cf82; outline-offset:4px; }
+
+@media (max-width:600px){
+  .ls-valance{ height:64px; }
+  .ls-ticket{ grid-template-columns:1fr; }
+  .ls-ticket-main{ border-radius:12px 12px 0 0; padding:16px 16px 14px; }
+  .ls-ticket-main li{ grid-template-columns:auto 1fr; } .ls-ticket-main li small{ display:none; }
+  .ls-ticket-main li span{ font-size:16px; }
+  .ls-ticket-stub{ width:auto; grid-auto-flow:column; padding:12px; border-left:0; border-top:2px dashed #b8955a; border-radius:0 0 12px 12px; transform-origin:50% 0; }
+  .ls-gate-in{ gap:10px; padding-top:30px; }
+  .ls-enter{ padding:15px 28px; font-size:17px; }
+}
+@media (prefers-reduced-motion:reduce){
+  .ls-curtain, .ls-valance, .ls-ticket-stub, .ls-gate-in{ transition:none; animation:none; }
+  .ls-spot, .ls-spot i{ animation:none; }
+  .ls-gate{ transition:opacity .3s; }
+}
+/* 입구가 떠 있는 동안에는 테오 안내와 오늘의 수학사 탭을 감춘다 */
+html.ls-gate-on #theo-guide, html.ls-gate-on .tg, html.ls-gate-on .dock, html.ls-gate-on #theo-today{ visibility:hidden !important; }
+
+/* 입장권 찢기 · 떼어 낸 쪽이 살짝 당겨졌다가(절취선이 벌어짐) 비틀리며 떨어진다 */
+.ls-gate.tear-h .ls-ticket-stub{ animation:ls-tear-h 1.5s forwards; }
+.ls-gate.tear-v .ls-ticket-stub{ animation:ls-tear-v 1.5s forwards; transform-origin:100% 0; }
+.ls-gate.tear-h .ls-ticket-main, .ls-gate.tear-v .ls-ticket-main{ animation:ls-recoil .5s ease-out; }
+@keyframes ls-tear-h{
+  0%{ transform:none; animation-timing-function:cubic-bezier(.3,0,.6,1); }
+  22%{ transform:translate(9px,1px) rotate(2.5deg); animation-timing-function:cubic-bezier(.2,0,.4,1); }
+  34%{ transform:translate(16px,4px) rotate(7deg); animation-timing-function:cubic-bezier(.55,0,.85,.4); }
+  100%{ transform:translate(150px,110vh) rotate(52deg); opacity:.9; }
+}
+@keyframes ls-tear-v{
+  0%{ transform:none; animation-timing-function:cubic-bezier(.3,0,.6,1); }
+  22%{ transform:translate(-1px,9px) rotate(-2deg); animation-timing-function:cubic-bezier(.2,0,.4,1); }
+  34%{ transform:translate(-4px,16px) rotate(-6deg); animation-timing-function:cubic-bezier(.55,0,.85,.4); }
+  100%{ transform:translate(-60px,110vh) rotate(-40deg); opacity:.9; }
+}
+@keyframes ls-recoil{ 0%,30%{ transform:none; } 45%{ transform:translate(-3px,0) rotate(-.6deg); } 100%{ transform:none; } }
+.ls-bits{ position:absolute; inset:0; pointer-events:none; z-index:6; }
+.ls-bits i{ position:absolute; width:5px; height:3px; border-radius:1px; background:#f1e2bd; box-shadow:0 0 0 .5px #c9a35a; opacity:0; animation:ls-bit 1s ease-out forwards; }
+@keyframes ls-bit{ 0%{ opacity:1; transform:none; } 100%{ opacity:0; transform:translate(var(--dx),var(--dy)) rotate(var(--r)); } }
+@media (prefers-reduced-motion:reduce){ .ls-gate.tear-h .ls-ticket-stub, .ls-gate.tear-v .ls-ticket-stub, .ls-bits i{ animation:none; } }
+
+/* 로비 음악 단추 */
+.ls-lobby{ display:inline-flex; align-items:center; gap:7px; height:36px; padding:0 14px; border-radius:999px; cursor:pointer; white-space:nowrap;
+  font:500 13px/1 'IBM Plex Sans KR',sans-serif; color:rgba(240,242,250,.8); background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.16); transition:background .2s, color .2s, border-color .2s; }
+.ls-lobby:hover{ background:rgba(255,255,255,.1); }
+.ls-lobby i{ font-style:normal; display:inline-flex; gap:2px; align-items:flex-end; height:11px; }
+.ls-lobby i b{ width:2px; height:35%; background:currentColor; border-radius:1px; }
+.ls-lobby.on{ color:#1a140a; background:linear-gradient(180deg, var(--hue2), color-mix(in srgb, var(--hue2) 70%, var(--hue))); border-color:transparent; }
+.ls-lobby.on i b{ animation:ls-eq .9s ease-in-out infinite; } .ls-lobby.on i b:nth-child(2){ animation-delay:.25s; } .ls-lobby.on i b:nth-child(3){ animation-delay:.5s; }
+.ls-lobby:focus-visible{ outline:2px solid var(--hue2); outline-offset:3px; }
+
+/* 아홉 곡 · 입장권 프로그램은 두 단으로 */
+.ls-ticket-main ol{ columns:2; column-gap:22px; }
+.ls-ticket-main ol li{ break-inside:avoid; }
+@media (max-width:700px){ .ls-ticket-main ol{ columns:1; } .ls-ticket-main ol li small{ display:none; } }
+
+/* 줄바꿈 · 짧은 낱말이 줄 끝에 혼자 남지 않게 */
+p, li, dd, small{ text-wrap:pretty; }
+
+.ls-card .k-en{ white-space:nowrap; font-size:.9em; letter-spacing:.02em; }
+.ls-card strong{ word-break:keep-all; }
+
+/* ── 감상실 더하기 · 가사 속 수학 카드 · 재생 방식 · 이어 듣기 · 가사 전체 */
+.ls-math{ position:absolute; left:clamp(14px, 3vw, 34px); bottom:clamp(96px, 14vh, 130px); z-index:6; width:min(360px, calc(100% - 28px)); padding:14px 16px 12px; border-radius:16px;
+  background:rgba(14,12,30,.78); border:1px solid rgba(233,196,106,.45); color:#f3ead8; backdrop-filter:blur(8px); box-shadow:0 18px 40px rgba(0,0,0,.45);
+  opacity:0; transform:translateY(10px); transition:opacity .4s, transform .4s; }
+.ls-math.in{ opacity:1; transform:none; }
+.ls-math .k{ margin:0 0 2px; font:600 11px/1.4 'IBM Plex Mono', monospace; letter-spacing:.18em; color:#e9c46a; }
+.ls-math b{ display:block; font-family:'Noto Serif KR', serif; font-size:19px; margin-bottom:4px; }
+.ls-math p{ margin:0 0 6px; font-size:14.5px; line-height:1.6; color:#ddd3bf; }
+.ls-math a{ font-size:13.5px; color:#e9c46a; text-decoration:none; font-weight:600; }
+.ls-mode{ font-size:14px !important; white-space:nowrap; }
+.ls-mode.on{ color:#1a140a; }
+.ls-resume{ position:absolute; top:clamp(14px, 3vh, 24px); left:50%; z-index:7; transform:translate(-50%, -8px); opacity:0; transition:.4s; padding:9px 18px; border-radius:999px; border:1px solid rgba(233,196,106,.6);
+  background:rgba(14,12,30,.82); color:#f3ead8; font:inherit; font-size:15px; cursor:pointer; }
+.ls-resume.in{ opacity:1; transform:translate(-50%, 0); } .ls-resume b{ color:#e9c46a; }
+.ls-mathbox{ margin:0 0 16px; padding:18px 20px; border-radius:18px; border:1px solid var(--line); background:var(--surface); }
+.ls-mathbox h3{ margin:0 0 4px; font-family:'Noto Serif KR', serif; font-size:20px; } .ls-mathlead{ margin:0 0 10px; font-size:14px; color:var(--ink-2); }
+.ls-mathlist{ list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+.ls-mathlist li{ padding-top:10px; border-top:1px solid var(--line); } .ls-mathlist li:first-child{ border-top:0; padding-top:0; }
+.ls-mathlist button, .ls-fullol button{ display:flex; gap:10px; align-items:baseline; width:100%; text-align:left; font:inherit; background:none; border:0; padding:2px 0; cursor:pointer; color:inherit; }
+.ls-mathlist b{ font-size:16.5px; } .ls-mathlist p{ margin:4px 0 0 52px; font-size:14.5px; line-height:1.65; color:var(--ink-2); } .ls-mathlist a{ color:var(--accent); font-weight:600; text-decoration:none; }
+.ls-mathlist .none{ font-size:14.5px; color:var(--ink-2); }
+.ls-tm{ flex:none; width:42px; font:500 12.5px/1 'IBM Plex Mono', monospace; color:var(--ink-3, #8a8070); }
+.ls-fullol{ list-style:none; margin:10px 0 0; padding:0; max-height:420px; overflow:auto; }
+.ls-fullol li.sec{ margin:14px 0 4px; font:600 12px/1 'IBM Plex Mono', monospace; letter-spacing:.14em; color:var(--accent); }
+.ls-fullol button{ padding:5px 8px; border-radius:8px; font-size:16px; line-height:1.5; }
+.ls-fullol button:hover{ background:color-mix(in srgb, var(--accent) 8%, transparent); }
+.ls-fullol button.now{ background:color-mix(in srgb, var(--accent) 16%, transparent); font-weight:700; }
+@media (max-width:760px){ .ls-math{ bottom:auto; top:12px; width:calc(100% - 24px); } .ls-mathlist p{ margin-left:0; } }
+.ls-resume{ left:auto; right:clamp(12px, 2.4vw, 28px); transform:translateY(-8px); white-space:nowrap; max-width:calc(100% - 24px); overflow:hidden; text-overflow:ellipsis; }
+.ls-resume.in{ transform:none; }
+@media (max-width:760px){ .ls-resume{ font-size:13px; padding:7px 13px; top:10px; } }
+
+/* ───────── 앨범 · 선반, 고른 앨범, 곡 목록, 판 갈아 끼우기 ───────── */
+.ls-shelf{ margin:6px 0 26px; }
+.ls-shelf-h{ display:flex; align-items:baseline; gap:14px; margin-bottom:14px; }
+.ls-shelf-h .k{ margin:0; font:600 11.5px/1 'IBM Plex Mono',monospace; letter-spacing:.3em; color:var(--ink-3); }
+.ls-shelf-h h3{ margin:0; font-family:'Noto Serif KR',serif; font-size:24px; }
+.ls-shelf-row{ display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:22px 20px; }
+.ls-sleeve{ all:unset; cursor:pointer; display:grid; gap:10px; min-width:0; }
+.ls-sleeve:focus-visible .al-cover{ outline:3px solid var(--hue2, #e3c27a); outline-offset:3px; }
+.al-art{ position:relative; display:block; aspect-ratio:1; }
+.al-cover{ position:absolute; inset:0; z-index:1; overflow:hidden; border-radius:4px; background:var(--tone); box-shadow:0 1px 0 rgba(255,255,255,.12) inset, 0 14px 28px -14px rgba(0,0,0,.65), 0 2px 6px rgba(0,0,0,.25); transition:transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .3s; }
+.al-mos{ position:absolute; inset:0; display:grid; }
+.al-mos.m4{ grid-template-columns:1fr 1fr; } .al-mos.m9{ grid-template-columns:1fr 1fr 1fr; }
+.al-mos img{ width:100%; height:100%; object-fit:cover; display:block; filter:saturate(.85); }
+.al-veil{ position:absolute; inset:0; background:linear-gradient(180deg, color-mix(in srgb, var(--tone) 20%, transparent) 0%, color-mix(in srgb, var(--tone) 55%, transparent) 45%, color-mix(in srgb, var(--tone) 96%, #000) 100%); }
+.al-hj{ position:absolute; right:8px; top:4px; font:700 34px/1 'Noto Serif KR',serif; color:rgba(255,255,255,.22); letter-spacing:.05em; }
+.al-name{ position:absolute; left:12px; right:10px; bottom:11px; display:grid; gap:2px; color:#fff; }
+.al-name small{ font:600 9.5px/1 'IBM Plex Mono',monospace; letter-spacing:.24em; opacity:.75; }
+.al-name b{ font:700 26px/1.15 'Noto Serif KR',serif; letter-spacing:.06em; }
+.al-name em{ font:italic 500 11.5px/1 'Cormorant Garamond','Noto Serif KR',serif; letter-spacing:.2em; opacity:.85; }
+.al-vinyl{ position:absolute; z-index:0; top:4%; left:4%; width:92%; aspect-ratio:1; border-radius:50%; background:radial-gradient(circle, #1a1a1f 0 31%, transparent 31.5%), repeating-radial-gradient(circle, #111 0 1.2px, #1d1d22 1.2px 2.4px); box-shadow:0 6px 16px rgba(0,0,0,.5); transition:transform .5s cubic-bezier(.2,.8,.2,1); }
+.al-vinyl i{ position:absolute; inset:34%; border-radius:50%; background:center/cover; box-shadow:0 0 0 2px rgba(0,0,0,.6); }
+.al-vinyl i::after{ content:''; position:absolute; inset:44%; border-radius:50%; background:#0a0a0c; }
+.ls-sleeve:hover .al-vinyl{ transform:translateX(18%) rotate(40deg); }
+.ls-sleeve.on .al-vinyl{ transform:translateX(30%) rotate(80deg); }
+.ls-sleeve.pull .al-vinyl{ animation:al-pull .9s cubic-bezier(.2,.8,.2,1); }
+.ls-sleeve:hover .al-cover{ transform:translateY(-3px); }
+.ls-sleeve.on .al-cover{ box-shadow:0 0 0 2px var(--hue2, #e3c27a), 0 18px 34px -14px rgba(0,0,0,.7); }
+.al-meta{ font:500 12.5px/1.4 'IBM Plex Mono',monospace; color:var(--ink-3); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.al-now{ font-style:normal; color:var(--hue, #9c8cff); font-weight:700; }
+@keyframes al-pull{ 0%{ transform:translateX(0) rotate(0); } 60%{ transform:translateX(44%) rotate(160deg); } 100%{ transform:translateX(30%) rotate(80deg); } }
+
+.ls-album{ margin-top:30px; }
+.ls-ahead{ display:grid; grid-template-columns:200px 1fr; gap:26px; align-items:end; padding-bottom:20px; border-bottom:1px solid var(--line); }
+.ah-art{ position:relative; aspect-ratio:1; border-radius:4px; overflow:hidden; background:var(--tone); box-shadow:0 20px 40px -18px rgba(0,0,0,.6); }
+.ah-t .k{ margin:0 0 6px; font:600 11.5px/1 'IBM Plex Mono',monospace; letter-spacing:.26em; color:var(--ink-3); }
+.ah-t h3{ margin:0; font:700 42px/1.1 'Noto Serif KR',serif; letter-spacing:.04em; }
+.ah-t h3 span{ font-size:.5em; font-weight:500; color:var(--ink-3); letter-spacing:.12em; margin-left:6px; }
+.ah-t .d{ margin:10px 0 4px; max-width:640px; font-size:16.5px; line-height:1.7; color:var(--ink-2); }
+.ah-t .m{ margin:0 0 14px; font:500 13px/1 'IBM Plex Mono',monospace; color:var(--ink-3); }
+.ah-btns{ display:flex; flex-wrap:wrap; gap:8px; }
+.ah-play, .ah-alt{ font:600 15px/1 'IBM Plex Sans KR',sans-serif; padding:12px 20px; border-radius:999px; cursor:pointer; border:1px solid var(--line); background:var(--surface); color:var(--ink); }
+.ah-play{ background:linear-gradient(180deg,#e9cf8c,#c9a24e); color:#2a1d06; border-color:#b8913d; box-shadow:0 8px 18px -10px rgba(160,120,40,.8); }
+.ah-play:hover{ filter:brightness(1.06); } .ah-alt:hover{ border-color:var(--ink-3); }
+.ls-tools{ display:flex; flex-wrap:wrap; align-items:center; gap:12px 18px; margin:16px 0 6px; }
+.lt-find{ display:flex; align-items:center; gap:8px; flex:1 1 260px; max-width:420px; padding:0 14px; border:1px solid var(--line); border-radius:999px; background:var(--surface); }
+.lt-find input{ flex:1; border:0; background:none; padding:10px 0; font:inherit; font-size:15px; color:var(--ink); outline:none; }
+.lt-n{ font-size:13.5px; color:var(--ink-3); }
+.lt-sleep{ margin-left:auto; display:flex; align-items:center; gap:8px; font-size:14.5px; color:var(--ink-2); }
+.lt-sleep select{ font:inherit; padding:7px 10px; border-radius:10px; border:1px solid var(--line); background:var(--surface); color:var(--ink); }
+.lt-sleep b{ font:600 13px 'IBM Plex Mono',monospace; color:var(--ink); }
+.ls-list.ls-tracks{ display:block; margin-top:6px; }
+.ls-row-li{ display:grid; grid-template-columns:1fr auto; align-items:center; border-bottom:1px solid color-mix(in srgb, var(--line) 70%, transparent); }
+.ls-card.ls-row{ display:grid; grid-template-columns:34px 48px minmax(0,1fr) auto; align-items:center; gap:14px; padding:10px; border:0; border-radius:10px; background:none; box-shadow:none; transform:none; text-align:left; width:100%; }
+.ls-card.ls-row:hover{ background:color-mix(in srgb, var(--hue) 8%, transparent); transform:none; box-shadow:none; }
+.ls-card.ls-row[aria-current='true']{ background:color-mix(in srgb, var(--hue) 13%, transparent); box-shadow:none; }
+.ls-card.ls-row .n{ position:relative; justify-content:center; font-size:12.5px; }
+.ls-card.ls-row .n i{ position:absolute; }
+.ls-card.ls-row[aria-current='true'] .n{ color:transparent; }
+.ls-card.ls-row[aria-current='true'] .n i{ opacity:1; }
+.ls-card.ls-row .rc{ width:48px; height:48px; border-radius:4px; object-fit:cover; box-shadow:0 4px 10px -4px rgba(0,0,0,.5); }
+.ls-card.ls-row .rt{ display:grid; gap:3px; min-width:0; }
+.ls-card.ls-row strong{ font-size:18px; line-height:1.3; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.ls-card.ls-row .k{ font-size:13.5px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.ls-card.ls-row .k em{ font-style:normal; color:var(--hue); font-weight:600; }
+.ls-card.ls-row .d{ margin:0; }
+.ls-fav{ all:unset; cursor:pointer; width:40px; height:40px; display:grid; place-items:center; font-size:19px; color:var(--ink-3); border-radius:50%; }
+.ls-fav:hover{ background:color-mix(in srgb, #d0644a 10%, transparent); } .ls-fav.on{ color:#d0644a; }
+.ls-fav:focus-visible{ outline:2px solid var(--ink-3); }
+.ls-empty{ padding:24px 8px; color:var(--ink-3); }
+.ls-no .ls-alb{ display:inline-block; margin-right:10px; padding:4px 9px; border-radius:999px; background:color-mix(in srgb, var(--hue2) 22%, transparent); letter-spacing:.12em; }
+.ls-upnext{ margin:2px 0 0; font-size:13.5px; color:rgba(255,255,255,.6); }
+.ls-upnext b{ color:rgba(255,255,255,.88); font-weight:600; }
+/* 턴테이블의 판 · 곡 표지를 가운데 라벨로 */
+.ls-label.has-cover{ background-size:cover; background-position:center; }
+.ls-label.has-cover svg{ display:none; }
+/* 판 갈아 끼우기 · 빠졌다가 새 판이 들어와 내려앉는다 (바늘은 재생이 멈추면 저절로 쉼자리로) */
+.ls-swap-out .ls-disc-wrap{ animation:ls-out .52s cubic-bezier(.5,0,.8,.4) forwards; }
+.ls-swap-in .ls-disc-wrap{ animation:ls-in .76s cubic-bezier(.15,.8,.25,1) both; }
+@keyframes ls-out{ 0%{ transform:none; opacity:1; } 30%{ transform:translateY(-4%) scale(1.02); } 100%{ transform:translate(-75%, -6%) rotate(-50deg) scale(.92); opacity:0; } }
+@keyframes ls-in{ 0%{ transform:translate(80%, -8%) rotate(120deg) scale(.92); opacity:0; } 70%{ transform:translateY(-3%) rotate(-4deg) scale(1.02); opacity:1; } 100%{ transform:none; opacity:1; } }
+@media (max-width:760px){
+  .ls-shelf-row{ grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px 12px; }
+  .al-name b{ font-size:20px; } .al-hj{ font-size:24px; } .al-name em{ display:none; }
+  .ls-ahead{ grid-template-columns:110px 1fr; gap:16px; align-items:center; } .ah-t h3{ font-size:30px; } .ah-t .d{ display:none; }
+  .ah-btns{ grid-column:1 / -1; }
+  .ls-card.ls-row{ grid-template-columns:26px 42px minmax(0,1fr) auto; gap:10px; } .ls-card.ls-row .rc{ width:42px; height:42px; } .ls-card.ls-row strong{ font-size:16px; }
+  .lt-sleep{ margin-left:0; }
+}
+@media (prefers-reduced-motion:reduce){ .al-vinyl, .al-cover{ transition:none; } .ls-sleeve.pull .al-vinyl{ animation:none; } }
+.ls-shelf{ overflow-x:clip; padding:4px 2px 6px; margin-left:-2px; margin-right:-2px; }
+.ls-prog i{ font-style:normal; font-family:'Noto Serif KR',serif; font-size:.82em; color:#8a6a2e; margin-left:4px; }
+
+/* ───────── 내 앨범 · 좋아요만 듣기 · 즉석 목록 (2026-10-14) ───────── */
+.al-mos.al-empty{ display:grid; place-content:center; justify-items:center; gap:6px; color:rgba(255,255,255,.75); background:repeating-linear-gradient(135deg, rgba(255,255,255,.04) 0 8px, transparent 8px 16px); }
+.al-mos.al-empty b{ font:300 44px/1 'IBM Plex Sans KR',sans-serif; } .al-mos.al-empty small{ font-size:11.5px; }
+.ls-newal .al-cover{ background:transparent; border:2px dashed color-mix(in srgb, var(--ink-3) 60%, transparent); box-shadow:none; }
+.ls-newal .al-name{ color:var(--ink); } .ls-newal .al-name small{ color:var(--ink-3); opacity:1; } .ls-newal .al-name b{ font-size:19px; }
+.ls-newal .al-name em{ color:var(--ink-3); letter-spacing:.04em; font-style:normal; font-family:'IBM Plex Sans KR',sans-serif; }
+.al-plus{ position:absolute; left:50%; top:36%; transform:translate(-50%,-50%); font:200 64px/1 'IBM Plex Sans KR',sans-serif; color:var(--ink-3); transition:transform .3s; }
+.ls-newal:hover .al-plus{ transform:translate(-50%,-50%) rotate(90deg); color:var(--ink); }
+.ls-sleeve.k-mine .al-hj, .ls-sleeve.k-dice .al-hj{ font-family:'IBM Plex Sans KR',sans-serif; }
+.ls-sleeve.k-mine .al-name b, .ls-sleeve.k-dice .al-name b{ font-size:20px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.ah-play[disabled], .ah-alt[disabled]{ opacity:.45; cursor:not-allowed; filter:none; }
+.ah-warn{ color:#b8452f; } .ah-play.ah-warn{ background:linear-gradient(180deg,#e3826a,#c0533a); color:#fff; border-color:#a8452e; }
+.ah-save{ border-color:color-mix(in srgb, #c9a24e 60%, var(--line)); }
+.ls-row-li{ grid-template-columns:minmax(0,1fr) auto; }
+.ls-acts{ display:flex; align-items:center; gap:2px; }
+.ls-mini{ all:unset; cursor:pointer; width:34px; height:34px; display:grid; place-items:center; border-radius:50%; font-size:16px; color:var(--ink-3); }
+.ls-mini:hover{ background:color-mix(in srgb, var(--ink) 8%, transparent); color:var(--ink); }
+.ls-mini:focus-visible{ outline:2px solid var(--ink-3); }
+.ls-mini[disabled]{ opacity:.25; cursor:default; background:none; }
+.ls-mini.ls-add{ font-size:20px; font-weight:300; }
+.lt-quick{ display:flex; flex-wrap:wrap; gap:8px; }
+.lt-btn{ font:600 14.5px/1 'IBM Plex Sans KR',sans-serif; padding:10px 16px; border-radius:999px; cursor:pointer; border:1px solid var(--line); background:var(--surface); color:var(--ink); }
+.lt-btn span{ margin-right:3px; } .lt-love span{ color:#d0644a; } .lt-dice span{ font-size:1.15em; }
+.lt-btn:hover{ border-color:var(--ink-3); }
+.lt-keep{ flex-basis:100%; display:flex; justify-content:flex-end; gap:14px; margin-top:-4px; }
+.lt-link{ all:unset; cursor:pointer; font-size:13px; color:var(--ink-3); border-bottom:1px dotted currentColor; }
+.lt-link:hover{ color:var(--ink); } .lt-link:focus-visible{ outline:2px solid var(--ink-3); outline-offset:2px; }
+.ls-addmenu{ position:fixed; z-index:9000; min-width:220px; max-width:300px; max-height:60vh; overflow:auto; padding:8px; border-radius:12px; background:var(--surface, #fff); color:var(--ink); border:1px solid var(--line); box-shadow:0 18px 40px -12px rgba(0,0,0,.45); }
+.ls-addmenu p{ margin:4px 8px 8px; font:600 11px/1 'IBM Plex Mono',monospace; letter-spacing:.2em; color:var(--ink-3); }
+.ls-addmenu button{ all:unset; box-sizing:border-box; cursor:pointer; display:flex; justify-content:space-between; gap:12px; width:100%; padding:10px; border-radius:8px; font-size:15px; }
+.ls-addmenu button small{ color:var(--ink-3); font-size:12.5px; } .ls-addmenu button.has{ opacity:.55; }
+.ls-addmenu button:hover, .ls-addmenu button:focus-visible{ background:color-mix(in srgb, var(--ink) 8%, transparent); }
+.ls-addmenu button.new{ margin-top:4px; border-top:1px solid var(--line); border-radius:0 0 8px 8px; color:#a8822f; font-weight:600; }
+.ls-dlg{ position:fixed; inset:0; z-index:9500; display:grid; place-items:center; padding:16px; background:rgba(8,6,14,.55); backdrop-filter:blur(3px); opacity:0; transition:opacity .2s; }
+.ls-dlg.on{ opacity:1; }
+.ls-dlg-box{ width:min(440px, 100%); padding:24px; border-radius:16px; background:var(--surface, #fff); color:var(--ink); border:1px solid var(--line); box-shadow:0 30px 70px -20px rgba(0,0,0,.6); transform:translateY(8px); transition:transform .25s; }
+.ls-dlg.on .ls-dlg-box{ transform:none; }
+.ls-dlg-box h4{ margin:0 0 14px; font:700 21px/1.3 'Noto Serif KR',serif; }
+.ls-dlg-p{ margin:0 0 14px; color:var(--ink-2); line-height:1.65; }
+.ls-dlg-l{ display:grid; gap:7px; margin-bottom:6px; font-size:14px; color:var(--ink-2); }
+.ls-dlg-l input, .ls-dlg-l select{ font:inherit; font-size:16px; padding:10px 12px; border-radius:10px; border:1px solid var(--line); background:var(--bg, transparent); color:var(--ink); }
+.ls-dlg-n{ border:0; padding:0; margin:0 0 14px; display:flex; flex-wrap:wrap; gap:8px; }
+.ls-dlg-n legend{ font-size:14px; color:var(--ink-2); margin-bottom:7px; }
+.ls-dlg-n label{ cursor:pointer; } .ls-dlg-n input{ position:absolute; opacity:0; }
+.ls-dlg-n span{ display:inline-block; padding:9px 16px; border-radius:999px; border:1px solid var(--line); font-weight:600; }
+.ls-dlg-n input:checked + span{ background:linear-gradient(180deg,#e9cf8c,#c9a24e); color:#2a1d06; border-color:#b8913d; }
+.ls-dlg-n input:focus-visible + span{ outline:2px solid var(--ink-3); outline-offset:2px; }
+.ls-dlg-f{ display:flex; justify-content:flex-end; gap:8px; margin-top:18px; }
+.ls-toast{ position:fixed; left:50%; bottom:28px; z-index:9600; transform:translate(-50%, 20px); padding:12px 20px; border-radius:999px; background:#1d1a28; color:#fff; font-size:15px; box-shadow:0 12px 30px -10px rgba(0,0,0,.6); opacity:0; pointer-events:none; transition:opacity .25s, transform .25s; max-width:calc(100vw - 32px); }
+.ls-toast.on{ opacity:1; transform:translate(-50%, 0); }
+@media (max-width:760px){
+  .lt-sleep{ margin-left:0; } .lt-keep{ justify-content:flex-start; }
+  .ls-mini{ width:30px; height:30px; } .ls-acts .ls-fav{ width:34px; height:34px; }
+}
+
+/* ───────── LP판 · 실제 턴테이블처럼 (2026-10-14) ─────────
+   회전은 listen-deck.js 가 --rot 로 직접 돌린다 (서서히 빨라지고 서서히 멈춤). 빛 반사는 제자리. */
+.ls-disc, .ls-playing .ls-disc{ animation:none; transform:translateY(var(--wob, 0px)) rotate(var(--rot, 0deg)); will-change:transform; }
+.ls-disc{
+  background:
+    radial-gradient(circle at 50% 50%, transparent 0 30.5%, rgba(255,255,255,.12) 31% 31.5%, transparent 32.2% 49.4%, rgba(0,0,0,.55) 49.6% 50.4%, transparent 50.6% 62.4%, rgba(0,0,0,.55) 62.6% 63.4%, transparent 63.6% 76.4%, rgba(0,0,0,.55) 76.6% 77.4%, transparent 77.6% 96%, rgba(255,255,255,.2) 97.4%, transparent 99%),
+    repeating-radial-gradient(circle at 50% 50%, #121219 0 .7px, #22222c 1px 1.6px, #17171f 1.9px 2.4px),
+    #18181f;
+}
+.ls-disc::before{ /* 홈에 비치는 무지갯빛 · 제자리 */
+  content:''; position:absolute; inset:2%; border-radius:50%; pointer-events:none; mix-blend-mode:screen; opacity:.5;
+  background:conic-gradient(from 300deg, transparent 0 4%, rgba(120,170,255,.16) 8%, rgba(255,140,220,.14) 11%, rgba(255,230,140,.12) 14%, transparent 18% 54%, rgba(120,170,255,.12) 58%, rgba(255,230,140,.1) 62%, transparent 66%);
+  -webkit-mask:radial-gradient(circle, transparent 0 33%, #000 34% 97%, transparent 98%); mask:radial-gradient(circle, transparent 0 33%, #000 34% 97%, transparent 98%);
+  transform:rotate(calc(-1 * var(--rot, 0deg)));
+}
+.ls-disc::after, .ls-playing .ls-disc::after{ /* 나비 모양 빛 반사 · 판이 돌아도 제자리 */
+  animation:none; pointer-events:none; z-index:2;
+  background:
+    conic-gradient(from 18deg, transparent 0 5%, rgba(255,255,255,.07) 8%, rgba(255,255,255,.24) 10.5%, rgba(255,255,255,.07) 13%, transparent 17% 55%, rgba(255,255,255,.05) 58%, rgba(255,255,255,.17) 60.5%, rgba(255,255,255,.05) 63%, transparent 67%),
+    conic-gradient(from 18deg, transparent 0 9%, color-mix(in srgb, var(--hue2) 26%, transparent) 10.5%, transparent 12% 59%, color-mix(in srgb, var(--hue) 22%, transparent) 60.5%, transparent 62%);
+  -webkit-mask:radial-gradient(circle, transparent 0 31%, #000 32%); mask:radial-gradient(circle, transparent 0 31%, #000 32%);
+  transform:rotate(calc(-1 * var(--rot, 0deg)));
+}
+/* 턴테이블 받침 · 가장자리 속도 점무늬 */
+.ls-disc-wrap::before{
+  content:''; position:absolute; inset:-3.5%; border-radius:50%; pointer-events:none;
+  background:
+    repeating-conic-gradient(from 0deg, rgba(235,225,200,.55) 0 1.1deg, transparent 1.1deg 3.6deg),
+    linear-gradient(145deg, #3a3a44, #121218 60%, #2a2a32);
+  -webkit-mask:radial-gradient(circle, transparent 0 95.2%, #000 95.6% 99%, transparent 99.6%); mask:radial-gradient(circle, transparent 0 95.2%, #000 95.6% 99%, transparent 99.6%);
+  transform:rotate(var(--rot, 0deg));
+}
+.ls-disc-wrap::after{ /* 바늘 끝이 닿는 자리 · 작은 불빛 */
+  content:''; position:absolute; width:3.4%; aspect-ratio:1; border-radius:50%; pointer-events:none; z-index:3;
+  left:var(--tip-x, 80%); top:var(--tip-y, 50%); transform:translate(-50%,-50%) scale(var(--tip-s, 0));
+  background:radial-gradient(circle, rgba(255,250,230,.95) 0 18%, color-mix(in srgb, var(--hue2) 70%, transparent) 30%, transparent 70%);
+  opacity:calc(.55 + var(--beat, 0) * .45); transition:transform .5s;
+}
+/* 바늘 팔 · 곡이 흐르는 만큼 판 안쪽으로, 멈추면 들어 올려 쉼자리로 */
+.ls-arm{ z-index:4; transition:transform 1.1s cubic-bezier(.3,.7,.2,1), filter .6s; filter:drop-shadow(0 4px 4px rgba(0,0,0,.35)); }
+.ls-playing .ls-arm{ transform:rotate(calc(4deg + var(--arm-p, 0) * 24deg)); filter:drop-shadow(0 1px 1px rgba(0,0,0,.5)); }
+.ls-arm.cue{ filter:drop-shadow(0 14px 10px rgba(0,0,0,.3)); }
+.ls-arm::after{ background:linear-gradient(#f4f5f9, #b9bcc8 40%, #8e919d 69%, #d8b56f 69% 86%, #2a2a30 86% 100%); }
+@media (prefers-reduced-motion:reduce){ .ls-disc-wrap::after{ display:none; } .ls-disc, .ls-playing .ls-disc{ transform:none; } }
+.ls-crackle.on{ background:rgba(255,255,255,.14); }
+/* 휴대폰 · 제목·가사 칸이 화면 밖으로 넘치지 않게 (2026-10-14) */
+@media (max-width:760px){ .ls-stage > :not(.ls-bar):not(.ls-disc-wrap){ min-width:0; max-width:100%; } .ls-side{ width:100%; } .ls-title{ overflow-wrap:anywhere; word-break:keep-all; }
+  .ls-bar{ display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:10px 8px; } .ls-seek{ flex:1 1 100%; } .ls-bar .ls-lobby{ font-size:13px; padding:0 11px; } }

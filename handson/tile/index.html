@@ -1,0 +1,127 @@
+<!doctype html>
+<html data-wing="handson" data-room="tile" data-preview="museum" lang='ko'>
+<head><meta name="mathesis-release" content="4.0">
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'>
+<meta http-equiv='Content-Security-Policy' content='default-src &#39;self&#39;; script-src &#39;self&#39; &#39;sha256-eQStb6p/VjOM41rlNMpoBSamuSVRui6OAY5ITXloIqM=&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com data:; img-src &#39;self&#39; https://kimhk35.github.io data: blob:; media-src &#39;self&#39; https://github.com https://release-assets.githubusercontent.com https://raw.githubusercontent.com https://objects.githubusercontent.com data: blob:; connect-src &#39;self&#39; https://raw.githubusercontent.com https://kimhk35.github.io; worker-src &#39;self&#39; blob:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;'><script src="../../assets/github-files.js"></script>
+<meta name='referrer' content='strict-origin-when-cross-origin'>
+<title>기하 타일 무늬 만들기 · MATHESIS 4.0</title>
+<meta name='description' content='체험관 · 기하 타일 무늬 만들기 — 한 칸에 선을 그리면 대칭 규칙대로 돌리고 뒤집고 옮겨 평면 전체가 무늬로 덮입니다. 모스크 벽의 별 무늬를 직접 만들어 보세요.'>
+<meta name='theme-color' content='#0b0e14' media='(prefers-color-scheme: dark)'>
+<meta name='theme-color' content='#f6f3ec' media='(prefers-color-scheme: light)'>
+<meta property='og:title' content='기하 타일 무늬 만들기 · MATHESIS 4.0'>
+<meta property='og:description' content='체험관 · 기하 타일 무늬 만들기 — 한 칸에 선을 그리면 대칭 규칙대로 돌리고 뒤집고 옮겨 평면 전체가 무늬로 덮입니다. 모스크 벽의 별 무늬를 직접 만들어 보세요.'>
+<meta property='og:type' content='website'>
+<link rel='icon' href='../../assets/favicon.svg' type='image/svg+xml'>
+<link rel="stylesheet" href="../../exhibit/type/local.css">
+<script>(function(){var t=null;try{t=localStorage.getItem('mathesis-theme')}catch(e){}if(!t){try{var m=/mathesis-theme=(light|dark)/.exec(window.name||'');if(m)t=m[1]}catch(e){}}if(t==='light'||t==='dark')document.documentElement.setAttribute('data-mtheme',t)})()</script>
+<link rel='stylesheet' href='../../assets/site.css'>
+<link rel='stylesheet' href='../../assets/experience.css'>
+<link rel='stylesheet' href='../../assets/experience/ui-upgrade.css'>
+<meta name='application-version' content='4.0'>
+<link rel='stylesheet' href='../../assets/readability.css'>
+<link rel='stylesheet' href='../../assets/performance.css'>
+<link rel='stylesheet' href='../../assets/xp/xp.css'>
+<script src='../../assets/xp/tile.js' defer></script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/app-icons/apple-touch-icon.png">
+<script src="../../assets/app-install.js" defer></script>
+<link rel="stylesheet" href="../../exhibit/materials.css"><link rel="stylesheet" href="../../exhibit/museum.css"><link rel="stylesheet" href="../../exhibit/world.css"><link rel="stylesheet" href="../../exhibit/salon.css"><script src="../../exhibit/before.js"></script><script defer src="../../exhibit/catalog.js"></script><script defer src="../../exhibit/salon.js"></script><script defer src="../../exhibit/museum.js"></script><script defer src="../../exhibit/world.js"></script>
+</head>
+<body>
+<div id='page' data-page='xp-tile' data-root='../../' data-title='기하 타일 무늬 만들기 · MATHESIS 4.0|Geometric tiles · MATHESIS 4.0'>
+<a class='skip' href='#main' data-en='Skip to content'>본문으로 건너뛰기</a>
+<canvas id='bg' aria-hidden='true'></canvas>
+
+<div id='app'>
+  <header class='top' id='top'>
+    <div class='top-in'>
+      <a class='brand' href='../../index.html' aria-label='MATHESIS 수학사 아틀라스 첫 화면' data-en-al='MATHESIS home'>
+        <svg viewBox='0 0 32 32' aria-hidden='true'><circle cx='12' cy='18' r='8'/><circle cx='20' cy='18' r='8'/><path d='M12 18 L20 18 L16 11.07 Z'/></svg>
+        <span class='brand-t'><span class='brand-en'>MATHESIS <small class='mx-version' aria-label='버전 4.0'>v4.0</small></span><span class='brand-ko' data-en='An Atlas of Mathematical Lineage'>수학사 아틀라스</span></span>
+      </a>
+      <div class='search'>
+        <svg class='ico' viewBox='0 0 16 16' aria-hidden='true'><circle cx='7' cy='7' r='5'/><path d='M11 11 L14.5 14.5'/></svg>
+        <label class='sr' for='q' data-en='Search mathematicians, theorems, works and units'>수학자, 정리, 저작, 단원 검색</label>
+        <input id='q' type='search' placeholder='수학자 · 정리 · 난제 · 단원 찾기' data-en-ph='Search people, theorems…' autocomplete='off' spellcheck='false'>
+        <kbd>/</kbd>
+        <div class='results' id='results' hidden></div>
+      </div>
+      <div class='tools'>
+        <div class='seg lang' role='group' aria-label='Language'><button type='button' data-lang='ko'>KO</button><button type='button' data-lang='en'>EN</button></div>
+        <div class='snd'>
+          <button class='ibtn snd-btn' type='button' id='snd-btn' aria-expanded='false' aria-controls='snd-pop'><span class='eqz' aria-hidden='true'><i></i><i></i><i></i><i></i></span></button>
+          <div class='snd-pop' id='snd-pop' hidden>
+            <p class='snd-h' data-en='Sound'>소리</p>
+            <p class='snd-now' id='snd-now' aria-live='polite'></p>
+            <label class='sw-row' for='snd-music'><span data-en='Background music'>배경 음악</span><input type='checkbox' id='snd-music'><i aria-hidden='true'></i></label>
+            <label class='sw-row' for='snd-sfx'><span data-en='Click sounds'>효과음</span><input type='checkbox' id='snd-sfx'><i aria-hidden='true'></i></label>
+            <label class='sw-row' for='snd-narr' id='snd-narr-row'><span data-en='Entrance narration'>입장 내레이션</span><input type='checkbox' id='snd-narr'><i aria-hidden='true'></i></label>
+            <label class='vol-row' for='snd-vol'><span data-en='Volume'>음량</span><input type='range' id='snd-vol' min='0' max='100' step='5'></label>
+            <p class='snd-note' data-en='Music and sounds are synthesised live in your browser, and each part of the site has music of its own. The entrance and the two Pantheons are narrated aloud. If the browser pauses the music on a new page, it resumes with your first click. Press M to toggle.'>음악과 효과음은 브라우저에서 바로 합성되며, 메뉴마다 어울리는 음악이 따로 흐릅니다. 입구와 두 명예의 전당에서는 내레이션이 함께 나옵니다. 새 페이지에서 브라우저가 음악을 멈추면 첫 클릭과 함께 다시 흐릅니다. M 키로 켜고 끌 수 있습니다.</p>
+          </div>
+        </div>
+        <button class='ibtn theme' type='button' id='theme-btn' data-theme-t='1'>☾</button>
+        <button class='ibtn menu-btn' type='button' data-menu='1' aria-label='전체 메뉴' data-en-al='Menu'>☰</button>
+      </div>
+    </div>
+    <nav class='nav' aria-label='Sections'><a class='tab' data-portrait-gallery='1' href='../../gallery/index.html' data-en='Portrait gallery'>초상 갤러리</a><span class='ng' data-en='People'>사람과 계보</span><a class='tab' href='../../atlas/index.html' data-en='Atlas'>수학의 지도</a><a class='tab' href='../../world/index.html' data-en='World map'>세계 지도</a><a class='tab' href='../../hall/index.html' data-en='Pantheon'>명예의 전당</a><a class='tab' href='../../lineage/index.html' data-en='Lineage'>계보도</a><a class='tab' href='../../threads/index.html' data-en='Threads'>계보 이야기</a><a class='tab' href='../../people/index.html' data-en='People'>인물 사전</a><span class='ng' data-en='Knowledge'>지식</span><a class='tab' href='../../chronology/index.html' data-en='Chronology'>연대표</a><a class='tab' href='../../today/index.html' data-en='On this day'>오늘의 수학사</a><a class='tab' href='../../fields/index.html' data-en='Fields'>분야 · 과학기술</a><a class='tab' href='../../theorems/index.html' data-en='Theorems'>위대한 정리</a><a class='tab' href='../../millennium/index.html' data-en='Millennium'>7대 난제</a><a class='tab' href='../../works/index.html' data-en='Works'>저작</a><span class='ng' data-en='Ideas & teaching'>사상과 교육</span><a class='tab' href='../../philosophy/index.html' data-en='Foundations'>수학철학</a><a class='tab' href='../../education/index.html' data-en='Education'>수학교육 계보</a><a class='tab' href='../../eduhall/index.html' data-en='Educators’ Pantheon'>수학교육 명예의 전당</a><a class='tab' href='../../school/index.html' data-en='School'>학교수학</a><span class='ng' data-en='More'>더 보기</span><a class='tab' href='../../prizes/index.html' data-en='World prizes'>세계 수학상</a><a class='tab' href='../../stories/index.html'>수학사 극장</a><a class='tab' href='../../paradox/index.html'>Paradox Lab</a><a class='tab' href='../../duel/index.html' data-en='Duel'>수학자의 결투</a><a class='tab' href='../../teacher-guide/index.html'>교사용 설명서</a><a class='tab' href='../../explore/index.html' data-en='Explore'>탐구</a><a class='tab' href='../../stats/index.html' data-en='Atlas in numbers'>아틀라스 통계</a><a class='tab' href='../../atelier/index.html' data-en='Atelier'>공방</a><a class='tab' href='../../manual/index.html' data-en='User guide'>사용설명서</a><a class='tab' href='../../sitemap/index.html' data-en='Site map'>사이트맵</a><a class='tab' href='../../about/index.html' data-en='About'>소개</a></nav>
+    <div class='progress' id='progress' aria-hidden='true'></div>
+  </header>
+  <main id='main' tabindex='-1'>
+    <section class='view' id='v-xp' style='--h:#1f4e79;--h2:#d9b25a'>
+      <div class='page'>
+        <nav class='xp-crumb' aria-label='위치'><a href='../../plaza/index.html'>중앙홀</a><span aria-hidden='true'>›</span><a href='../index.html'>체험관</a><span aria-hidden='true'>›</span><span>기하 타일 무늬 만들기</span></nav>
+        <header class='xp-hero'><p class='k'>OFFICINA · 이슬람·아랍관</p><h2>기하 타일 무늬 만들기</h2><p>한 칸에 선을 그리면 대칭 규칙대로 돌리고 뒤집고 옮겨 평면 전체가 무늬로 덮입니다. 모스크 벽의 별 무늬를 직접 만들어 보세요.</p>
+          <div class='xp-links'><a href='../../halls/islam/index.html'>← 이슬람·아랍관으로</a><a href='../../halls/islam/index.html#room-6'>이슬람·아랍관 · 전시실 6</a></div></header>
+        <div class='xp-stage' id='tl'>
+  <div class='xp-row' role='group' aria-label='대칭 고르기'><span class='lt-legend'>대칭</span><button class='xp-btn' type='button' data-tl='sym' data-v='p1' aria-pressed='false'>옮기기만</button><button class='xp-btn' type='button' data-tl='sym' data-v='p4' aria-pressed='false'>네 번 돌리기</button><button class='xp-btn' type='button' data-tl='sym' data-v='p4m' aria-pressed='true'>돌리기 + 거울</button><span id='tl-info' class='pi-sub'></span></div>
+  <div class='tl-wrap'><canvas class='tl-cv' role='img' aria-label='반복되는 타일 무늬'></canvas>
+  <div class='ab-ctl'>
+    <p style='margin:0;font-weight:700'>이 칸에 손가락이나 마우스로 선을 그려 보세요</p>
+    <canvas class='tl-cell' role='img' aria-label='무늬 한 칸 · 여기에 그린다'></canvas><small id='tl-count'></small>
+    <div class='xp-row'><span class='lt-legend'>본보기</span><button class='xp-btn' type='button' data-tl='pre' data-v='star8'>팔각 별</button><button class='xp-btn' type='button' data-tl='pre' data-v='knot'>매듭</button><button class='xp-btn' type='button' data-tl='pre' data-v='leaf'>잎</button></div>
+    <div class='xp-row'><span class='lt-legend'>색</span><button class='xp-btn' type='button' data-tl='pal' data-v='lapis' aria-pressed='true'>청금석</button><button class='xp-btn' type='button' data-tl='pal' data-v='turq' aria-pressed='false'>터키석</button><button class='xp-btn' type='button' data-tl='pal' data-v='night' aria-pressed='false'>밤</button></div>
+    <label>칸 수 <input type='range' id='tl-n' min='2' max='8' value='4'></label><label>선 굵기 <input type='range' id='tl-w' min='1' max='8' value='3'></label>
+    <label style='display:flex;gap:8px;align-items:center'><input type='checkbox' id='tl-grid'> 칸 경계 보기</label>
+    <div class='xp-row'><button class='xp-btn' type='button' data-tl='undo'>한 획 지우기</button><button class='xp-btn' type='button' data-tl='clear'>모두 지우기</button><button class='xp-btn go' type='button' data-tl='save'>그림으로 저장</button></div>
+  </div></div></div>
+        <div class='xp-how'><div><b>이렇게 해 보세요</b><p>오른쪽 작은 칸에 선을 그려요. 「돌리기 + 거울」에서는 밝은 삼각형 한 조각만 그려도 무늬가 완성돼요. 대칭을 바꾸어 같은 선이 어떻게 달라지는지 비교해 보세요.</p></div><div><b>수학 이야기</b><p>평면을 덮는 반복 무늬는 대칭의 종류로 따지면 17가지뿐입니다. 여기서는 그중 셋(옮기기, 네 번 돌리기, 돌리기와 거울)을 해 볼 수 있어요.</p></div><div><b>생각해 볼 질문</b><p>「돌리기 + 거울」에서 칸 하나에 같은 선이 왜 8번 나타날까요? 정육각형 칸이라면 몇 번일까요?</p></div></div>
+        <footer class='foot' data-foot></footer>
+      </div>
+    </section>
+  </main>
+</div>
+<aside class='insp' id='insp' aria-label='Details' aria-hidden='true'>
+  <div class='insp-top'>
+    <span class='grip' aria-hidden='true'></span>
+    <button class='ibtn' type='button' id='insp-back' disabled data-en='← Back'>← 이전</button>
+    <button class='ibtn' type='button' id='insp-close' data-en='✕ Close'>✕ 닫기</button>
+  </div>
+  <div class='insp-body' id='insp-body'></div>
+</aside>
+<div class='tip' id='tip' role='tooltip'></div>
+<div class='toast' id='toast' role='status' aria-live='polite'></div>
+<nav class='dock' aria-label='빠른 이동' data-en-al='Quick navigation'><a href='../../atlas/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 6.5 L9 4.5 L15 6.5 L21 4.5 L21 17.5 L15 19.5 L9 17.5 L3 19.5 Z'/><path d='M9 4.5 V17.5 M15 6.5 V19.5'/></svg><span data-en='Atlas'>지도</span></a><a href='../../hall/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 9 L12 4 L21 9'/><path d='M4 9 H20 M6 9 V17 M10 9 V17 M14 9 V17 M18 9 V17 M4 17 H20 M3 20 H21'/></svg><span data-en='Pantheon'>전당</span></a><a href='../../chronology/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 12 H21'/><circle cx='6' cy='12' r='1.8'/><circle cx='12' cy='12' r='1.8'/><circle cx='18' cy='12' r='1.8'/><path d='M6 8 V5 M12 16 V19 M18 8 V5'/></svg><span data-en='Timeline'>연대표</span></a><a href='../../millennium/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9'/><path d='M9.4 9.6 A2.7 2.7 0 1 1 13.3 12 C12.5 12.4 12 13 12 13.9 V14.4'/><circle cx='12' cy='17.2' r='0.6'/></svg><span data-en='Problems'>난제</span></a><button type='button' data-menu='1'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M4 7 H20 M4 12 H20 M4 17 H20'/></svg><span data-en='Menu'>메뉴</span></button></nav>
+<div class='menu' id='menu' hidden></div>
+<div class='keys' id='keys' hidden></div>
+<button class='totop' id='totop' type='button' hidden aria-label='맨 위로' data-en-al='Back to top'>↑</button>
+<datalist id='names-all'></datalist>
+</div>
+<script src='../../assets/data.js'></script>
+<script src='../../assets/experience/profiles.js'></script>
+<script src='../../assets/experience/dictionary-enrichment.js'></script>
+<script src='../../assets/experience/topics-v2.js'></script>
+<script src='../../assets/performance.js'></script>
+<script src='../../assets/audio-support.js'></script>
+<script src='../../assets/app.js?v=mathesis40'></script>
+<script src='../../assets/experience/stories.js'></script>
+<script src='../../assets/experience/designs.js'></script>
+<script src='../../assets/experience/lesson-content.js'></script>
+<script src='../../assets/experience/math-motion.js'></script>
+<script src='../../assets/experience.js'></script>
+<script src='../../assets/experience/navigation.js?v=mathesis40'></script>
+<script src='../../assets/experience/ui-upgrade.js'></script>
+<script src='../../assets/readability.js'></script>
+</body>
+</html>

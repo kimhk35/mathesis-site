@@ -1,0 +1,224 @@
+<!doctype html>
+<html data-wing="listen" data-room="listen" data-preview="museum" lang='ko'>
+<head><meta name="mathesis-release" content="4.0">
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'>
+<meta http-equiv='Content-Security-Policy' content='default-src &#39;self&#39;; script-src &#39;self&#39; &#39;sha256-eQStb6p/VjOM41rlNMpoBSamuSVRui6OAY5ITXloIqM=&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com data:; img-src &#39;self&#39; https://kimhk35.github.io data: blob:; media-src &#39;self&#39; https://github.com https://release-assets.githubusercontent.com https://raw.githubusercontent.com https://objects.githubusercontent.com data: blob:; connect-src &#39;self&#39; https://raw.githubusercontent.com https://kimhk35.github.io; worker-src &#39;self&#39; blob:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;'><script src="../assets/github-files.js"></script>
+<meta name='referrer' content='strict-origin-when-cross-origin'>
+<title>오디오 감상실 · MATHESIS 4.0</title>
+<meta name='description' content='수학의 길을 먼저 걸어간 이들을 기리는 노래와 감사의 노래를 듣는 감상실'>
+<meta name='theme-color' content='#0b0e14' media='(prefers-color-scheme: dark)'>
+<meta name='theme-color' content='#f6f3ec' media='(prefers-color-scheme: light)'>
+<meta property='og:title' content='오디오 감상실 · MATHESIS 4.0'>
+<meta property='og:description' content='수학의 길을 먼저 걸어간 이들을 기리는 노래와 감사의 노래를 듣는 감상실'>
+<meta property='og:type' content='website'>
+<link rel='icon' href='../assets/favicon.svg' type='image/svg+xml'>
+<link rel="stylesheet" href="../exhibit/type/local.css">
+<script>(function(){var t=null;try{t=localStorage.getItem('mathesis-theme')}catch(e){}if(!t){try{var m=/mathesis-theme=(light|dark)/.exec(window.name||'');if(m)t=m[1]}catch(e){}}if(t==='light'||t==='dark')document.documentElement.setAttribute('data-mtheme',t)})()</script>
+<link rel='stylesheet' href='../assets/site.css'>
+<link rel='stylesheet' href='../assets/experience.css'>
+<link rel='stylesheet' href='../assets/experience/ui-upgrade.css'>
+<meta name='application-version' content='4.0'>
+<link rel='stylesheet' href='../assets/readability.css'>
+<link rel='stylesheet' href='../assets/performance.css'>
+<link rel='stylesheet' href='../assets/listen/listen.css'>
+<link rel='stylesheet' href='../assets/scores/scores.css'>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/app-icons/apple-touch-icon.png">
+<script src="../assets/app-install.js" defer></script>
+<link rel="stylesheet" href="../exhibit/materials.css"><link rel="stylesheet" href="../exhibit/museum.css"><link rel="stylesheet" href="../exhibit/salon.css"><script src="../exhibit/before.js"></script><script defer src="../exhibit/catalog.js"></script><script defer src="../exhibit/salon.js"></script><script defer src="../exhibit/museum.js"></script>
+</head>
+<body>
+<div id='page' data-page='listen' data-root='../' data-title='오디오 감상실 · MATHESIS 4.0|Listening Room · MATHESIS 4.0'>
+<a class='skip' href='#main' data-en='Skip to content'>본문으로 건너뛰기</a>
+<canvas id='bg' aria-hidden='true'></canvas>
+
+<div id='app'>
+  <header class='top' id='top'>
+    <div class='top-in'>
+      <a class='brand' href='../index.html' aria-label='MATHESIS 수학사 아틀라스 첫 화면' data-en-al='MATHESIS home'>
+        <svg viewBox='0 0 32 32' aria-hidden='true'><circle cx='12' cy='18' r='8'/><circle cx='20' cy='18' r='8'/><path d='M12 18 L20 18 L16 11.07 Z'/></svg>
+        <span class='brand-t'><span class='brand-en'>MATHESIS <small class='mx-version' aria-label='버전 4.0'>v4.0</small></span><span class='brand-ko' data-en='An Atlas of Mathematical Lineage'>수학사 아틀라스</span></span>
+      </a>
+      <div class='search'>
+        <svg class='ico' viewBox='0 0 16 16' aria-hidden='true'><circle cx='7' cy='7' r='5'/><path d='M11 11 L14.5 14.5'/></svg>
+        <label class='sr' for='q' data-en='Search mathematicians, theorems, works and units'>수학자, 정리, 저작, 단원 검색</label>
+        <input id='q' type='search' placeholder='수학자 · 정리 · 난제 · 단원 찾기' data-en-ph='Search people, theorems…' autocomplete='off' spellcheck='false'>
+        <kbd>/</kbd>
+        <div class='results' id='results' hidden></div>
+      </div>
+      <div class='tools'>
+        <div class='seg lang' role='group' aria-label='Language'><button type='button' data-lang='ko'>KO</button><button type='button' data-lang='en'>EN</button></div>
+        <div class='snd'>
+          <button class='ibtn snd-btn' type='button' id='snd-btn' aria-expanded='false' aria-controls='snd-pop'><span class='eqz' aria-hidden='true'><i></i><i></i><i></i><i></i></span></button>
+          <div class='snd-pop' id='snd-pop' hidden>
+            <p class='snd-h' data-en='Sound'>소리</p>
+            <p class='snd-now' id='snd-now' aria-live='polite'></p>
+            <label class='sw-row' for='snd-music'><span data-en='Background music'>배경 음악</span><input type='checkbox' id='snd-music'><i aria-hidden='true'></i></label>
+            <label class='sw-row' for='snd-sfx'><span data-en='Click sounds'>효과음</span><input type='checkbox' id='snd-sfx'><i aria-hidden='true'></i></label>
+            <label class='sw-row' for='snd-narr' id='snd-narr-row'><span data-en='Entrance narration'>입장 내레이션</span><input type='checkbox' id='snd-narr'><i aria-hidden='true'></i></label>
+            <label class='vol-row' for='snd-vol'><span data-en='Volume'>음량</span><input type='range' id='snd-vol' min='0' max='100' step='5'></label>
+            <p class='snd-note' data-en='Music and sounds are synthesised live in your browser, and each part of the site has music of its own. The entrance and the two Pantheons are narrated aloud. If the browser pauses the music on a new page, it resumes with your first click. Press M to toggle.'>음악과 효과음은 브라우저에서 바로 합성되며, 메뉴마다 어울리는 음악이 따로 흐릅니다. 입구와 두 명예의 전당에서는 내레이션이 함께 나옵니다. 새 페이지에서 브라우저가 음악을 멈추면 첫 클릭과 함께 다시 흐릅니다. M 키로 켜고 끌 수 있습니다.</p>
+          </div>
+        </div>
+        <button class='ibtn theme' type='button' id='theme-btn' data-theme-t='1'>☾</button>
+        <button class='ibtn menu-btn' type='button' data-menu='1' aria-label='전체 메뉴' data-en-al='Menu'>☰</button>
+      </div>
+    </div>
+    <nav class='nav' aria-label='Sections'><a class='tab' data-portrait-gallery='1' href='../gallery/index.html' data-en='Portrait gallery'>초상 갤러리</a><span class='ng' data-en='People'>사람과 계보</span><a class='tab' href='../atlas/index.html' data-en='Atlas'>수학의 지도</a><a class='tab' href='../world/index.html' data-en='World map'>세계 지도</a><a class='tab' href='../hall/index.html' data-en='Pantheon'>명예의 전당</a><a class='tab' href='../lineage/index.html' data-en='Lineage'>계보도</a><a class='tab' href='../threads/index.html' data-en='Threads'>계보 이야기</a><a class='tab' href='../people/index.html' data-en='People'>인물 사전</a><span class='ng' data-en='Knowledge'>지식</span><a class='tab' href='../chronology/index.html' data-en='Chronology'>연대표</a><a class='tab' href='../today/index.html' data-en='On this day'>오늘의 수학사</a><a class='tab' href='../fields/index.html' data-en='Fields'>분야 · 과학기술</a><a class='tab' href='../theorems/index.html' data-en='Theorems'>위대한 정리</a><a class='tab' href='../millennium/index.html' data-en='Millennium'>7대 난제</a><a class='tab' href='../works/index.html' data-en='Works'>저작</a><span class='ng' data-en='Ideas & teaching'>사상과 교육</span><a class='tab' href='../philosophy/index.html' data-en='Foundations'>수학철학</a><a class='tab' href='../education/index.html' data-en='Education'>수학교육 계보</a><a class='tab' href='../eduhall/index.html' data-en='Educators’ Pantheon'>수학교육 명예의 전당</a><a class='tab' href='../school/index.html' data-en='School'>학교수학</a><span class='ng' data-en='More'>더 보기</span><a class='tab' href='../prizes/index.html' data-en='World prizes'>세계 수학상</a><a class='tab' href='../stories/index.html'>수학사 극장</a><a class='tab' href='../paradox/index.html'>Paradox Lab</a><a class='tab' href='../duel/index.html' data-en='Duel'>수학자의 결투</a><a class='tab' href='../teacher-guide/index.html'>교사용 설명서</a><a class='tab' href='../explore/index.html' data-en='Explore'>탐구</a><a class='tab' href='../stats/index.html' data-en='Atlas in numbers'>아틀라스 통계</a><a class='tab' href='../atelier/index.html' data-en='Atelier'>공방</a><a class='tab' href='../manual/index.html' data-en='User guide'>사용설명서</a><a class='tab' href='../sitemap/index.html' data-en='Site map'>사이트맵</a><a class='tab' href='../about/index.html' data-en='About'>소개</a></nav>
+    <div class='progress' id='progress' aria-hidden='true'></div>
+  </header>
+  <div class='ls-gate' id='ls-gate' role='dialog' aria-modal='true' aria-labelledby='ls-gate-t' hidden>
+    <div class='ls-gate-sky' aria-hidden='true'></div>
+    <div class='ls-curtain l' aria-hidden='true'></div><div class='ls-curtain r' aria-hidden='true'></div>
+    <div class='ls-valance' aria-hidden='true'></div>
+    <div class='ls-spot' aria-hidden='true'><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class='ls-gate-in'>
+      <p class='ls-gate-k'>MATHESIS · AUDITORIUM</p>
+      <h2 class='ls-gate-t' id='ls-gate-t' data-en='Listening Room'>오디오 감상실</h2>
+      <p class='ls-gate-s' data-en='Nine albums, seventy-two songs'>아홉 장의 앨범 · 일흔두 곡</p>
+      <div class='ls-ticket'>
+        <div class='ls-ticket-main'>
+          <p class='h' data-en='Tonight’s programme'>오늘의 프로그램</p>
+          <ol class='ls-prog'><li><b>I</b><span>헌정 <i>獻呈</i></span><small>DEDICATIO · 5곡</small></li><li><b>II</b><span>전승 <i>傳承</i></span><small>TRADITIO · 8곡</small></li><li><b>III</b><span>사유 <i>思惟</i></span><small>COGITATIO · 6곡</small></li><li><b>IV</b><span>모교 <i>母校</i></span><small>SCHOLA · 5곡</small></li><li><b>V</b><span>온기 <i>溫氣</i></span><small>CALOR · 4곡</small></li><li><b>VI</b><span>계보 <i>系譜</i></span><small>GENEALOGIA · 5곡</small></li><li><b>VII</b><span>개념 <i>槪念</i></span><small>NOTIONES · 8곡</small></li><li><b>VIII</b><span>일상 <i>日常</i></span><small>THEOREMATA · 25곡</small></li><li><b>IX</b><span>문명 <i>文明</i></span><small>FLUMINA · 6곡</small></li></ol>
+        </div>
+        <div class='ls-ticket-stub' id='ls-stub'><span>ADMIT ONE</span><b data-en='Ticket'>입장권</b><small id='ls-ticket-no'>No. 0001</small></div>
+      </div>
+      <div class='ls-gate-btns'>
+        <button type='button' class='ls-enter' id='ls-enter'><span aria-hidden='true'>▶</span> <span data-en='Enter'>입장하기</span></button>
+        <button type='button' class='ls-quiet' id='ls-quiet' data-en='Enter without sound'>소리 없이 들어가기</button>
+      </div>
+    </div>
+  </div>
+  <main id='main' tabindex='-1'>
+    <section class='view' id='v-listen'>
+      <div class='page'>
+        <div class='vh'><p class='eyebrow'>Auditorium</p><h2 data-en='Listening Room'>오디오 감상실</h2><p class='ls-lead' data-en='Nine albums and seventy-two songs: tributes, songs of passing on the light, songs of open questions, the campus anthem and everyday songs in three languages.'>수학의 길을 먼저 걸어간 이들에게 바치는 헌정곡부터, 빛을 이어 건네는 노래, 풀리지 않은 물음의 노래, 캠퍼스의 교가, 세 나라 말로 부르는 일상의 노래까지. 아홉 장의 앨범, 일흔두 곡입니다. 앨범을 고르고 「듣기」를 누르면 턴테이블에 판이 올라갑니다.</p></div>
+
+        <section class='ls-shelf' id='ls-shelf' aria-label='앨범 고르기'></section>
+        <div class='ls-stage' id='ls-stage' data-track='0'>
+          <canvas id='ls-sky' aria-hidden='true'></canvas>
+          <div class='ls-disc-wrap' aria-hidden='true'>
+            <div class='ls-disc'><div class='ls-label'><svg id='ls-glyph' viewBox='0 0 48 48'></svg></div></div>
+            <div class='ls-arm'></div>
+          </div>
+          <div class='ls-side'>
+            <p class='ls-no' id='ls-no'>TRACK 01</p>
+            <h3 class='ls-title' id='ls-title'>별이 된 이름들</h3>
+            <p class='ls-sub' id='ls-sub'></p>
+            <div class='ls-lyr' id='ls-lyr' aria-label='가사' data-en-al='Lyrics'></div>
+          </div>
+          <div class='ls-bar'>
+            <button class='ls-btn' id='ls-prev' type='button' aria-label='이전 곡' data-en-al='Previous'><svg viewBox='0 0 24 24' aria-hidden='true'><rect x='5' y='5' width='2.6' height='14' rx='1'/><path d='M19 6.2v11.6a.9.9 0 0 1-1.4.75L9.4 12.75a.9.9 0 0 1 0-1.5l8.2-5.8A.9.9 0 0 1 19 6.2z'/></svg></button>
+            <button class='ls-btn play' id='ls-play' type='button' aria-label='재생'></button>
+            <button class='ls-btn' id='ls-next' type='button' aria-label='다음 곡' data-en-al='Next'><svg viewBox='0 0 24 24' aria-hidden='true'><rect x='16.4' y='5' width='2.6' height='14' rx='1'/><path d='M5 6.2v11.6a.9.9 0 0 0 1.4.75l8.2-5.8a.9.9 0 0 0 0-1.5L6.4 5.45A.9.9 0 0 0 5 6.2z'/></svg></button>
+            <div class='ls-seek'><span id='ls-cur'>0:00</span><input class='ls-range' id='ls-seek' type='range' min='0' max='1000' step='1' value='0' aria-label='재생 위치' data-en-al='Position'><span id='ls-dur'>0:00</span></div>
+            <label class='ls-vol'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M4 9.5h3.2L12 5.6v12.8l-4.8-3.9H4z'/><path d='M15 9a4 4 0 0 1 0 6M17.4 6.6a7.4 7.4 0 0 1 0 10.8' fill='none' stroke='currentColor' stroke-width='1.7' stroke-linecap='round'/></svg><input class='ls-range' id='ls-vol' type='range' min='0' max='100' step='1' aria-label='음량' data-en-al='Volume'></label>
+            <button class='ls-lobby' id='ls-lobby' type='button' aria-pressed='false' title='곡을 고르기 전까지 흐르는 잔잔한 음악'><i aria-hidden='true'><b></b><b></b><b></b></i><span data-en='Lobby music'>로비 음악</span></button>
+          </div>
+        </div>
+
+        <section class='ls-album' id='ls-album' aria-label='고른 앨범'><header class='ls-ahead' id='ls-ahead'></header><div class='ls-tools' id='ls-tools'></div><ol class='ls-list ls-tracks' id='ls-list'></ol></section>
+
+        <div class='ls-notes'>
+          <article class='ls-note' data-id='stars'>
+            <h4 data-en='About the lyrics'>노랫말 이야기</h4>
+            <p>아무도 알아주지 않던 밤에도 작은 촛불을 지킨 사람들, 그 사람들이 남긴 빛 아래에서 오늘의 우리가 춤춘다는 노래입니다. 이름은 브리지에서만 부르고, 나머지는 그들의 삶을 그림처럼 담았습니다.</p>
+            <dl>
+              <dt>“바닷가 도시에 서 있던 그녀”</dt><dd>알렉산드리아에서 수학과 철학을 가르친 <a href='../person/index.html#hypatia'>히파티아</a>.</dd>
+              <dt>“스무 살 소년의 마지막 밤”</dt><dd>결투 전날 밤 자신의 생각을 편지로 남긴 <a href='../person/index.html#galois'>갈루아</a>.</dd>
+              <dt>브리지의 네 이름</dt><dd><a href='../person/index.html#hypatia'>히파티아</a>, <a href='../person/index.html#galois'>갈루아</a>, <a href='../person/index.html#lovelace'>에이다 러브레이스</a>, <a href='../person/index.html#turing'>앨런 튜링</a>. 노래에서 이름이 불리면 무대 위 밤하늘에 별자리로 이어집니다.</dd>
+            </dl>
+          </article>
+          <article class='ls-note' data-id='light' hidden>
+            <h4 data-en='About the lyrics'>노랫말 이야기</h4>
+            <p>길이 보이지 않던 날, 등불을 들어 앞길을 비춰 준 한 사람에게 드리는 감사의 노래입니다.</p>
+            <p>그 빛을 따라 교실로, 아이들에게로 걸어온 길을 담았습니다. 받은 믿음을 아이들에게 건네고, 이제는 스스로 등불을 들어 누군가의 길을 비추겠다는 다짐으로 끝납니다.</p>
+          </article>
+          <article class='ls-note' data-id='road' hidden>
+            <h4 data-en='About the lyrics'>노랫말 이야기</h4>
+            <p>먼저 걸어간 길 위에 가만히 발을 얹고, 끊기지 않게, 꺼지지 않게 그 길을 이어 걷겠다는 헌정곡입니다.</p>
+            <p>마지막에는 반주가 걷히고 목소리만 남아, 조용히 길을 이어 갑니다.</p>
+          </article>
+          <article class='ls-note' data-id='anthem' hidden>
+            <h4 data-en='About the lyrics'>노랫말 이야기</h4>
+            <p>새벽 안개 걷히는 언덕의 캠퍼스에서, 낯선 이름의 사람들이 모여 함께 빛을 따라 걷기 시작하는 노래입니다. 끝 구절의 라틴어 ‘룩스 인 쿠아에렌도’(Lux in quaerendo)는 ‘찾는 가운데 빛이 있다’는 뜻입니다.</p>
+          </article>
+          <article class='ls-note' data-id='dawn' hidden>
+            <h4 data-en='About the lyrics'>노랫말 이야기</h4>
+            <p>2000년, 새 천 년의 문턱에 일곱 개의 문제가 걸렸습니다. 그중 푸앵카레 추측 하나만 풀렸고, 여섯은 아직 새벽을 기다립니다.</p>
+            <p>“끝없이 흐르는 물결”은 나비에-스토크스 방정식을, “흩어진 별처럼 놓인 수들”은 리만 가설을, “오래 홀로 걸었던 한 사람”은 페렐만을 가리킵니다. 브리지는 탐구하는 학생에게 건네는 말입니다.</p>
+            <p><a href='../millennium/index.html'>7대 난제 페이지에서 일곱 문제 읽기 →</a></p>
+          </article>
+          <article class='ls-note' data-id='unsolved' hidden>
+            <h4 data-en='About the lyrics'>노랫말 이야기</h4>
+            <p>답이 보이지 않는 밤, 책상 앞에서 같은 물음을 붙들고 깨어 있는 사람의 노래입니다. 모르는 게 많아서 세상은 아직 넓다고 노래합니다.</p>
+            <p>2절의 “앞서간 거북이를 끝내 따라잡지 못한 옛 이야기”는 제논의 역설을, “세 개의 문 앞에서 망설이다 다른 문을 열어 보는 용기”는 몬티 홀 문제를 가리킵니다. <a href='../paradox/index.html'>Paradox Lab에서 직접 해 보기 →</a></p>
+          </article>
+          <article class='ls-note' data-id='passing' hidden>
+            <h4 data-en='About the lyrics'>노랫말 이야기</h4>
+            <p>오래된 책 귀퉁이에 누군가 적어 둔 물음 하나가 천 년을 건너 오늘 내 손에 닿았다는 노래입니다.</p>
+            <p>모래 위의 선에서 돌판과 종이와 화면으로, 이름도 남기지 못한 사람들의 손끝을 거쳐 이어진 수학을 노래하고, 이제 그 불씨를 다음 사람에게 건네겠다는 다짐으로 끝납니다.</p>
+          </article>
+          <article class='ls-note' data-id='magistri' hidden>
+            <h4 data-en='About the lyrics'>노랫말 이야기</h4>
+            <p>수학을 가르치고 배우는 길을 바꾼 일곱 사람, 수학교육 명예의 전당에 바치는 노래입니다. 높은 곳에서 교실의 수학을 내려다본 클라인, 아이의 생각이 계단처럼 자란다고 본 피아제, 수학을 아이 손으로 다시 발명하게 한 프로이덴탈, 생각의 층을 밝힌 판 힐레 부부, 나선형으로 배움의 길을 그린 브루너, 문제 해결의 네 걸음을 건넨 폴리아, 곁에 선 사람이 닿게 해 주는 거리를 말한 비고츠키가 차례로 나옵니다.</p>
+            <p>먼저 손을 내밀어 배우는 사람을 일으켜 세운 스승들을 기립니다. <a href='../eduhall/index.html'>수학교육 명예의 전당 →</a></p>
+          </article>
+          <article class='ls-note' data-id='septem' hidden>
+            <h4 data-en='About the lyrics'>노랫말 이야기</h4>
+            <p>수학의 역사를 바꾼 일곱 사람, 수학자 명예의 전당에 바치는 노래입니다. 자와 컴퍼스의 유클리드, 유레카의 아르키메데스, 거인의 어깨 위에 선 뉴턴, 눈을 잃고도 셈을 멈추지 않은 오일러, 열 살에 1부터 100까지를 더한 가우스, 휘어진 공간과 영점의 리만, 스물세 개의 물음을 던진 힐베르트가 일곱 개의 별이 됩니다. 시각화에서는 일곱 기둥 위에 별이 하나씩 떠오릅니다.</p>
+            <p><a href='../hall/index.html'>수학자 명예의 전당 →</a></p>
+          </article>
+          <article class='ls-note'>
+            <section class='ls-mathbox'><h3>가사 속 수학</h3><p class='ls-mathlead'>노래에 나오는 수학 이야기예요. 시각을 누르면 그 부분부터 들을 수 있어요.</p><ol id='ls-mathlist' class='ls-mathlist'></ol></section><details class='ls-full' id='ls-score-words' hidden><summary data-en='Score lyrics'>악보 가사 보기</summary><p class='ls-mathlead'></p><pre tabindex='0'></pre></details>
+            <details class='ls-full'><summary data-en='Full lyrics'>가사 전체 보기</summary><pre id='ls-fulltext'></pre></details>
+          </article>
+        </div>
+        <p class='ls-credit' data-en='All seventy-two tracks were made with the AI music tool Suno. Press the space bar to play or pause; click a lyric line to jump to it.'>총 72개 트랙을 AI 음악 도구 Suno로 만들었습니다. 스페이스 바로 재생과 일시정지를 할 수 있고, 가사 줄을 누르면 그 부분으로 이동합니다.</p>
+        <audio id='ls-audio' preload='metadata'></audio>
+        <footer class='foot' data-foot></footer>
+      </div>
+    </section>
+  </main>
+</div>
+<aside class='insp' id='insp' aria-label='Details' aria-hidden='true'>
+  <div class='insp-top'>
+    <span class='grip' aria-hidden='true'></span>
+    <button class='ibtn' type='button' id='insp-back' disabled data-en='← Back'>← 이전</button>
+    <button class='ibtn' type='button' id='insp-close' data-en='✕ Close'>✕ 닫기</button>
+  </div>
+  <div class='insp-body' id='insp-body'></div>
+</aside>
+<div class='tip' id='tip' role='tooltip'></div>
+<div class='toast' id='toast' role='status' aria-live='polite'></div>
+<nav class='dock' aria-label='빠른 이동' data-en-al='Quick navigation'><a href='../atlas/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 6.5 L9 4.5 L15 6.5 L21 4.5 L21 17.5 L15 19.5 L9 17.5 L3 19.5 Z'/><path d='M9 4.5 V17.5 M15 6.5 V19.5'/></svg><span data-en='Atlas'>지도</span></a><a href='../hall/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 9 L12 4 L21 9'/><path d='M4 9 H20 M6 9 V17 M10 9 V17 M14 9 V17 M18 9 V17 M4 17 H20 M3 20 H21'/></svg><span data-en='Pantheon'>전당</span></a><a href='../chronology/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 12 H21'/><circle cx='6' cy='12' r='1.8'/><circle cx='12' cy='12' r='1.8'/><circle cx='18' cy='12' r='1.8'/><path d='M6 8 V5 M12 16 V19 M18 8 V5'/></svg><span data-en='Timeline'>연대표</span></a><a href='../millennium/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9'/><path d='M9.4 9.6 A2.7 2.7 0 1 1 13.3 12 C12.5 12.4 12 13 12 13.9 V14.4'/><circle cx='12' cy='17.2' r='0.6'/></svg><span data-en='Problems'>난제</span></a><button type='button' data-menu='1'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M4 7 H20 M4 12 H20 M4 17 H20'/></svg><span data-en='Menu'>메뉴</span></button></nav>
+<div class='menu' id='menu' hidden></div>
+<div class='keys' id='keys' hidden></div>
+<button class='totop' id='totop' type='button' hidden aria-label='맨 위로' data-en-al='Back to top'>↑</button>
+<datalist id='names-all'></datalist>
+</div>
+<script src='../assets/data.js'></script>
+<script src='../assets/experience/profiles.js'></script>
+<script src='../assets/experience/dictionary-enrichment.js'></script>
+<script src='../assets/experience/topics-v2.js'></script>
+<script src='../assets/performance.js'></script>
+<script src='../assets/audio-support.js'></script>
+<script src='../assets/app.js?v=mathesis40'></script>
+<script src='../assets/experience/stories.js'></script>
+<script src='../assets/experience/designs.js'></script>
+<script src='../assets/experience/lesson-content.js'></script>
+<script src='../assets/experience/math-motion.js'></script>
+<script src='../assets/experience.js'></script>
+<script src='../assets/experience/navigation.js?v=mathesis40'></script>
+<script src='../assets/experience/ui-upgrade.js'></script>
+<script src='../assets/readability.js'></script>
+<script src='../assets/listen/songs.js?v=lyrics1213'></script>
+<script src='../assets/listen/songs-extra.js?v=lyrics1213'></script>
+<script src='../assets/listen/listen.js?v=lyrics1213'></script><script src='../assets/listen/listen-albums.js'></script>
+<script src='../assets/listen/listen-plus.js?v=lyrics1213'></script>
+<script src='../assets/listen/listen-deck.js'></script>
+<script src='../assets/scores/scores-data.js'></script>
+<script src='../assets/scores/listen-scores.js?v=lyrics1213'></script>
+</body>
+</html>

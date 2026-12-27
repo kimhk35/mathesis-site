@@ -1,0 +1,33 @@
+/* 웹툰관 · 작품 카드, 회차 목록, 아래로 내려 읽는 화면 */
+.wt-lead{ color:var(--ink-2); font-size:var(--fs-base); line-height:var(--lh-body); max-width:760px; }
+.wt-series{ display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:var(--s-5); margin:var(--s-5) 0 var(--s-7); }
+.wt-sr{ display:grid; grid-template-columns:150px 1fr; gap:var(--s-4); padding:var(--s-4); background:var(--surface); border:1px solid var(--line); border-radius:var(--r-panel); box-shadow:var(--e1); }
+.wt-cover img{ display:block; width:150px; height:auto; border-radius:var(--r-sm); box-shadow:var(--e2); }
+.wt-sr h3{ margin:0; font-family:var(--serif-ko); font-size:var(--fs-xl); }
+.wt-meta{ margin:4px 0 0; color:var(--accent); font-size:var(--fs-xs); }
+.wt-desc{ color:var(--ink-2); font-size:var(--fs-sm); line-height:var(--lh-body); }
+.wt-btns{ display:flex; flex-wrap:wrap; gap:var(--s-2); }
+.wt-btn{ display:inline-flex; align-items:center; min-height:var(--h-sm); padding:0 14px; border-radius:var(--r-pill); border:1px solid var(--line); background:var(--surface-2); color:var(--ink); font-size:var(--fs-xs); text-decoration:none; }
+.wt-btn:hover{ border-color:var(--accent-line); }
+.wt-btn.pri{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); font-weight:600; }
+.wt-eps-wrap{ margin-top:var(--s-6); scroll-margin-top:calc(var(--hdr) + 16px); }
+.wt-eps-wrap h3{ font-family:var(--serif-ko); font-size:var(--fs-lg); margin:0 0 var(--s-3); }
+.wt-eps{ display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:var(--s-2); }
+.wt-ep{ padding:10px 14px; border:1px solid var(--line); border-radius:var(--r-ctl); background:var(--surface); color:var(--ink); text-decoration:none; font-size:var(--fs-sm); }
+.wt-ep b{ color:var(--accent); margin-right:8px; }
+.wt-ep:hover{ border-color:var(--accent-line); }
+.wt-ep.read{ opacity:.6; }
+.wt-ep.read::after{ content:' ✓'; color:var(--ink-3); }
+.wt-reader{ max-width:760px; margin:0 auto; background:#000; border-radius:var(--r-card); overflow:clip; }
+.wt-reader img{ display:block; width:100%; height:auto; }
+.wt-bar{ position:sticky; top:var(--hdr); z-index:10; display:flex; align-items:center; justify-content:space-between; gap:var(--s-2); padding:8px 10px; background:rgba(0,0,0,.82); color:#f3ead6; font-size:var(--fs-sm); }
+.wt-bar b{ text-align:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.wt-end{ padding:var(--s-6) var(--s-4); text-align:center; background:var(--surface); }
+.wt-end .wt-btns{ justify-content:center; }
+.wt-done{ color:var(--accent); font-weight:600; align-self:center; }
+@media (max-width:640px){
+  .wt-series{ grid-template-columns:1fr; }
+  .wt-sr{ grid-template-columns:110px 1fr; }
+  .wt-cover img{ width:110px; }
+  .wt-reader{ border-radius:0; margin:0 calc(-1 * var(--gutter)); }
+}

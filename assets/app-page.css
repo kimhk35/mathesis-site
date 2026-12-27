@@ -1,0 +1,29 @@
+/* 앱 설치 안내 페이지 */
+.app-wrap{display:grid;gap:22px;margin-top:8px}
+.app-hero{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:26px;align-items:center;padding:30px;border-radius:22px;background:radial-gradient(120% 140% at 100% 0%,#22465a 0%,#0d1b26 62%);color:#f1e8d4;box-shadow:0 22px 60px #0a141d33}
+.app-hero img{width:104px;height:104px;border-radius:26px;box-shadow:0 16px 40px #0009}
+.app-hero p.k{margin:0 0 6px;font:12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;color:#dcbd83}
+.app-hero h3{margin:0 0 8px;font-size:clamp(22px,3vw,30px);letter-spacing:-.02em;color:#f6efdd}
+.app-hero .meta{margin:0;color:#a9bcc5;font-size:14.5px;line-height:1.7}
+.app-dl{display:inline-flex;align-items:center;gap:12px;padding:16px 26px;border-radius:999px;background:#d6b36a;color:#10202c!important;font-weight:700;font-size:17px;text-decoration:none!important;white-space:nowrap;box-shadow:0 10px 26px #d6b36a40;transition:transform .15s ease}
+.app-dl:hover{transform:translateY(-2px)}.app-dl svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.app-dl:focus-visible,.app-btn:focus-visible{outline:3px solid #efd095;outline-offset:3px}
+.app-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.app-card{position:relative;padding:26px 28px;border-radius:18px;background:var(--paper-2,#fffdf8);border:1px solid var(--line,#ddd3c1)}
+.app-card h3{margin:0 0 4px;font-size:20px}.app-card>p.sub{margin:0 0 16px;color:var(--ink-2,#5b6b72);font-size:14.5px}
+.app-card .tag{position:absolute;top:22px;right:22px;font:11px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;padding:6px 9px;border-radius:999px;background:var(--accent,#a8673a);color:#fff;opacity:.9}
+.app-steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.app-steps li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;font-size:15.5px;line-height:1.7}
+.app-steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#0f2230;color:#e9cf98;font-weight:700}
+.app-steps b{display:block}.app-steps small{display:block;color:var(--ink-2,#5b6b72);font-size:13.5px}
+.app-qr{display:flex;gap:22px;align-items:center}
+.app-qr-svg{width:156px;height:156px;flex:none;border-radius:12px;border:1px solid var(--line,#ddd3c1);background:#fff;padding:6px}
+.app-btn{font:inherit;font-weight:700;border:1px solid var(--accent,#a8673a);color:var(--accent,#a8673a);background:transparent;border-radius:999px;padding:10px 20px;cursor:pointer;margin-top:14px}
+.app-faq details{border-top:1px solid var(--line,#ddd3c1);padding:12px 2px}.app-faq details:first-of-type{border-top:0}
+.app-faq summary{cursor:pointer;font-weight:600}.app-faq p{margin:8px 0 0;color:var(--ink-2,#5b6b72);line-height:1.8}
+.app-faq code{font-size:12px;word-break:break-all}
+.app-inapp{padding:22px 26px;border-radius:18px;background:#0f2230;color:#f1e8d4;text-align:center;font-size:17px}
+.app-card.is-first{order:-1;border-color:var(--accent,#a8673a);box-shadow:0 0 0 2px #a8673a22}
+@media (max-width:820px){.app-hero{grid-template-columns:auto minmax(0,1fr);padding:22px}.app-hero .app-dl{grid-column:1/-1;justify-content:center}.app-hero img{width:76px;height:76px;border-radius:20px}.app-grid{grid-template-columns:1fr}.app-card{padding:22px 20px}.app-qr{flex-direction:column;align-items:flex-start}}
+:root[data-theme='dark'] .app-card,:root[data-mtheme='dark'] .app-card{background:#132430;border-color:#2c4552}
+@media (prefers-reduced-motion:reduce){.app-dl{transition:none}.app-dl:hover{transform:none}}

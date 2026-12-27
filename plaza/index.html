@@ -1,0 +1,145 @@
+<!doctype html>
+<html data-wing="plaza" data-room="plaza" data-preview="museum" lang='ko'>
+<head><meta name="mathesis-release" content="4.0">
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'>
+<meta http-equiv='Content-Security-Policy' content='default-src &#39;self&#39;; script-src &#39;self&#39; &#39;sha256-eQStb6p/VjOM41rlNMpoBSamuSVRui6OAY5ITXloIqM=&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com data:; img-src &#39;self&#39; https://kimhk35.github.io data: blob:; media-src &#39;self&#39; https://github.com https://release-assets.githubusercontent.com https://raw.githubusercontent.com https://objects.githubusercontent.com data: blob:; connect-src &#39;self&#39; https://raw.githubusercontent.com https://kimhk35.github.io; worker-src &#39;self&#39; blob:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;'><script src="../assets/github-files.js"></script>
+<meta name='referrer' content='strict-origin-when-cross-origin'>
+<title>중앙홀 · MATHESIS 4.0</title>
+<meta name='description' content='수학사 극장 · Paradox Lab · 세계 수학관 · 감상실과 두 명예의 전당이 모인 MATHESIS 중앙홀'>
+<meta name='theme-color' content='#0b0e14' media='(prefers-color-scheme: dark)'>
+<meta name='theme-color' content='#f6f3ec' media='(prefers-color-scheme: light)'>
+<meta property='og:title' content='중앙홀 · MATHESIS 4.0'>
+<meta property='og:description' content='수학사 극장 · Paradox Lab · 세계 수학관 · 감상실과 두 명예의 전당이 모인 MATHESIS 중앙홀'>
+<meta property='og:type' content='website'>
+<link rel='icon' href='../assets/favicon.svg' type='image/svg+xml'>
+<link rel="stylesheet" href="../exhibit/type/local.css">
+<script>(function(){var t=null;try{t=localStorage.getItem('mathesis-theme')}catch(e){}if(!t){try{var m=/mathesis-theme=(light|dark)/.exec(window.name||'');if(m)t=m[1]}catch(e){}}if(t==='light'||t==='dark')document.documentElement.setAttribute('data-mtheme',t)})()</script>
+<link rel='stylesheet' href='../assets/site.css'>
+<link rel='stylesheet' href='../assets/experience.css'>
+<link rel='stylesheet' href='../assets/experience/ui-upgrade.css'>
+<meta name='application-version' content='4.0'>
+<link rel='stylesheet' href='../assets/readability.css'>
+<link rel='stylesheet' href='../assets/performance.css'>
+<link rel='stylesheet' href='../assets/plaza/plaza.css'>
+<script src='../assets/plaza/plaza.js' defer></script>
+<script type='module' src='../assets/plaza/plaza3d.js?v=gate4'></script>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/app-icons/apple-touch-icon.png">
+<script src="../assets/app-install.js" defer></script>
+<link rel="stylesheet" href="../exhibit/materials.css"><link rel="stylesheet" href="../exhibit/museum.css"><link rel="stylesheet" href="../exhibit/salon.css"><script src="../exhibit/before.js"></script><script defer src="../exhibit/catalog.js"></script><script defer src="../exhibit/salon.js"></script><script defer src="../exhibit/museum.js"></script>
+</head>
+<body>
+<div id='page' data-page='plaza' data-root='../' data-title='중앙홀 · MATHESIS 4.0|Grand Hall · MATHESIS 4.0'>
+<a class='skip' href='#main' data-en='Skip to content'>본문으로 건너뛰기</a>
+<canvas id='bg' aria-hidden='true'></canvas>
+
+<div id='app'>
+  <header class='top' id='top'>
+    <div class='top-in'>
+      <a class='brand' href='../index.html' aria-label='MATHESIS 수학사 아틀라스 첫 화면' data-en-al='MATHESIS home'>
+        <svg viewBox='0 0 32 32' aria-hidden='true'><circle cx='12' cy='18' r='8'/><circle cx='20' cy='18' r='8'/><path d='M12 18 L20 18 L16 11.07 Z'/></svg>
+        <span class='brand-t'><span class='brand-en'>MATHESIS <small class='mx-version' aria-label='버전 4.0'>v4.0</small></span><span class='brand-ko' data-en='An Atlas of Mathematical Lineage'>수학사 아틀라스</span></span>
+      </a>
+      <div class='search'>
+        <svg class='ico' viewBox='0 0 16 16' aria-hidden='true'><circle cx='7' cy='7' r='5'/><path d='M11 11 L14.5 14.5'/></svg>
+        <label class='sr' for='q' data-en='Search mathematicians, theorems, works and units'>수학자, 정리, 저작, 단원 검색</label>
+        <input id='q' type='search' placeholder='수학자 · 정리 · 난제 · 단원 찾기' data-en-ph='Search people, theorems…' autocomplete='off' spellcheck='false'>
+        <kbd>/</kbd>
+        <div class='results' id='results' hidden></div>
+      </div>
+      <div class='tools'>
+        <div class='seg lang' role='group' aria-label='Language'><button type='button' data-lang='ko'>KO</button><button type='button' data-lang='en'>EN</button></div>
+        <div class='snd'>
+          <button class='ibtn snd-btn' type='button' id='snd-btn' aria-expanded='false' aria-controls='snd-pop'><span class='eqz' aria-hidden='true'><i></i><i></i><i></i><i></i></span></button>
+          <div class='snd-pop' id='snd-pop' hidden>
+            <p class='snd-h' data-en='Sound'>소리</p>
+            <p class='snd-now' id='snd-now' aria-live='polite'></p>
+            <label class='sw-row' for='snd-music'><span data-en='Background music'>배경 음악</span><input type='checkbox' id='snd-music'><i aria-hidden='true'></i></label>
+            <label class='sw-row' for='snd-sfx'><span data-en='Click sounds'>효과음</span><input type='checkbox' id='snd-sfx'><i aria-hidden='true'></i></label>
+            <label class='sw-row' for='snd-narr' id='snd-narr-row'><span data-en='Entrance narration'>입장 내레이션</span><input type='checkbox' id='snd-narr'><i aria-hidden='true'></i></label>
+            <label class='vol-row' for='snd-vol'><span data-en='Volume'>음량</span><input type='range' id='snd-vol' min='0' max='100' step='5'></label>
+            <p class='snd-note' data-en='Music and sounds are synthesised live in your browser, and each part of the site has music of its own. The entrance and the two Pantheons are narrated aloud. If the browser pauses the music on a new page, it resumes with your first click. Press M to toggle.'>음악과 효과음은 브라우저에서 바로 합성되며, 메뉴마다 어울리는 음악이 따로 흐릅니다. 입구와 두 명예의 전당에서는 내레이션이 함께 나옵니다. 새 페이지에서 브라우저가 음악을 멈추면 첫 클릭과 함께 다시 흐릅니다. M 키로 켜고 끌 수 있습니다.</p>
+          </div>
+        </div>
+        <button class='ibtn theme' type='button' id='theme-btn' data-theme-t='1'>☾</button>
+        <button class='ibtn menu-btn' type='button' data-menu='1' aria-label='전체 메뉴' data-en-al='Menu'>☰</button>
+      </div>
+    </div>
+    <nav class='nav' aria-label='Sections'><a class='tab' data-portrait-gallery='1' href='../gallery/index.html' data-en='Portrait gallery'>초상 갤러리</a><span class='ng' data-en='People'>사람과 계보</span><a class='tab' href='../atlas/index.html' data-en='Atlas'>수학의 지도</a><a class='tab' href='../world/index.html' data-en='World map'>세계 지도</a><a class='tab' href='../hall/index.html' data-en='Pantheon'>명예의 전당</a><a class='tab' href='../lineage/index.html' data-en='Lineage'>계보도</a><a class='tab' href='../threads/index.html' data-en='Threads'>계보 이야기</a><a class='tab' href='../people/index.html' data-en='People'>인물 사전</a><span class='ng' data-en='Knowledge'>지식</span><a class='tab' href='../chronology/index.html' data-en='Chronology'>연대표</a><a class='tab' href='../today/index.html' data-en='On this day'>오늘의 수학사</a><a class='tab' href='../fields/index.html' data-en='Fields'>분야 · 과학기술</a><a class='tab' href='../theorems/index.html' data-en='Theorems'>위대한 정리</a><a class='tab' href='../millennium/index.html' data-en='Millennium'>7대 난제</a><a class='tab' href='../works/index.html' data-en='Works'>저작</a><span class='ng' data-en='Ideas & teaching'>사상과 교육</span><a class='tab' href='../philosophy/index.html' data-en='Foundations'>수학철학</a><a class='tab' href='../education/index.html' data-en='Education'>수학교육 계보</a><a class='tab' href='../eduhall/index.html' data-en='Educators’ Pantheon'>수학교육 명예의 전당</a><a class='tab' href='../school/index.html' data-en='School'>학교수학</a><span class='ng' data-en='More'>더 보기</span><a class='tab' href='../prizes/index.html' data-en='World prizes'>세계 수학상</a><a class='tab' href='../stories/index.html'>수학사 극장</a><a class='tab' href='../paradox/index.html'>Paradox Lab</a><a class='tab' href='../duel/index.html' data-en='Duel'>수학자의 결투</a><a class='tab' href='../teacher-guide/index.html'>교사용 설명서</a><a class='tab' href='../explore/index.html' data-en='Explore'>탐구</a><a class='tab' href='../stats/index.html' data-en='Atlas in numbers'>아틀라스 통계</a><a class='tab' href='../atelier/index.html' data-en='Atelier'>공방</a><a class='tab' href='../manual/index.html' data-en='User guide'>사용설명서</a><a class='tab' href='../sitemap/index.html' data-en='Site map'>사이트맵</a><a class='tab' href='../about/index.html' data-en='About'>소개</a></nav>
+    <div class='progress' id='progress' aria-hidden='true'></div>
+  </header>
+  <main id='main' tabindex='-1'>
+    <section class='view' id='v-plaza'>
+      <div class='pz' id='pz' data-state='enter'>
+        <div class='pz-view' id='pz-view'>
+          <div class='pz-world' id='pz-world'>
+            <div class='pz-floor'><i class='pz-pool' style='left:20%;top:55%'></i><i class='pz-pool' style='left:80%;top:55%'></i><i class='pz-pool' style='left:20%;top:26%'></i><i class='pz-pool' style='left:80%;top:26%'></i><i class='pz-runner'></i></div>
+            <div class='pz-ceil'></div>
+            <div class='pz-wall pz-l'><a class='pz-door' data-k='stories' data-side='l' data-x='-400' href='../stories/index.html' style='--c:#7a1426;--c2:#f2c97d;left:calc(50% + -400px)'><span class='pz-sign'><b>수학사 극장</b><small>THEATRUM HISTORIAE</small></span><span class='pz-arch'><span class='pz-in'><span class='pz-curt l'></span><span class='pz-curt r'></span><span class='pz-screen'><svg viewBox='0 0 100 60'><path d='M10 50L30 22L44 38L58 18L90 50Z' fill='rgba(255,230,180,.35)'/><circle cx='74' cy='16' r='6' fill='rgba(255,230,180,.6)'/></svg></span><span class='pz-bulbs'><i style='--k:0'></i><i style='--k:1'></i><i style='--k:2'></i><i style='--k:3'></i><i style='--k:4'></i><i style='--k:5'></i><i style='--k:6'></i><i style='--k:7'></i><i style='--k:8'></i><i style='--k:9'></i><i style='--k:10'></i><i style='--k:11'></i><i style='--k:12'></i><i style='--k:13'></i></span></span></span><span class='pz-cap'>30편의 이야기와 내레이션 <em>들어가기 →</em></span></a><span class='pz-banner' style='--c:#7a1426;--c2:#f2c97d;left:calc(50% + -170px)'><b>수학사 극장</b><small>THEATRUM HISTORIAE</small></span><a class='pz-door' data-k='handson' data-side='l' data-x='500' href='../handson/index.html' style='--c:#2c4a2a;--c2:#e7c879;left:calc(50% + 500px)'><span class='pz-sign'><b>체험관</b><small>OFFICINA MATHEMATICA</small></span><span class='pz-arch'><span class='pz-in'><svg class='pz-globe' viewBox='0 0 100 100'><path d='M30 20v60M40 20v60M50 20v60M62 30h26M62 44h26M62 58h26' stroke='currentColor' stroke-width='5' stroke-linecap='round' fill='none'/></svg></span></span><span class='pz-cap'>손으로 해 보는 수학 · 산가지, 방진, 해시계 <em>들어가기 →</em></span></a><span class='pz-banner' style='--c:#2c4a2a;--c2:#e7c879;left:calc(50% + 730px)'><b>체험관</b><small>OFFICINA MATHEMATICA</small></span><a class='pz-door' data-k='listen' data-side='l' data-x='1400' href='../listen/index.html' style='--c:#2b1d55;--c2:#e9c46a;left:calc(50% + 1400px)'><span class='pz-sign'><b>감상실</b><small>AUDITORIUM</small></span><span class='pz-arch'><span class='pz-in'><span class='pz-disc'><i></i></span><span class='pz-eq'><i style='--k:0'></i><i style='--k:1'></i><i style='--k:2'></i><i style='--k:3'></i><i style='--k:4'></i><i style='--k:5'></i><i style='--k:6'></i><i style='--k:7'></i><i style='--k:8'></i></span></span></span><span class='pz-cap'>MATHESIS의 노래 네 곡 <em>들어가기 →</em></span></a><span class='pz-banner' style='--c:#2b1d55;--c2:#e9c46a;left:calc(50% + 1630px)'><b>감상실</b><small>AUDITORIUM</small></span></div>
+            <div class='pz-wall pz-r'><a class='pz-door' data-k='paradox' data-side='r' data-x='100' href='../paradox/index.html' style='--c:#123d4a;--c2:#7fe3d6;left:calc(50% + 100px)'><span class='pz-sign'><b>Paradox Lab</b><small>LABORATORIUM PARADOXORUM</small></span><span class='pz-arch'><span class='pz-in'><svg class='pz-penrose' viewBox='0 0 100 100'><path d='M50 8L92 82H8Z M50 30L72 70H28Z' fill='none' stroke='currentColor' stroke-width='3'/><path d='M50 8L58 22L28 70H44L50 60M92 82H76L58 50L66 36M8 82L16 68H72L64 82' fill='none' stroke='currentColor' stroke-width='2' opacity='.7'/></svg><span class='pz-q'><i style='--k:0'>?</i><i style='--k:1'>?</i><i style='--k:2'>?</i><i style='--k:3'>?</i><i style='--k:4'>?</i><i style='--k:5'>?</i></span><span class='pz-grid'></span></span></span><span class='pz-cap'>30가지 역설과 확률 퍼즐 <em>들어가기 →</em></span></a><span class='pz-banner' style='--c:#123d4a;--c2:#7fe3d6;left:calc(50% + -130px)'><b>Paradox Lab</b><small>LABORATORIUM PARADOXORUM</small></span><a class='pz-door' data-k='special' data-side='r' data-x='1300' href='../special/index.html' style='--c:#5a1f3a;--c2:#f0c27a;left:calc(50% + 1300px)'><span class='pz-sign'><b>특별전시관</b><small>EXPOSITIO MENSIS</small></span><span class='pz-arch'><span class='pz-in'><svg class='pz-globe' viewBox='0 0 100 100'><ellipse cx='50' cy='50' rx='22' ry='32' fill='none' stroke='currentColor' stroke-width='6'/></svg></span></span><span class='pz-cap'>매달 바뀌는 기획전 · 이달 「0의 여행」 <em>들어가기 →</em></span></a><span class='pz-banner' style='--c:#5a1f3a;--c2:#f0c27a;left:calc(50% + 1070px)'><b>특별전시관</b><small>EXPOSITIO MENSIS</small></span><a class='pz-door' data-k='halls' data-side='r' data-x='-1000' href='../halls/index.html' style='--c:#1d3f63;--c2:#e4c58a;left:calc(50% + -1000px)'><span class='pz-sign'><b>세계 수학관</b><small>ATRIA MUNDI</small></span><span class='pz-arch'><span class='pz-in'><span class='pz-mini'><i style='--c:#23577a'></i><i style='--c:#3d3a46'></i><i style='--c:#1f4e79'></i><i style='--c:#b8601c'></i><i style='--c:#9a5a33'></i><i style='--c:#8a5a2b'></i><i style='--c:#2f6b4f'></i></span><svg class='pz-globe' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='none' stroke='currentColor' stroke-width='2'/><ellipse cx='50' cy='50' rx='16' ry='40' fill='none' stroke='currentColor' stroke-width='1.4'/><ellipse cx='50' cy='50' rx='32' ry='40' fill='none' stroke='currentColor' stroke-width='1.2' opacity='.6'/><path d='M10 50H90M16 30H84M16 70H84' stroke='currentColor' stroke-width='1.2' opacity='.6'/></svg></span></span><span class='pz-cap'>여덟 관 · 한국관부터 열립니다 <em>들어가기 →</em></span></a><span class='pz-banner' style='--c:#1d3f63;--c2:#e4c58a;left:calc(50% + -1230px)'><b>세계 수학관</b><small>ATRIA MUNDI</small></span></div>
+            <div class='pz-end'>
+              <p class='pz-end-k'>MATHESIS · ATRIUM MAGNUM</p>
+              <a class='pz-pan main' href='../hall/index.html' style='width:820px'><svg viewBox='0 -70 820 470' aria-hidden='true'><defs><linearGradient id='pt-c-main' x1='0' x2='1'><stop offset='0' stop-color='#cdc4b0'/><stop offset='.5' stop-color='#f1ebdd'/><stop offset='1' stop-color='#b8ae98'/></linearGradient></defs><path d='M-10 30L410.0 -66L830 30Z' fill='#e6dfcf' stroke='#a99f88' stroke-width='2'/><path d='M14 24L410.0 -50L806 24Z' fill='none' stroke='#c6bca6'/><rect x='-10' y='30' width='840' height='58' fill='#ebe4d5' stroke='#a99f88' stroke-width='2'/><rect x='0.0' y='96' width='74.54545454545455' height='300' fill='url(#pt-c-main)'/><rect x='-4.0' y='88' width='82.54545454545455' height='10' fill='#d9d0bd'/><rect x='149.0909090909091' y='96' width='74.54545454545455' height='300' fill='url(#pt-c-main)'/><rect x='145.0909090909091' y='88' width='82.54545454545455' height='10' fill='#d9d0bd'/><rect x='298.1818181818182' y='96' width='74.54545454545455' height='300' fill='url(#pt-c-main)'/><rect x='294.1818181818182' y='88' width='82.54545454545455' height='10' fill='#d9d0bd'/><rect x='447.27272727272725' y='96' width='74.54545454545455' height='300' fill='url(#pt-c-main)'/><rect x='443.27272727272725' y='88' width='82.54545454545455' height='10' fill='#d9d0bd'/><rect x='596.3636363636364' y='96' width='74.54545454545455' height='300' fill='url(#pt-c-main)'/><rect x='592.3636363636364' y='88' width='82.54545454545455' height='10' fill='#d9d0bd'/><rect x='745.4545454545455' y='96' width='74.54545454545455' height='300' fill='url(#pt-c-main)'/><rect x='741.4545454545455' y='88' width='82.54545454545455' height='10' fill='#d9d0bd'/><rect x='-16' y='396' width='852' height='12' fill='#d4cbb6'/></svg><span class='pz-pan-t'>PANTHEON MATHEMATICORUM</span><span class='pz-pan-door'></span><span class='pz-pan-l'><b>수학자 명예의 전당</b><small>위대한 수학자들이 잠든 곳</small></span></a>
+              <a class='pz-pan edu' href='../eduhall/index.html' style='width:420px'><svg viewBox='0 -70 420 470' aria-hidden='true'><defs><linearGradient id='pt-c-edu' x1='0' x2='1'><stop offset='0' stop-color='#cdc4b0'/><stop offset='.5' stop-color='#f1ebdd'/><stop offset='1' stop-color='#b8ae98'/></linearGradient></defs><path d='M-10 30L210.0 -66L430 30Z' fill='#e6dfcf' stroke='#a99f88' stroke-width='2'/><path d='M14 24L210.0 -50L406 24Z' fill='none' stroke='#c6bca6'/><rect x='-10' y='30' width='440' height='58' fill='#ebe4d5' stroke='#a99f88' stroke-width='2'/><rect x='0.0' y='96' width='60.0' height='300' fill='url(#pt-c-edu)'/><rect x='-4.0' y='88' width='68.0' height='10' fill='#d9d0bd'/><rect x='120.0' y='96' width='60.0' height='300' fill='url(#pt-c-edu)'/><rect x='116.0' y='88' width='68.0' height='10' fill='#d9d0bd'/><rect x='240.0' y='96' width='60.0' height='300' fill='url(#pt-c-edu)'/><rect x='236.0' y='88' width='68.0' height='10' fill='#d9d0bd'/><rect x='360.0' y='96' width='60.0' height='300' fill='url(#pt-c-edu)'/><rect x='356.0' y='88' width='68.0' height='10' fill='#d9d0bd'/><rect x='-16' y='396' width='452' height='12' fill='#d4cbb6'/></svg><span class='pz-pan-t'>PANTHEON MAGISTRORUM</span><span class='pz-pan-door'></span><span class='pz-pan-l'><b>수학교육 명예의 전당</b><small>수학을 가르친 스승들</small></span></a>
+            </div>
+            <div class='pz-shaft' style='--x:-380px;--z:-700px'></div><div class='pz-shaft' style='--x:360px;--z:-1500px'></div><div class='pz-shaft' style='--x:-300px;--z:-2300px'></div>
+            <div class='pz-pagoda'><svg viewBox='0 0 300 610' aria-hidden='true'><defs><linearGradient id='pg-s' x1='0' x2='1'><stop offset='0' stop-color='#cfc6b4'/><stop offset='.55' stop-color='#e9e2d2'/><stop offset='1' stop-color='#b3a993'/></linearGradient></defs><rect x='30.0' y='560' width='240' height='40' fill='url(#pg-s)' stroke='#7d7464' stroke-width='1.5'/><path d='M22.0 560h256l-10 -9h-236z' fill='#a39a88' stroke='#6f6757' stroke-width='1.2'/><rect x='40.0' y='511' width='220' height='40' fill='url(#pg-s)' stroke='#7d7464' stroke-width='1.5'/><path d='M32.0 511h236l-10 -9h-216z' fill='#a39a88' stroke='#6f6757' stroke-width='1.2'/><rect x='50.0' y='462' width='200' height='40' fill='url(#pg-s)' stroke='#7d7464' stroke-width='1.5'/><path d='M42.0 462h216l-10 -9h-196z' fill='#a39a88' stroke='#6f6757' stroke-width='1.2'/><rect x='75.0' y='423' width='150' height='30' fill='url(#pg-s)' stroke='#7d7464' stroke-width='1.5'/><path d='M67.0 423h166l-10 -9h-146z' fill='#a39a88' stroke='#6f6757' stroke-width='1.2'/><path d='M89.0 429v20M211.0 429v20' stroke='#8a816f' stroke-width='1.2'/><rect x='80.0' y='384' width='140' height='30' fill='url(#pg-s)' stroke='#7d7464' stroke-width='1.5'/><path d='M72.0 384h156l-10 -9h-136z' fill='#a39a88' stroke='#6f6757' stroke-width='1.2'/><path d='M94.0 390v20M206.0 390v20' stroke='#8a816f' stroke-width='1.2'/><rect x='85.0' y='345' width='130' height='30' fill='url(#pg-s)' stroke='#7d7464' stroke-width='1.5'/><path d='M77.0 345h146l-10 -9h-126z' fill='#a39a88' stroke='#6f6757' stroke-width='1.2'/><path d='M99.0 351v20M201.0 351v20' stroke='#8a816f' stroke-width='1.2'/><rect x='90.0' y='306' width='120' height='30' fill='url(#pg-s)' stroke='#7d7464' stroke-width='1.5'/><path d='M82.0 306h136l-10 -9h-116z' fill='#a39a88' stroke='#6f6757' stroke-width='1.2'/><path d='M104.0 312v20M196.0 312v20' stroke='#8a816f' stroke-width='1.2'/><rect x='95.0' y='267' width='110' height='30' fill='url(#pg-s)' stroke='#7d7464' stroke-width='1.5'/><path d='M87.0 267h126l-10 -9h-106z' fill='#a39a88' stroke='#6f6757' stroke-width='1.2'/><path d='M109.0 273v20M191.0 273v20' stroke='#8a816f' stroke-width='1.2'/><rect x='100.0' y='228' width='100' height='30' fill='url(#pg-s)' stroke='#7d7464' stroke-width='1.5'/><path d='M92.0 228h116l-10 -9h-96z' fill='#a39a88' stroke='#6f6757' stroke-width='1.2'/><path d='M114.0 234v20M186.0 234v20' stroke='#8a816f' stroke-width='1.2'/><rect x='105.0' y='189' width='90' height='30' fill='url(#pg-s)' stroke='#7d7464' stroke-width='1.5'/><path d='M97.0 189h106l-10 -9h-86z' fill='#a39a88' stroke='#6f6757' stroke-width='1.2'/><path d='M119.0 195v20M181.0 195v20' stroke='#8a816f' stroke-width='1.2'/><path d='M150 180v-50' stroke='#8a816f' stroke-width='5'/><circle cx='150' cy='150' r='9' fill='#a39a88'/><circle cx='150' cy='132' r='6' fill='#a39a88'/></svg></div>
+          </div>
+        </div>
+        <canvas class='pz-dust' id='pz-dust' aria-hidden='true'></canvas>
+        <div class='pz-fade' id='pz-fade'></div>
+        <header class='pz-title'>
+          <p class='eyebrow'>Atrium magnum</p>
+          <h2 data-en='Grand Hall'>중앙홀</h2>
+          <p data-en='Every door of MATHESIS opens from this hall.'>여섯 개의 문과 두 전당이 이 홀에 모여 있습니다. 둘러보고, 걸어 들어가, 마음에 드는 문을 여세요.</p>
+        </header>
+        <nav class='pz-hud' aria-label='중앙홀에서 갈 수 있는 곳'>
+          <button type='button' class='pz-walk' data-walk='-1' aria-label='뒤로 걷기'>◀</button>
+          <a class='pz-chip' data-go='stories' href='../stories/index.html' style='--c:#7a1426;--c2:#f2c97d'><i></i>수학사 극장</a><a class='pz-chip' data-go='handson' href='../handson/index.html' style='--c:#2c4a2a;--c2:#e7c879'><i></i>체험관</a><a class='pz-chip' data-go='listen' href='../listen/index.html' style='--c:#2b1d55;--c2:#e9c46a'><i></i>감상실</a><a class='pz-chip' data-go='paradox' href='../paradox/index.html' style='--c:#123d4a;--c2:#7fe3d6'><i></i>Paradox Lab</a><a class='pz-chip' data-go='special' href='../special/index.html' style='--c:#5a1f3a;--c2:#f0c27a'><i></i>특별전시관</a><a class='pz-chip' data-go='halls' href='../halls/index.html' style='--c:#1d3f63;--c2:#e4c58a'><i></i>세계 수학관</a>
+          <a class='pz-chip' data-go='pantheon' href='../hall/index.html' style='--c:#5a4a2a;--c2:#e8d29a'><i></i>명예의 전당</a>
+          <button type='button' class='pz-walk' data-walk='1' aria-label='앞으로 걷기'>▶</button>
+        </nav>
+        <p class='pz-help' aria-hidden='true'>마우스로 둘러보기 · 휠이나 ↑↓ 로 걷기 · 문을 누르면 입장</p>
+      </div>
+      <div class='page'>
+        <h3 class='pz-h'>이 홀에서 갈 수 있는 곳</h3>
+        <div class='pz-cards'><a class='pz-card' href='../rotunda/index.html?view=rotunda' style='--c:#175369'><small>ROTUNDA</small><b>중앙홀 천체관</b><span>정다면체와 입체 지도</span></a><a class='pz-card' href='../stories/index.html' style='--c:#7a1426;--c2:#f2c97d'><small>THEATRUM HISTORIAE</small><b>수학사 극장</b><span>30편의 이야기와 내레이션</span></a><a class='pz-card' href='../handson/index.html' style='--c:#2c4a2a;--c2:#e7c879'><small>OFFICINA MATHEMATICA</small><b>체험관</b><span>손으로 해 보는 수학 · 산가지, 방진, 해시계</span></a><a class='pz-card' href='../listen/index.html' style='--c:#2b1d55;--c2:#e9c46a'><small>AUDITORIUM</small><b>감상실</b><span>MATHESIS의 노래 네 곡</span></a><a class='pz-card' href='../paradox/index.html' style='--c:#123d4a;--c2:#7fe3d6'><small>LABORATORIUM PARADOXORUM</small><b>Paradox Lab</b><span>30가지 역설과 확률 퍼즐</span></a><a class='pz-card' href='../special/index.html' style='--c:#5a1f3a;--c2:#f0c27a'><small>EXPOSITIO MENSIS</small><b>특별전시관</b><span>매달 바뀌는 기획전 · 이달 「0의 여행」</span></a><a class='pz-card' href='../halls/index.html' style='--c:#1d3f63;--c2:#e4c58a'><small>ATRIA MUNDI</small><b>세계 수학관</b><span>여덟 관 · 한국관부터 열립니다</span></a><a class='pz-card' href='../hall/index.html' style='--c:#4a3c22;--c2:#e8d29a'><small>PANTHEON MATHEMATICORUM</small><b>수학자 명예의 전당</b><span>위대한 수학자들의 전당</span></a><a class='pz-card' href='../eduhall/index.html' style='--c:#3c3a22;--c2:#e8d29a'><small>PANTHEON MAGISTRORUM</small><b>수학교육 명예의 전당</b><span>수학을 가르친 스승들의 전당</span></a></div>
+        <footer class='foot' data-foot></footer>
+      </div>
+    </section>
+  </main>
+</div>
+<aside class='insp' id='insp' aria-label='Details' aria-hidden='true'>
+  <div class='insp-top'>
+    <span class='grip' aria-hidden='true'></span>
+    <button class='ibtn' type='button' id='insp-back' disabled data-en='← Back'>← 이전</button>
+    <button class='ibtn' type='button' id='insp-close' data-en='✕ Close'>✕ 닫기</button>
+  </div>
+  <div class='insp-body' id='insp-body'></div>
+</aside>
+<div class='tip' id='tip' role='tooltip'></div>
+<div class='toast' id='toast' role='status' aria-live='polite'></div>
+<nav class='dock' aria-label='빠른 이동' data-en-al='Quick navigation'><a href='../atlas/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 6.5 L9 4.5 L15 6.5 L21 4.5 L21 17.5 L15 19.5 L9 17.5 L3 19.5 Z'/><path d='M9 4.5 V17.5 M15 6.5 V19.5'/></svg><span data-en='Atlas'>지도</span></a><a href='../hall/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 9 L12 4 L21 9'/><path d='M4 9 H20 M6 9 V17 M10 9 V17 M14 9 V17 M18 9 V17 M4 17 H20 M3 20 H21'/></svg><span data-en='Pantheon'>전당</span></a><a href='../chronology/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 12 H21'/><circle cx='6' cy='12' r='1.8'/><circle cx='12' cy='12' r='1.8'/><circle cx='18' cy='12' r='1.8'/><path d='M6 8 V5 M12 16 V19 M18 8 V5'/></svg><span data-en='Timeline'>연대표</span></a><a href='../millennium/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9'/><path d='M9.4 9.6 A2.7 2.7 0 1 1 13.3 12 C12.5 12.4 12 13 12 13.9 V14.4'/><circle cx='12' cy='17.2' r='0.6'/></svg><span data-en='Problems'>난제</span></a><button type='button' data-menu='1'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M4 7 H20 M4 12 H20 M4 17 H20'/></svg><span data-en='Menu'>메뉴</span></button></nav>
+<div class='menu' id='menu' hidden></div>
+<div class='keys' id='keys' hidden></div>
+<button class='totop' id='totop' type='button' hidden aria-label='맨 위로' data-en-al='Back to top'>↑</button>
+<datalist id='names-all'></datalist>
+</div>
+<script src='../assets/data.js'></script>
+<script src='../assets/experience/profiles.js'></script>
+<script src='../assets/experience/dictionary-enrichment.js'></script>
+<script src='../assets/experience/topics-v2.js'></script>
+<script src='../assets/performance.js'></script>
+<script src='../assets/audio-support.js'></script>
+<script src='../assets/app.js?v=mathesis40'></script>
+<script src='../assets/experience/stories.js'></script>
+<script src='../assets/experience/designs.js'></script>
+<script src='../assets/experience/lesson-content.js'></script>
+<script src='../assets/experience/math-motion.js'></script>
+<script src='../assets/experience.js'></script>
+<script src='../assets/experience/navigation.js?v=mathesis40'></script>
+<script src='../assets/experience/ui-upgrade.js'></script>
+<script src='../assets/readability.js'></script>
+</body>
+</html>

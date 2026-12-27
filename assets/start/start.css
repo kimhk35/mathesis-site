@@ -1,0 +1,41 @@
+/* 길잡이 · 흥미에 따라 걸어갈 길을 고르는 곳 */
+.st-hero{ position:relative; overflow:hidden; padding:40px 40px 34px; border-radius:28px; color:#f6f1e6;
+  background:radial-gradient(60% 120% at 100% 0%, rgba(231,200,121,.35), transparent 60%), radial-gradient(50% 80% at 0% 100%, rgba(122,20,38,.45), transparent 70%), linear-gradient(135deg, #0f2230, #1d3f63); }
+.st-hero .k{ margin:0; font:600 13px/1 'IBM Plex Mono', monospace; letter-spacing:.26em; color:#e7c879; }
+.st-hero h2{ margin:10px 0 8px; font:700 clamp(36px, 5.4vw, 60px)/1.12 'Noto Serif KR', serif; color:#fff; }
+.st-hero p{ margin:0; max-width:760px; font-size:19px; line-height:1.75; color:rgba(246,241,230,.88); }
+.st-quick{ display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+.st-quick button{ font:inherit; font-size:16px; font-weight:600; padding:11px 18px; border-radius:999px; cursor:pointer; color:#1b1408; background:#e7c879; border:0; }
+.st-quick button.alt{ color:#fff; background:rgba(255,255,255,.12); border:1px solid rgba(231,200,121,.5); }
+.st-h{ display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:36px 0 14px; font:700 24px/1.3 'Noto Serif KR', serif; }
+.st-h span{ font:600 14px/1 'IBM Plex Mono', monospace; color:var(--accent); }
+.st-h small{ font:500 15px/1 'IBM Plex Sans KR', sans-serif; color:var(--ink-3); }
+.st-who{ display:flex; flex-wrap:wrap; gap:10px; }
+.st-chip{ font:inherit; font-size:17px; padding:10px 20px; border-radius:999px; border:1px solid var(--line); background:var(--surface); color:var(--ink); cursor:pointer; }
+.st-chip[aria-pressed='true']{ background:var(--accent); color:var(--bg, #fff); border-color:var(--accent); font-weight:700; }
+.st-int{ display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:12px; }
+.st-card{ display:grid; gap:6px; justify-items:start; text-align:left; padding:20px 20px 18px; border-radius:20px; border:1px solid var(--line); background:var(--surface); color:var(--ink); font:inherit; cursor:pointer; transition:transform .2s, border-color .2s, background .2s; }
+.st-card:hover{ transform:translateY(-3px); border-color:var(--accent); }
+.st-card i{ font-style:normal; display:grid; place-items:center; width:44px; height:44px; border-radius:14px; font-size:22px; background:color-mix(in srgb, var(--accent) 16%, transparent); color:var(--accent); }
+.st-card b{ font:700 20px/1.3 'Noto Serif KR', serif; } .st-card small{ font-size:15px; color:var(--ink-2); line-height:1.5; }
+.st-card[aria-pressed='true']{ border-color:var(--accent); background:color-mix(in srgb, var(--accent) 12%, var(--surface)); box-shadow:0 0 0 2px var(--accent) inset; }
+.st-card[aria-pressed='true'] i{ background:var(--accent); color:var(--bg, #fff); }
+.st-route{ margin-top:8px; scroll-margin-top:90px; }
+.st-empty{ padding:24px; border-radius:18px; border:1px dashed var(--line); color:var(--ink-2); font-size:17px; }
+.st-sum{ font-size:17px; font-weight:700; color:var(--accent); margin:0 0 12px; }
+.st-path{ list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+.st-path li{ animation:st-in .45s calc(var(--i) * 70ms) both cubic-bezier(.2,.8,.2,1); }
+@keyframes st-in{ from{ opacity:0; transform:translateY(10px); } }
+.st-path a{ display:grid; grid-template-columns:auto 1fr auto; gap:16px; align-items:center; padding:16px 20px; border-radius:18px; text-decoration:none; color:var(--ink); border:1px solid var(--line); background:var(--surface); transition:border-color .2s, transform .2s; }
+.st-path a:hover{ border-color:var(--accent); transform:translateX(4px); }
+.st-path .n{ display:grid; place-items:center; width:40px; height:40px; border-radius:50%; font:700 18px/1 'IBM Plex Mono', monospace; color:var(--bg, #fff); background:var(--accent); }
+.st-path .tx b{ display:block; font:700 20px/1.3 'Noto Serif KR', serif; } .st-path .tx small{ font-size:15.5px; color:var(--ink-2); }
+.st-path em{ font-style:normal; font-size:15px; font-weight:600; color:var(--accent); white-space:nowrap; }
+.st-go{ display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 0; }
+.st-btn{ display:inline-flex; padding:13px 22px; border-radius:999px; font-size:17px; font-weight:700; text-decoration:none; color:var(--bg, #fff); background:var(--accent); }
+.st-btn.alt{ background:transparent; color:var(--ink); border:1px solid var(--line); }
+@media (max-width:600px){ .st-hero{ padding:28px 22px; } .st-path a{ grid-template-columns:auto 1fr; } .st-path em{ grid-column:2; } }
+@media (prefers-reduced-motion:reduce){ .st-path li{ animation:none; } }
+
+/* 줄바꿈 · 짧은 낱말이 줄 끝에 혼자 남지 않게 */
+p, li, dd, small{ text-wrap:pretty; }

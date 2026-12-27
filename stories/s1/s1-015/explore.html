@@ -1,0 +1,16 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S1-15 가중평균 탐구</title><style>body{background:#faf7ef;color:#173d41;font:18px/1.65 system-ui,sans-serif;margin:auto;padding:24px;max-width:900px}section{background:#fffdf7;padding:22px;border:1px solid #ccd7cb;border-radius:14px;margin:18px 0}h1{font-size:32px}input{width:100%}button{font:inherit;padding:10px 18px;background:#164d4d;color:white;border:0;border-radius:8px}table{border-collapse:collapse;width:100%}th,td{padding:10px;border-bottom:1px solid #bdc9c5;text-align:left}.bar{height:30px;background:#378b82;transition:width .2s}.b{background:#c77d55}output{font-weight:bold}.small{font-size:15px}svg{max-width:100%}@media print{button{display:none}section{break-inside:avoid}}</style>
+<h1>따로 보면 앞서고 합치면 뒤진다</h1><p>틀려서 열린 수학 · 15편 | 분모·집단·구성비·질문을 함께 확인하세요.</p>
+<section><h2>종류별 성공률은 고정</h2><table><tr><th></th><th>쉬운 퍼즐</th><th>어려운 퍼즐</th></tr><tr><th>A</th><td>90%</td><td>30%</td></tr><tr><th>B</th><td>80%</td><td>20%</td></tr></table><p class="small">교육용 가상 비율입니다. 실제 능력·교육효과를 판정하지 않습니다. 슬라이더를 바꾸면 실제 기록이 아니라 그 비중에서의 가중평균을 계산합니다.</p></section>
+<section><label for="a">A의 쉬운 퍼즐 비중 <output id="av"></output></label><input id="a" type="range" min="0" max="100" step="1" value="10">
+<label for="b">B의 쉬운 퍼즐 비중 <output id="bv"></output></label><input id="b" type="range" min="0" max="100" step="1" value="90">
+<p>A 가중평균: <output id="ar"></output></p><div id="abar" class="bar"></div>
+<p>B 가중평균: <output id="br"></output></p><div id="bbar" class="bar b"></div>
+<p id="result" aria-live="polite"></p><p id="formula"></p>
+<button id="reset">원래 비중 10%·90%</button> <button id="common">공통 50%·50%</button></section>
+<section><h2>예상하고 확인하기</h2><ol><li>원래 기록은 A36%, B74%입니다. 각 팀100회였지만 내부 구성비가 다릅니다.</li><li>두 비중을 같게 만들면 왜 A가10%p 앞설까요?</li><li>구성비가 다른데도 A가 앞서는 예를 만드세요.</li><li>비교하려는 질문이 실제 기록인지, 공통비중 비교인지 적으세요.</li></ol><p>90%와30%를 단순평균한60%는 실제 A의 전체 비율이 아니라 공통비중50% 비교입니다.</p><button onclick="window.print()">인쇄</button><p class="small">외부 연결·계정·응답 저장 없음. 원본 S1-15 자막73구간과 학습자료를 바탕으로 제작.</p></section>
+<script>
+const $=id=>document.getElementById(id);
+function calc(a,b){if(!Number.isFinite(a)||!Number.isFinite(b)||a<0||a>100||b<0||b>100)throw Error('비중 범위');return {A:30+.6*a,B:20+.6*b};}
+function render(){const a=+$('a').value,b=+$('b').value,r=calc(a,b);$('av').textContent=a+'%';$('bv').textContent=b+'%';$('ar').textContent=r.A.toFixed(1)+'%';$('br').textContent=r.B.toFixed(1)+'%';$('abar').style.width=r.A+'%';$('bbar').style.width=r.B+'%';let d=r.A-r.B;$('result').textContent=Math.abs(d)<1e-9?'두 가중평균이 같습니다.':(d>0?'A':'B')+'가 '+Math.abs(d).toFixed(1)+'%p 높습니다.';$('formula').textContent='A=30+0.6×'+a+' , B=20+0.6×'+b+' (%)';}
+$('a').addEventListener('input',render);$('b').addEventListener('input',render);$('reset').onclick=()=>{$('a').value=10;$('b').value=90;render();};$('common').onclick=()=>{$('a').value=50;$('b').value=50;render();};render();
+</script></html>

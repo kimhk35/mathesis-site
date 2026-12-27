@@ -1,0 +1,23 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>부분합과 수렴</title>
+<style>body{max-width:920px;margin:auto;padding:24px;font:18px/1.8 system-ui,sans-serif;background:#faf7ef;color:#17363b}h1{font-size:29px}input,button{font:inherit;padding:7px}svg{width:100%;height:auto;background:#f0ecdf}aside{border-left:4px solid #b47b35;padding:12px}label{display:block}#report{font-weight:bold}</style>
+<h1>끝없이 더해도 연속성은 남을까?</h1><p>S<sub>n</sub>(x)=1−x<sup>n</sup> (0≤x≤1). 초록은 부분합, 갈색 점선은 점별 극한입니다. 끝점1에서의 극한값은0이며 위쪽 빈 원은 함수값이 아닙니다.</p>
+<label>부분합 단계 n: <input id="n" type="range" min="1" max="100" value="10"><output id="nv">10</output></label>
+<label>고정할 점 x (0~1): <input id="x" type="number" min="0" max="1" step="0.001" value="0.9"></label>
+<button id="update">값 비교하기</button><svg id="graph" viewBox="0 0 900 410" role="img" aria-label="부분합과 점별 극한, 고정점 및 움직이는 점"></svg>
+<p id="report" aria-live="polite"></p><p id="moving"></p><p id="bound"></p>
+<h2>예상 → 관찰 → 설명</h2><ol><li>x=0.5를 고정하고 n을 늘려 보세요. x=1에서도 같은가요?</li><li>n이 커질 때도 주황 점의 높이가1/4인 이유는?</li><li>n=21과22에서 [0,0.9] 전체의 오차 상한을 비교하세요.</li></ol>
+<aside>움직이는 점 x<sub>n</sub>=(3/4)<sup>1/n</sup>&lt;1에서 오차는 정확히3/4입니다. 모든 양의 정수 n에 대한 이 식이 균등수렴 실패의 근거입니다. 샘플 그래프만 보고 증명했다고 하지 않습니다. 현대 학습 예시이며 코시 원문 예시의 재현이 아닙니다.</aside>
+<script>
+function partial(n,x){return 1-Math.pow(x,n)}
+function limitAt(x){return x===1?0:1}
+function movingPoint(n){return Math.pow(.75,1/n)}
+function render(){let n=Number(document.getElementById('n').value),x=Number(document.getElementById('x').value);if(!Number.isFinite(x)||x<0||x>1){document.getElementById('report').textContent='x는0~1 사이여야 합니다.';return}document.getElementById('nv').textContent=n;
+let v=partial(n,x),lim=limitAt(x),xm=movingPoint(n),bound=Math.pow(.9,n);
+document.getElementById('report').textContent='고정점 x='+x+': Sₙ(x)='+v.toFixed(6)+', 극한값='+lim+', 오차='+Math.abs(v-lim).toFixed(6);
+document.getElementById('moving').textContent='움직이는 점 xₙ≈'+xm.toFixed(6)+': Sₙ(xₙ)=1/4, 극한값1, 오차3/4 (정확한 값).';
+document.getElementById('bound').textContent='[0,0.9] 전체 오차 상한0.9ⁿ≈'+bound.toFixed(6)+(bound<.1?' < 0.1: 이 단계 이후 공통 기준 충족':' ≥ 0.1: 기준 미충족');
+const X=a=>70+760*a,Y=a=>340-280*a;let pts=Array.from({length:801},(_,i)=>{let a=i/800;return X(a)+','+Y(partial(n,a))}).join(' ');
+document.getElementById('graph').innerHTML='<line x1="70" y1="340" x2="830" y2="340" stroke="#82928a"/><line x1="70" y1="60" x2="830" y2="60" stroke="#b27a32" stroke-dasharray="7 6"/><polyline points="'+pts+'" fill="none" stroke="#287b6d" stroke-width="3"/><circle cx="830" cy="60" r="7" fill="#faf7ef" stroke="#b27a32" stroke-width="3"/><circle cx="830" cy="340" r="6" fill="#b27a32"/><circle cx="'+X(x)+'" cy="'+Y(v)+'" r="7" fill="#417baf"/><circle cx="'+X(xm)+'" cy="'+Y(.25)+'" r="7" fill="#cf7138"/><text x="70" y="385">x=0</text><text x="790" y="385">x=1</text><text x="30" y="65">1</text><text x="30" y="345">0</text>';
+}
+document.getElementById('n').oninput=render;document.getElementById('update').onclick=render;render();
+</script></html>

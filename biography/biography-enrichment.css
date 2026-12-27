@@ -1,0 +1,11 @@
+/* Add after the original biography.css. */
+.bio-prize-number{font-family:MathesisLocal,var(--sans)!important;font-size:9px!important;letter-spacing:-.04em;line-height:1.55;overflow-wrap:anywhere}
+.bio-section h4{font-size:16px;line-height:1.6;margin:22px 0 12px;font-weight:600}.bio-section h4:first-child{margin-top:0}.bio-section h5{font-size:12px;color:var(--accent);margin:16px 0 8px;font-weight:500}
+.bio-section .bio-section-sources{font-size:11px;color:var(--ink-3);line-height:1.8;margin:15px 0 0}.bio-section-sources a{color:var(--ink-3)}
+.bio-section details{border-left:2px solid var(--line);padding:0 0 0 15px;margin:15px 0}.bio-section details summary{cursor:pointer;color:var(--accent);font-size:12px;line-height:1.8}.bio-section details[open] summary{margin-bottom:12px}
+.bio-timeline ol{padding:0;margin:16px 0;list-style:none}.bio-timeline li{display:grid;grid-template-columns:85px minmax(0,1fr);gap:14px;margin:15px 0}.bio-timeline li>strong{font-size:12px;color:var(--accent);line-height:1.9}.bio-timeline li p{font-size:13px;line-height:1.8}
+.bio-theorems,.bio-research-list{list-style:none;padding:0;display:grid;gap:24px}.bio-theorems>li,.bio-research-list>li{border-top:1px solid var(--line);padding-top:21px}.bio-theorems>li:first-child,.bio-research-list>li:first-child{border-top:0;padding-top:0}.bio-research-list{margin:20px 0}.bio-formula{font-family:var(--mono);color:var(--accent);padding:13px 17px;background:var(--surface);border-radius:4px;overflow-wrap:anywhere}
+.bio-award-explanations{margin-top:23px;padding:22px 24px;border:1px solid var(--accent-line);border-radius:5px}.bio-work-reading{margin-top:16px}.bio-work-reading p{font-size:14px!important}.bio-reading-question{border-left:2px solid var(--accent);padding-left:17px;color:var(--ink-2)}
+@media(max-width:450px){.bio-timeline li{grid-template-columns:65px minmax(0,1fr);gap:9px}.bio-award-explanations{padding:17px}.bio-section h4{font-size:15px}}
+@media print{.bio-section details{break-inside:auto}.bio-section-sources{font-size:8pt!important}.bio-research-list>li,.bio-theorems>li{break-inside:auto}.bio-award-explanations{background:none;border-color:#aaa}.bio-formula{background:none;color:#222}}
+

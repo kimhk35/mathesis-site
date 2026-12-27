@@ -1,0 +1,22 @@
+(()=>{'use strict';
+const A=window.Mathesis;if(!A)return;
+const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ERA_TEXT=[
+['측량과 계산의 경험을 넘어 왜 성립하는지 논증하는 문화가 자랐습니다. 탈레스와 피타고라스 학파의 전승에서 플라톤과 아리스토텔레스의 논증과 교육론으로 이어집니다. 당시의 성과는 여러 공동체가 축적한 지식과 함께 읽어야 합니다.','Geometry became a subject of argument and proof as well as measurement. Traditions associated with Thales and the Pythagoreans were followed by Plato and Aristotle’s ideas about reasoning and education.'],
+['알렉산드리아를 비롯한 학문 중심지에서 앞선 기하학을 체계화했습니다. 유클리드의 원론과 아르키메데스의 넓이와 부피 연구가 대표적입니다. 천문학과 지리학 및 수론도 함께 발전했습니다.','Scholars in centres such as Alexandria organised earlier geometry. Euclid’s Elements and Archimedes’ work on area and volume are central examples alongside developments in astronomy and number theory.'],
+['인도의 자리값 계산과 대수 연구가 이슬람 세계의 번역과 연구 활동과 만나 널리 전해졌습니다. 중국과 한국 및 일본에서도 산학의 문제 해결 전통이 이어졌습니다. 이 구간은 유럽의 중세와 같은 시간대에 전개된 여러 지역의 수학을 함께 묶은 것입니다.','Place-value calculation and algebra developed in India and were studied and transmitted in the Islamic world. East Asian mathematical traditions also flourished. This period groups parallel developments in several regions.'],
+['인쇄술과 교역의 확대 속에서 계산 지식과 수학서가 더 널리 유통되었습니다. 유럽에서는 삼차방정식과 사차방정식의 해법을 둘러싼 연구가 활발해졌고 대수 기호도 점차 정리되었습니다.','Printing and trade widened the circulation of mathematical books and computational methods. European work on cubic and quartic equations accompanied the gradual development of algebraic notation.'],
+['운동과 천체 현상을 설명하려는 문제가 새로운 수학을 이끌었습니다. 좌표로 곡선을 다루는 해석기하가 자리 잡았고 미적분이 변화율과 누적량을 연결했습니다. 확률 연구도 게임과 의사결정 문제에서 성장했습니다.','Problems of motion and astronomy stimulated analytic geometry and calculus. Rates of change and accumulation became closely linked. Probability also grew through problems of games and decisions.'],
+['미적분의 방법이 미분방정식과 역학 및 천문학으로 확장되었습니다. 오일러와 라그랑주 등의 연구는 함수와 계산 기법을 풍부하게 했습니다. 오늘날 사용하는 기호와 분석 방법의 상당 부분이 이 과정에서 정리되었습니다.','Calculus expanded into differential equations and mathematical physics. Euler and Lagrange developed methods and notation that helped establish analysis as a broad mathematical discipline.'],
+['극한과 연속 및 수렴의 조건을 더 분명하게 다루려는 노력이 커졌습니다. 비유클리드 기하는 평행선 공준에 대한 생각을 바꾸었고 대수방정식 연구는 군의 개념으로 이어졌습니다. 계산 결과뿐 아니라 성립 조건이 중요해졌습니다.','Mathematicians clarified limits and convergence while non-Euclidean geometry challenged familiar assumptions. Work on equations led toward group theory and greater attention to the conditions of a result.'],
+['집합과 군 및 위상처럼 여러 대상에 공통된 구조가 연구의 중심으로 떠올랐습니다. 무한집합과 공리계 및 논리의 문제도 본격적으로 다루었습니다. 구체적인 계산을 넘어 수학의 대상과 기초를 다시 묻던 시기입니다.','Sets and abstract structures became central subjects. Mathematicians investigated infinite sets and axiomatic foundations as well as algebraic and topological structures.'],
+['추상대수와 위상수학 및 해석학이 활발히 연결되었습니다. 확률과 정보이론 및 계산 이론은 새로운 응용을 열었습니다. 학문 공동체와 연구 기관의 확대 속에서 국제적인 협력도 커졌습니다.','Algebra and topology interacted with analysis. Probability and theories of information and computation opened new applications while international mathematical research expanded.'],
+['여러 분야를 연결하는 방법과 컴퓨터를 활용한 연구가 함께 발전하고 있습니다. 오랜 난제의 해결과 새로운 추측이 이어지며 수학교육에서도 학습자의 사고와 참여를 더 다양하게 탐구합니다. 진행 중인 연구의 결론은 발표 시점과 검증 상태를 함께 살펴야 합니다.','Research increasingly connects fields and uses computation. Long-standing problems continue to inspire new methods. Current claims need to be read with attention to their publication and verification status.']
+];
+function guide(index){const era=A.eras[index];if(!era)return '';return `<p class='mx-era-kicker'>${E(A.eraRange(index).replace(/[,·]/g,' '))}</p><h3>${E(A.eraName(index))}</h3><p>${E(A.L(...ERA_TEXT[index]))}</p>`;}
+function refresh(){
+ document.querySelectorAll('.pd-eh').forEach(h=>{const m=h.id.match(/pd-e(\d+)/);if(!m||h.querySelector('.mx-era-summary'))return;const p=document.createElement('p');p.className='mx-era-summary';p.textContent=A.L(...ERA_TEXT[+m[1]]);h.append(p)});
+ document.querySelectorAll('.era-rib').forEach(nav=>{if(nav.nextElementSibling?.classList.contains('mx-era-guide'))return;const box=document.createElement('section');box.className='mx-era-guide';box.setAttribute('aria-label',A.L('시대별 배경 설명','Historical context'));box.innerHTML=guide(0);nav.after(box);nav.addEventListener('click',e=>{const b=e.target.closest('[data-erajump]');if(!b)return;const m=b.dataset.erajump.match(/pd-e(\d+)/);if(m)box.innerHTML=guide(+m[1]);});});
+}
+if(A.page==='people'){refresh();new MutationObserver(refresh).observe(document.querySelector('#pd-list'),{childList:true});}
+})();

@@ -1,0 +1,42 @@
+/* 수학사 확장 자료실 · 시리즈 탭, 편 카드, 한 편 보기 */
+.ex-lead{ color:var(--ink-2); font-size:var(--fs-base); line-height:var(--lh-body); max-width:760px; }
+.ex-tabs{ display:flex; flex-wrap:wrap; gap:var(--s-2); margin:var(--s-4) 0; }
+.ex-tab{ padding:8px 16px; border:1px solid var(--line); border-radius:var(--r-pill); background:var(--surface); color:var(--ink); text-decoration:none; font-size:var(--fs-sm); }
+.ex-tab small{ color:var(--ink-3); }
+.ex-tab[aria-current]{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); font-weight:600; }
+.ex-tab[aria-current] small{ color:inherit; }
+.ex-desc{ color:var(--ink-2); font-size:var(--fs-sm); line-height:var(--lh-body); }
+.ex-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:var(--s-4); margin:var(--s-4) 0 var(--s-7); }
+.ex-card{ display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line); border-radius:var(--r-card); overflow:clip; color:var(--ink); text-decoration:none; box-shadow:var(--e1); }
+.ex-card:hover{ border-color:var(--accent-line); }
+.ex-card img{ display:block; width:100%; aspect-ratio:3/4; object-fit:cover; object-position:top; background:var(--surface-2); }
+.ex-noimg{ display:grid; place-items:center; aspect-ratio:3/4; background:var(--surface-2); color:var(--ink-3); font-family:var(--serif-ko); font-size:40px; }
+.ex-cap{ padding:10px 12px; font-size:var(--fs-sm); line-height:1.45; }
+.ex-cap b{ color:var(--accent); margin-right:4px; }
+.ex-play{ font-style:normal; color:var(--accent); font-size:11px; }
+.ex-btns{ display:flex; flex-wrap:wrap; gap:var(--s-2); margin:var(--s-2) 0 var(--s-4); }
+.ex-btn{ display:inline-flex; align-items:center; gap:6px; min-height:var(--h-sm); padding:0 14px; border-radius:var(--r-pill); border:1px solid var(--line); background:var(--surface-2); color:var(--ink); font-size:var(--fs-xs); text-decoration:none; }
+.ex-btn small{ color:var(--ink-3); }
+.ex-btn:hover{ border-color:var(--accent-line); }
+.ex-btn.pri{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); font-weight:600; }
+.ex-btn.pri small{ color:inherit; opacity:.8; }
+.ex-one{ max-width:900px; margin:var(--s-4) 0 var(--s-7); scroll-margin-top:calc(var(--hdr) + 16px); }
+.ex-back a{ color:var(--accent); text-decoration:none; font-size:var(--fs-sm); }
+.ex-one h3{ font-family:var(--serif-ko); font-size:var(--fs-xl); margin:var(--s-2) 0 var(--s-4); }
+.ex-one h3 b{ color:var(--accent); }
+.ex-one h4{ font-size:var(--fs-base); margin:var(--s-5) 0 var(--s-2); }
+.ex-vid{ margin:0 0 var(--s-4); }
+.ex-vid video{ display:block; width:100%; background:#000; border-radius:var(--r-card); }
+.ex-vid figcaption{ margin-top:6px; color:var(--ink-3); font-size:var(--fs-xs); }
+.ex-vid figcaption a{ color:var(--accent); }
+.ex-gifs{ display:flex; flex-wrap:wrap; gap:var(--s-3); margin:var(--s-4) 0; }
+.ex-gifs img{ max-width:100%; height:auto; border-radius:var(--r-sm); border:1px solid var(--line); }
+.ex-pn{ display:flex; justify-content:space-between; gap:var(--s-2); margin-top:var(--s-6); flex-wrap:wrap; }
+/* 방 첫 화면의 안내 띠 */
+.ex-entry{ margin:36px auto; padding:26px 30px; max-width:1200px; border:1px solid var(--accent-line, #bba270); border-radius:16px; background:var(--surface, #142534); color:var(--ink, #f5ead1); }
+.ex-entry h2{ margin:4px 0 8px; font-family:var(--serif-ko); font-size:26px; }
+.ex-entry p{ margin:0 0 14px; line-height:1.8; }
+.ex-entry .ex-btns{ margin:0; }
+@media (max-width:640px){
+  .ex-grid{ grid-template-columns:repeat(2,1fr); gap:var(--s-3); }
+}

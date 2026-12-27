@@ -1,0 +1,142 @@
+<!doctype html>
+<html data-wing="app" data-room="app" data-preview="museum" lang='ko'>
+<head><meta name="mathesis-release" content="4.0">
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'>
+<meta http-equiv='Content-Security-Policy' content='default-src &#39;self&#39;; script-src &#39;self&#39; &#39;sha256-eQStb6p/VjOM41rlNMpoBSamuSVRui6OAY5ITXloIqM=&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com data:; img-src &#39;self&#39; https://kimhk35.github.io data: blob:; media-src &#39;self&#39; https://github.com https://release-assets.githubusercontent.com https://raw.githubusercontent.com https://objects.githubusercontent.com data: blob:; connect-src &#39;self&#39; https://raw.githubusercontent.com https://kimhk35.github.io; worker-src &#39;self&#39; blob:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;'><script src="../assets/github-files.js"></script>
+<meta name='referrer' content='strict-origin-when-cross-origin'>
+<title>앱 설치 · MATHESIS 4.0</title>
+<meta name='description' content='MATHESIS를 안드로이드 앱이나 홈 화면 앱으로 설치하는 방법'>
+<meta name='theme-color' content='#0b0e14' media='(prefers-color-scheme: dark)'>
+<meta name='theme-color' content='#f6f3ec' media='(prefers-color-scheme: light)'>
+<meta property='og:title' content='앱 설치 · MATHESIS 4.0'>
+<meta property='og:description' content='MATHESIS를 안드로이드 앱이나 홈 화면 앱으로 설치하는 방법'>
+<meta property='og:type' content='website'>
+<link rel='icon' href='../assets/favicon.svg' type='image/svg+xml'>
+<link rel="stylesheet" href="../exhibit/type/local.css">
+<script>(function(){var t=null;try{t=localStorage.getItem('mathesis-theme')}catch(e){}if(!t){try{var m=/mathesis-theme=(light|dark)/.exec(window.name||'');if(m)t=m[1]}catch(e){}}if(t==='light'||t==='dark')document.documentElement.setAttribute('data-mtheme',t)})()</script>
+<link rel='stylesheet' href='../assets/site.css'>
+<link rel='stylesheet' href='../assets/experience.css'>
+<link rel='stylesheet' href='../assets/experience/ui-upgrade.css'>
+<meta name='application-version' content='4.0'>
+<link rel='stylesheet' href='../assets/readability.css'>
+<link rel='stylesheet' href='../assets/app-page.css'>
+<link rel='stylesheet' href='../assets/performance.css'>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/app-icons/apple-touch-icon.png">
+<script src="../assets/app-install.js" defer></script>
+<link rel="stylesheet" href="../exhibit/materials.css"><link rel="stylesheet" href="../exhibit/museum.css"><link rel="stylesheet" href="../exhibit/salon.css"><script src="../exhibit/before.js"></script><script defer src="../exhibit/catalog.js"></script><script defer src="../exhibit/salon.js"></script><script defer src="../exhibit/museum.js"></script>
+</head>
+<body>
+<div id='page' data-page='app' data-root='../' data-title='앱 설치 · MATHESIS 4.0|Install the app · MATHESIS 4.0'>
+<a class='skip' href='#main' data-en='Skip to content'>본문으로 건너뛰기</a>
+<canvas id='bg' aria-hidden='true'></canvas>
+
+<div id='app'>
+  <header class='top' id='top'>
+    <div class='top-in'>
+      <a class='brand' href='../index.html' aria-label='MATHESIS 수학사 아틀라스 첫 화면' data-en-al='MATHESIS home'>
+        <svg viewBox='0 0 32 32' aria-hidden='true'><circle cx='12' cy='18' r='8'/><circle cx='20' cy='18' r='8'/><path d='M12 18 L20 18 L16 11.07 Z'/></svg>
+        <span class='brand-t'><span class='brand-en'>MATHESIS <small class='mx-version' aria-label='버전 4.0'>v4.0</small></span><span class='brand-ko' data-en='An Atlas of Mathematical Lineage'>수학사 아틀라스</span></span>
+      </a>
+      <div class='search'>
+        <svg class='ico' viewBox='0 0 16 16' aria-hidden='true'><circle cx='7' cy='7' r='5'/><path d='M11 11 L14.5 14.5'/></svg>
+        <label class='sr' for='q' data-en='Search mathematicians, theorems, works and units'>수학자, 정리, 저작, 단원 검색</label>
+        <input id='q' type='search' placeholder='수학자 · 정리 · 난제 · 단원 찾기' data-en-ph='Search people, theorems…' autocomplete='off' spellcheck='false'>
+        <kbd>/</kbd>
+        <div class='results' id='results' hidden></div>
+      </div>
+      <div class='tools'>
+        <div class='seg lang' role='group' aria-label='Language'><button type='button' data-lang='ko'>KO</button><button type='button' data-lang='en'>EN</button></div>
+        <div class='snd'>
+          <button class='ibtn snd-btn' type='button' id='snd-btn' aria-expanded='false' aria-controls='snd-pop'><span class='eqz' aria-hidden='true'><i></i><i></i><i></i><i></i></span></button>
+          <div class='snd-pop' id='snd-pop' hidden>
+            <p class='snd-h' data-en='Sound'>소리</p>
+            <p class='snd-now' id='snd-now' aria-live='polite'></p>
+            <label class='sw-row' for='snd-music'><span data-en='Background music'>배경 음악</span><input type='checkbox' id='snd-music'><i aria-hidden='true'></i></label>
+            <label class='sw-row' for='snd-sfx'><span data-en='Click sounds'>효과음</span><input type='checkbox' id='snd-sfx'><i aria-hidden='true'></i></label>
+            <label class='sw-row' for='snd-narr' id='snd-narr-row'><span data-en='Entrance narration'>입장 내레이션</span><input type='checkbox' id='snd-narr'><i aria-hidden='true'></i></label>
+            <label class='vol-row' for='snd-vol'><span data-en='Volume'>음량</span><input type='range' id='snd-vol' min='0' max='100' step='5'></label>
+            <p class='snd-note' data-en='Music and sounds are synthesised live in your browser, and each part of the site has music of its own. The entrance and the two Pantheons are narrated aloud. If the browser pauses the music on a new page, it resumes with your first click. Press M to toggle.'>음악과 효과음은 브라우저에서 바로 합성되며, 메뉴마다 어울리는 음악이 따로 흐릅니다. 입구와 두 명예의 전당에서는 내레이션이 함께 나옵니다. 새 페이지에서 브라우저가 음악을 멈추면 첫 클릭과 함께 다시 흐릅니다. M 키로 켜고 끌 수 있습니다.</p>
+          </div>
+        </div>
+        <button class='ibtn theme' type='button' id='theme-btn' data-theme-t='1'>☾</button>
+        <button class='ibtn menu-btn' type='button' data-menu='1' aria-label='전체 메뉴' data-en-al='Menu'>☰</button>
+      </div>
+    </div>
+    <nav class='nav' aria-label='Sections'><a class='tab' data-portrait-gallery='1' href='../gallery/index.html' data-en='Portrait gallery'>초상 갤러리</a><span class='ng' data-en='People'>사람과 계보</span><a class='tab' href='../atlas/index.html' data-en='Atlas'>수학의 지도</a><a class='tab' href='../world/index.html' data-en='World map'>세계 지도</a><a class='tab' href='../hall/index.html' data-en='Pantheon'>명예의 전당</a><a class='tab' href='../lineage/index.html' data-en='Lineage'>계보도</a><a class='tab' href='../threads/index.html' data-en='Threads'>계보 이야기</a><a class='tab' href='../people/index.html' data-en='People'>인물 사전</a><span class='ng' data-en='Knowledge'>지식</span><a class='tab' href='../chronology/index.html' data-en='Chronology'>연대표</a><a class='tab' href='../today/index.html' data-en='On this day'>오늘의 수학사</a><a class='tab' href='../fields/index.html' data-en='Fields'>분야 · 과학기술</a><a class='tab' href='../theorems/index.html' data-en='Theorems'>위대한 정리</a><a class='tab' href='../millennium/index.html' data-en='Millennium'>7대 난제</a><a class='tab' href='../works/index.html' data-en='Works'>저작</a><span class='ng' data-en='Ideas & teaching'>사상과 교육</span><a class='tab' href='../philosophy/index.html' data-en='Foundations'>수학철학</a><a class='tab' href='../education/index.html' data-en='Education'>수학교육 계보</a><a class='tab' href='../eduhall/index.html' data-en='Educators’ Pantheon'>수학교육 명예의 전당</a><a class='tab' href='../school/index.html' data-en='School'>학교수학</a><span class='ng' data-en='More'>더 보기</span><a class='tab' href='../prizes/index.html' data-en='World prizes'>세계 수학상</a><a class='tab' href='../stories/index.html'>수학사 극장</a><a class='tab' href='../paradox/index.html'>Paradox Lab</a><a class='tab' href='../duel/index.html' data-en='Duel'>수학자의 결투</a><a class='tab' href='../teacher-guide/index.html'>교사용 설명서</a><a class='tab' href='../explore/index.html' data-en='Explore'>탐구</a><a class='tab' href='../stats/index.html' data-en='Atlas in numbers' aria-current='page'>아틀라스 통계</a><a class='tab' href='../atelier/index.html' data-en='Atelier'>공방</a><a class='tab' href='../manual/index.html' data-en='User guide'>사용설명서</a><a class='tab' href='../sitemap/index.html' data-en='Site map'>사이트맵</a><a class='tab' href='../about/index.html' data-en='About'>소개</a></nav>
+    <div class='progress' id='progress' aria-hidden='true'></div>
+  </header>
+  <main id='main' tabindex='-1'>
+    <section class='view' id='v-app'>
+      <div class='page'>
+        <div class='vh'><p class='eyebrow'>Instrumentum</p><h2>MATHESIS 앱 설치</h2><p>휴대폰 홈 화면에서 바로 열고 전체 화면으로 수학사 극장과 Paradox Lab을 보세요.</p></div>
+        <div class='app-wrap'>
+<div class='app-inapp' id='app-inapp' hidden>이미 MATHESIS 앱으로 보고 계세요. 따로 설치하지 않아도 됩니다.</div>
+<section class='app-hero' id='app-hero'>
+<img src='../assets/app-icons/icon-192.png' alt='' width='104' height='104'>
+<div><p class='k'>ANDROID APP · v1.0.0</p><h3>MATHESIS 안드로이드 앱</h3>
+<p class='meta'>APK 파일 1.2MB · 안드로이드 5.0 이상 · 인터넷 연결 필요<br>사이트 내용이 바뀌면 앱에도 바로 반영됩니다.</p></div>
+<a class='app-dl' href='../download/MATHESIS.apk' download='MATHESIS.apk' type='application/vnd.android.package-archive'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M12 4v11M7 10l5 5 5-5M5 20h14'/></svg>APK 내려받기</a>
+</section>
+<div class='app-grid'>
+<section class='app-card' id='app-android'><span class='tag'>ANDROID</span><h3>안드로이드 휴대폰·태블릿</h3><p class='sub'>처음 한 번만 아래 순서대로 하면 됩니다.</p>
+<ol class='app-steps'>
+<li><span><b>위의 'APK 내려받기'를 누릅니다</b><small>'파일을 다운로드할까요?'라고 물으면 '다운로드'를 누르세요.</small></span></li>
+<li><span><b>'출처를 알 수 없는 앱'을 허용합니다</b><small>설치를 누르면 '보안을 위해 이 출처의 앱을 설치할 수 없음'이 뜰 수 있어요. '설정'을 눌러 '이 출처 허용'을 켜고 뒤로 돌아오세요.</small></span></li>
+<li><span><b>'설치'를 누르고 '열기'를 누릅니다</b><small>Play 프로텍트가 '검사'를 권하면 검사 후 설치하거나 '그래도 설치'를 누르세요. 홈 화면에 MATHESIS 아이콘이 생깁니다.</small></span></li>
+</ol></section>
+<section class='app-card' id='app-ios'><span class='tag'>iPHONE</span><h3>아이폰·아이패드</h3><p class='sub'>APK는 안드로이드 전용이에요. 아이폰은 홈 화면 앱으로 설치합니다.</p>
+<ol class='app-steps'>
+<li><span><b>사파리(Safari)로 이 사이트를 엽니다</b><small>다른 브라우저라면 주소를 복사해 사파리에서 여세요.</small></span></li>
+<li><span><b>아래쪽 공유 버튼(□↑)을 누릅니다</b></span></li>
+<li><span><b>'홈 화면에 추가'를 누르고 '추가'를 누릅니다</b><small>홈 화면의 MATHESIS 아이콘으로 앱처럼 열 수 있어요.</small></span></li>
+</ol></section>
+<section class='app-card' id='app-pc'><span class='tag'>PC</span><h3>컴퓨터에서 보고 계신다면</h3><p class='sub'>휴대폰 카메라로 QR 코드를 찍으면 이 페이지가 휴대폰에서 열려요.</p>
+<div class='app-qr'><svg class="app-qr-svg" viewBox="0 0 33 33" role="img" aria-label="앱 설치 페이지로 가는 QR 코드" shape-rendering="crispEdges"><rect width="33" height="33" fill="#fff"/><path d="M2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM20 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM27 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM2 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM24 3h1v1h-1zM30 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM19 4h1v1h-1zM20 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM30 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM27 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM22 7h1v1h-1zM24 7h1v1h-1zM30 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM25 8h1v1h-1zM26 8h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM14 9h1v1h-1zM16 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM25 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM30 10h1v1h-1zM2 11h1v1h-1zM6 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM20 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM28 11h1v1h-1zM29 11h1v1h-1zM30 11h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM12 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM19 12h1v1h-1zM24 12h1v1h-1zM25 12h1v1h-1zM30 12h1v1h-1zM2 13h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM22 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM13 14h1v1h-1zM15 14h1v1h-1zM17 14h1v1h-1zM19 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM29 14h1v1h-1zM4 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM19 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM30 15h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM8 16h1v1h-1zM9 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM30 16h1v1h-1zM3 17h1v1h-1zM6 17h1v1h-1zM7 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM29 17h1v1h-1zM30 17h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM29 18h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM4 19h1v1h-1zM7 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM13 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM24 19h1v1h-1zM25 19h1v1h-1zM26 19h1v1h-1zM27 19h1v1h-1zM29 19h1v1h-1zM30 19h1v1h-1zM5 20h1v1h-1zM7 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM13 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM28 20h1v1h-1zM30 20h1v1h-1zM5 21h1v1h-1zM6 21h1v1h-1zM9 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM22 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM22 22h1v1h-1zM23 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM30 22h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM15 23h1v1h-1zM16 23h1v1h-1zM17 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM26 23h1v1h-1zM30 23h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM7 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM14 24h1v1h-1zM17 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM24 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM2 25h1v1h-1zM8 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM16 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM26 25h1v1h-1zM29 25h1v1h-1zM2 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM19 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM2 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM17 27h1v1h-1zM18 27h1v1h-1zM21 27h1v1h-1zM23 27h1v1h-1zM30 27h1v1h-1zM2 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM11 28h1v1h-1zM13 28h1v1h-1zM16 28h1v1h-1zM17 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM29 28h1v1h-1zM30 28h1v1h-1zM2 29h1v1h-1zM8 29h1v1h-1zM12 29h1v1h-1zM13 29h1v1h-1zM14 29h1v1h-1zM19 29h1v1h-1zM22 29h1v1h-1zM23 29h1v1h-1zM24 29h1v1h-1zM27 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM2 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM11 30h1v1h-1zM14 30h1v1h-1zM15 30h1v1h-1zM17 30h1v1h-1zM19 30h1v1h-1zM20 30h1v1h-1zM21 30h1v1h-1zM22 30h1v1h-1zM23 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM27 30h1v1h-1zM29 30h1v1h-1z" fill="#0a0e14"/></svg><div><p>크롬이나 엣지 브라우저에서는 컴퓨터에도 앱처럼 설치할 수 있어요. 주소창 오른쪽의 설치 아이콘(⊕)을 눌러도 됩니다.</p><button class='app-btn' id='app-pc-install' type='button' hidden>PC에 앱으로 설치</button></div></div></section>
+<section class='app-card app-faq'><h3>자주 묻는 질문</h3>
+<details><summary>인터넷이 없어도 되나요?</summary><p>아니요. 영상과 자료를 인터넷으로 불러와요. 연결이 끊기면 다시 시도할 수 있는 안내 화면이 나옵니다.</p></details>
+<details><summary>앱은 어떻게 업데이트하나요?</summary><p>수업 자료와 화면은 사이트에서 바뀌는 즉시 앱에도 반영돼요. 앱 자체를 새로 받아야 할 때는 이 페이지에 새 버전을 올려 둡니다.</p></details>
+<details><summary>안전한 파일인가요?</summary><p>MATHESIS가 직접 서명한 파일이에요. 앱은 mathesis.mathmckay.kr 사이트만 열고 연락처·위치·카메라 같은 권한을 요청하지 않아요. 서명 지문(SHA-256)은 <code>79:27:9F:E9:17:8F:12:17:6E:4A:08:18:83:F5:28:32:F1:94:B9:75:DB:D6:75:62:B2:A6:42:A5:98:51:28:08</code> 입니다.</p></details>
+<details><summary>앱을 지우려면?</summary><p>홈 화면의 MATHESIS 아이콘을 길게 누르고 '삭제' 또는 '앱 정보 → 삭제'를 누르세요.</p></details>
+</section>
+</div></div>
+        <footer class='foot' data-foot></footer>
+      </div>
+    </section>
+  </main>
+</div>
+<aside class='insp' id='insp' aria-label='Details' aria-hidden='true'>
+  <div class='insp-top'>
+    <span class='grip' aria-hidden='true'></span>
+    <button class='ibtn' type='button' id='insp-back' disabled data-en='← Back'>← 이전</button>
+    <button class='ibtn' type='button' id='insp-close' data-en='✕ Close'>✕ 닫기</button>
+  </div>
+  <div class='insp-body' id='insp-body'></div>
+</aside>
+<div class='tip' id='tip' role='tooltip'></div>
+<div class='toast' id='toast' role='status' aria-live='polite'></div>
+<nav class='dock' aria-label='빠른 이동' data-en-al='Quick navigation'><a href='../atlas/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 6.5 L9 4.5 L15 6.5 L21 4.5 L21 17.5 L15 19.5 L9 17.5 L3 19.5 Z'/><path d='M9 4.5 V17.5 M15 6.5 V19.5'/></svg><span data-en='Atlas'>지도</span></a><a href='../hall/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 9 L12 4 L21 9'/><path d='M4 9 H20 M6 9 V17 M10 9 V17 M14 9 V17 M18 9 V17 M4 17 H20 M3 20 H21'/></svg><span data-en='Pantheon'>전당</span></a><a href='../chronology/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 12 H21'/><circle cx='6' cy='12' r='1.8'/><circle cx='12' cy='12' r='1.8'/><circle cx='18' cy='12' r='1.8'/><path d='M6 8 V5 M12 16 V19 M18 8 V5'/></svg><span data-en='Timeline'>연대표</span></a><a href='../millennium/index.html'><svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9'/><path d='M9.4 9.6 A2.7 2.7 0 1 1 13.3 12 C12.5 12.4 12 13 12 13.9 V14.4'/><circle cx='12' cy='17.2' r='0.6'/></svg><span data-en='Problems'>난제</span></a><button type='button' data-menu='1'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M4 7 H20 M4 12 H20 M4 17 H20'/></svg><span data-en='Menu'>메뉴</span></button></nav>
+<div class='menu' id='menu' hidden></div>
+<div class='keys' id='keys' hidden></div>
+<button class='totop' id='totop' type='button' hidden aria-label='맨 위로' data-en-al='Back to top'>↑</button>
+<datalist id='names-all'></datalist>
+</div>
+<script src='../assets/data.js'></script>
+<script src='../assets/experience/profiles.js'></script>
+<script src='../assets/experience/dictionary-enrichment.js'></script>
+<script src='../assets/experience/topics-v2.js'></script>
+<script src='../assets/performance.js'></script>
+<script src='../assets/audio-support.js'></script>
+<script src='../assets/app.js?v=mathesis40'></script>
+<script src='../assets/experience/stories.js'></script>
+<script src='../assets/experience/designs.js'></script>
+<script src='../assets/experience/lesson-content.js'></script>
+<script src='../assets/experience/math-motion.js'></script>
+<script src='../assets/experience.js'></script>
+<script src='../assets/experience/navigation.js?v=mathesis40'></script>
+<script src='../assets/experience/ui-upgrade.js'></script>
+<script src='../assets/app-page.js'></script>
+<script src='../assets/readability.js'></script>
+</body>
+</html>

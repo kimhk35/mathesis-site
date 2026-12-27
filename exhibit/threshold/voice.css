@@ -1,0 +1,29 @@
+#gate.gate .inscription-read[hidden]{display:none}
+#gate.gate .inscription-read{position:absolute;inset:auto 0 0;z-index:18;padding:5vh 12px max(5.5dvh,env(safe-area-inset-bottom));text-align:center;color:#fff6dc;background:linear-gradient(transparent,#050f21ed 34%,#020a19);font-family:'IBM Plex Sans KR',sans-serif}
+#gate.gate .inscription-read p{margin:0 auto;color:#fff7e8;font:500 clamp(16px,min(2.7dvh,4.1vw),29px)/1.6 'Noto Serif KR',Batang,serif;word-break:keep-all;letter-spacing:-.025em;text-shadow:0 2px 7px #000}
+#gate.gate .inscription-read p[lang]{font:400 clamp(21px,min(4.1dvh,6.7vw),50px)/1.44 Georgia,serif;letter-spacing:.01em;color:#ffe4a7}
+#gate.gate .inscription-track{width:min(385px,71%);height:2px;background:#eab95538;margin:2.6dvh auto 2.8dvh}
+#gate.gate .inscription-track:after{display:block;content:'';width:100%;height:2px;background:#ffd47d;box-shadow:0 0 12px #ffc669;transform-origin:left;transform:scaleX(0)}
+#gate.gate .reciting .inscription-track:after{animation:inscription-timing 4.34s linear both}
+@keyframes inscription-timing{to{transform:scaleX(1)}}
+#gate .inscription-buttons{display:flex;gap:12px;justify-content:center}
+#gate .inscription-buttons button{min-height:46px;padding:8px clamp(15px,2vw,32px);font:500 clamp(15px,1.2vw,19px)/1.35 'IBM Plex Sans KR',sans-serif;color:#ecf3ff;background:linear-gradient(#243e60,#0e2038);border:1px solid #a2b5ce88;border-radius:10px;box-shadow:0 3px 0 #010714,inset 0 1px 1px #ffffff21;cursor:pointer}
+#gate .inscription-buttons .inscription-now{background:linear-gradient(#fff2c4,#e3a548);color:#251604;border-color:#fff1bd;box-shadow:0 3px 0 #78511b}
+#gate .inscription-buttons button:hover{filter:brightness(1.12)}
+#gate .inscription-buttons button:focus-visible{outline:2px solid #fff2cb;outline-offset:4px}
+#gate[data-stage=verse] .gt-ui{display:none}
+@media(max-width:800px) and (orientation:portrait){#gate.gate .inscription-read{padding-bottom:13dvh}}
+@media(max-width:1100px){#gate .port-prefs .mxp-audio{display:flex;gap:5px;width:auto;min-width:0;padding:0 7px}#gate .port-prefs .mxp-audio span{position:static;clip-path:none;width:auto;height:auto;white-space:nowrap;font:500 13px/1.25 'IBM Plex Sans KR',sans-serif}#gate .port-prefs .mxp-audio span:lang(ko){font-size:0}#gate .port-prefs .mxp-audio span:lang(ko):after{content:'해설';font-size:14px}}
+@media(max-width:430px){#gate .mxp-mast .mxp-logo{font-size:14px;gap:5px;letter-spacing:.075em}#gate .port-prefs{gap:5px}#gate .port-prefs .gt-lang button{padding-inline:7px}}
+@media(max-width:365px){#gate .mxp-logo .mxp-edition{display:none}#gate .port-prefs .mxp-audio{padding-inline:3px}#gate .port-prefs .gt-lang button{padding-inline:5px}}
+@media(max-height:530px) and (orientation:landscape){#gate.gate .inscription-read{padding:3vh 10px 2vh}#gate.gate .inscription-read p{font-size:14px}#gate.gate .inscription-read p[lang]{font-size:20px}#gate.gate .inscription-track{margin:7px auto 9px}#gate .inscription-buttons button{min-height:36px;padding:5px 15px}}
+@media(prefers-reduced-motion:reduce){#gate.gate .reciting .inscription-track:after{animation:none;transform:none}}
+#gate.gate[data-stage=verse] .mxp-front{opacity:1;visibility:visible;transition:none}
+#gate.gate:is([data-stage=verse],[data-stage=enter]) .mxp-front :is(.port-bottom,.mxp-links,.port-key,.mxp-mast){display:none}
+#gate.gate[data-stage=verse] .inscription-read{animation:verse-appear .32s ease-out both}
+@keyframes verse-appear{from{opacity:.4;transform:translateY(7px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#gate.gate[data-stage=verse] .inscription-read{animation:none}}
+/* The entrance opens onto a dark painting in both colour schemes. */
+@media screen{
+ html[data-preview] #v-home .home .hero-t:before,html[data-preview] #v-home .home .hero-art:before{--bg:#041328}
+}

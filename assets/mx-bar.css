@@ -1,0 +1,51 @@
+/* MATHESIS 공통 얇은 띠 (2026-12-08) · assets/mx-bar.js 가 불러온다 */
+#mx-bar{position:relative;z-index:30;display:flex;align-items:center;gap:6px;box-sizing:border-box;width:100%;min-height:40px;margin:0;padding:0 8px 0 12px;
+  background:linear-gradient(90deg,#1d1810,#2a2015);color:#efe3c6;font:500 14px/1.2 'IBM Plex Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;
+  border-bottom:1px solid rgba(214,179,106,.35);-webkit-font-smoothing:antialiased;letter-spacing:0;text-align:left}
+#mx-bar *{box-sizing:border-box}
+#mx-bar a{color:#f1d797;text-decoration:none;display:inline-flex;align-items:center;min-height:40px;padding:0 6px;border-radius:8px;white-space:nowrap}
+#mx-bar a:hover{text-decoration:underline}
+#mx-bar a:focus-visible{outline:2px solid #e9cd92;outline-offset:-2px}
+#mx-bar .mxb-home{font:700 13px/1 'Noto Serif KR',serif;letter-spacing:.22em;padding-left:2px}
+#mx-bar .mxb-sep{color:#8a6a36}
+#mx-bar .mxb-here{color:#fff6e2;font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#mx-bar .mxb-go{margin-left:auto;display:flex;align-items:center;gap:2px;flex:0 0 auto}
+#mx-bar .mxb-go a{color:#d9c79f;font-size:13px}
+#mx-bar svg{width:15px;height:15px;margin-right:4px;flex:0 0 auto}
+@media (max-width:560px){#mx-bar .mxb-up{display:none}#mx-bar .mxb-find span{display:none}#mx-bar .mxb-find svg{margin:0}#mx-bar .mxb-find{min-width:40px;justify-content:center}}
+@media print{#mx-bar{display:none}}
+
+/* 2026-12-08 · 공통 머리가 없는 방들의 작은 글자(12px 이상)와 작은 단추(휴대폰 44px 이상) */
+html[data-mx-room=gallery] .card-overline span, html[data-mx-room=gallery] .plate-number, html[data-mx-room=gallery] .card-caption .nationality,
+html[data-mx-room=gallery] .card-caption .card-life, html[data-mx-room=gallery] .portrait-type, html[data-mx-room=gallery] .award-badge,
+html[data-mx-room=gallery] .era-button small, html[data-mx-room=gallery] .era-button b, html[data-mx-room=gallery] .era-label span,
+html[data-mx-room=gallery] .top-actions .subtle-button,
+html[data-mx-room=catalog] .filename, html[data-mx-room=catalog] .badge,
+html[data-mx-room=duel] .rarity, html[data-mx-room=duel] .card-level, html[data-mx-room=duel] .card-kicker, html[data-mx-room=duel] .skill-desc,
+html[data-mx-room=duel] .card-progress, html[data-mx-room=duel] .train-card, html[data-mx-room=duel] .stats span, html[data-mx-room=duel] .team-presets button,
+html[data-mx-room=duel] .team-presets span, html[data-mx-room=duel] .adventure-stages .stage, html[data-mx-room=duel] .profile-buttons button,
+html[data-mx-room=duel] .team-slots .slot, html[data-mx-room=duel] .small-btn, html[data-mx-room=duel] .eyebrow,
+html[data-mx-room=marble] .scholar-card strong, html[data-mx-room=marble] .scholar-card small, html[data-mx-room=marble] .ability-tag, html[data-mx-room=marble] .era-legend span,
+html[data-mx-room=marble] .turn-route b, html[data-mx-room=marble] .panel-label, html[data-mx-room=marble] .quiet, html[data-mx-room=marble] .mode-card small,
+html[data-mx-room=marble] .settings label, html[data-mx-room=marble] .board-footer span, html[data-mx-room=marble] .board-lenses button, html[data-mx-room=marble] .eyebrow,
+html[data-mx-room=duel] .art-tag, html[data-mx-room=duel] .record, html[data-mx-room=duel] .profile-sub, html[data-mx-room=duel] .version-badge, html[data-mx-room=duel] .adventure-caption, html[data-mx-room=duel] .footnote, html[data-mx-room=duel] .footnote a,
+html[data-mx-room=gallery] .hero-stat span, html[data-mx-room=gallery] .collection-tab span, html[data-mx-room=gallery] .brand > div, html[data-mx-room=catalog] .eyebrow,
+html[data-mx-room=books] .headernote, html[data-mx-room=books] .headernote a, html[data-mx-room=books] .eyebrow, html[data-mx-room=books] .mapBar span, html[data-mx-room=books] .brand,
+
+html[data-mx-room=books] small, html[data-mx-room=books] .cardcopy .label, html[data-mx-room=books] footer,
+html[data-mx-room=teacher-guide] .eyebrow{ font-size:12px !important; }
+html[data-mx-room=teacher-guide] td, html[data-mx-room=teacher-guide] th, html[data-mx-room=teacher-guide] figcaption, html[data-mx-room=teacher-guide] footer{ font-size:13px !important; }
+@media (max-width:760px), (pointer:coarse){
+  html[data-mx-room=books] .toolbar button, html[data-mx-room=books] header button, html[data-mx-room=books] .headerActions button, html[data-mx-room=books] .links a{ min-height:44px; min-width:44px; }
+  html[data-mx-room=books] .links a{ display:inline-flex; align-items:center; }
+  html[data-mx-room=books] button{ min-height:44px; min-width:44px; }
+  html[data-mx-room=catalog] summary, html[data-mx-room=gallery] summary{ display:flex; align-items:center; min-height:44px; }
+  html[data-mx-room=duel] .train-card, html[data-mx-room=duel] .team-presets button, html[data-mx-room=duel] .profile-buttons button, html[data-mx-room=duel] .small-btn,
+  html[data-mx-room=duel] select, html[data-mx-room=marble] select, html[data-mx-room=marble] .board-lenses button, html[data-mx-room=marble] .quiet,
+  html[data-mx-room=gallery] .subtle-button, html[data-mx-room=gallery] .top-actions a, html[data-mx-room=gallery] .top-actions button{ min-height:44px; }
+  html[data-mx-room=gallery] input[type=checkbox], html[data-mx-room=music-videos] input[type=checkbox]{ width:22px; height:22px; }
+}
+@media (max-width:760px){ html[data-mx-room=duel] .nav .small-btn{ padding-left:8px !important; padding-right:8px !important; } html[data-mx-room=duel] .nav{ gap:4px !important; } }
+/* 2026-12-10 · 교사용 설명서 판 안내 */
+.mx-ver-note{ margin:10px 0 16px; padding:10px 14px; border-left:3px solid #c9a96a; background:rgba(201,169,106,.12); border-radius:6px; font-size:14px; line-height:1.6; }
+.mx-ver-note a{ color:inherit; text-decoration:underline; }

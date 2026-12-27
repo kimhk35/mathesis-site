@@ -1,0 +1,50 @@
+/* 악보실 · 악보집 여덟 권의 책장과 곡별 악보·연습용 MIDI */
+.sc-lead{ color:var(--ink-2); font-size:var(--fs-base); line-height:var(--lh-body); max-width:760px; }
+.sc-stats{ display:flex; flex-wrap:wrap; gap:var(--s-6); margin:var(--s-4) 0 var(--s-6); }
+.sc-stats span{ color:var(--ink-3); font-size:var(--fs-xs); }
+.sc-stats b{ display:block; font-family:var(--display); font-size:var(--fs-2xl); color:var(--accent); line-height:1.1; }
+.sc-shelf{ display:grid; grid-template-columns:repeat(auto-fill,minmax(132px,1fr)); gap:var(--s-3); margin-bottom:var(--s-6); }
+.sc-book{ position:relative; display:flex; flex-direction:column; min-height:168px; padding:var(--s-4) var(--s-3) var(--s-3) var(--s-4); border:0; border-radius:6px 12px 12px 6px; text-align:left; cursor:pointer; color:#fbf4e2; font:inherit;
+  background:var(--c); box-shadow:inset 7px 0 0 rgba(0,0,0,.28), var(--e2); transition:transform var(--dur-2) var(--ease-out); }
+.sc-book:hover,.sc-book:focus-visible{ transform:translateY(-3px); }
+.sc-book[aria-pressed='true']{ outline:3px solid var(--accent); outline-offset:3px; }
+.sc-book b{ display:block; font-family:var(--serif-ko); font-size:16px; line-height:1.3; overflow-wrap:anywhere; }
+.sc-book small{ display:block; margin-top:6px; font-family:var(--display); font-style:italic; font-size:13px; opacity:.85; }
+.sc-book i{ margin-top:auto; padding-top:8px; align-self:flex-end; font-style:normal; font-size:13px; opacity:.9; }
+.sc-vol{ background:var(--surface); border:1px solid var(--line); border-radius:var(--r-panel); padding:var(--s-5); box-shadow:var(--e1); }
+.sc-vol-h{ display:flex; flex-wrap:wrap; gap:var(--s-3); justify-content:space-between; align-items:center; margin-bottom:var(--s-3); }
+.sc-vol-h h3{ margin:0; font-family:var(--serif-ko); font-size:var(--fs-xl); }
+.sc-vol-h h3 small{ display:block; font-family:var(--display); font-style:italic; font-weight:400; font-size:var(--fs-sm); color:var(--ink-3); }
+.sc-btns{ display:flex; flex-wrap:wrap; gap:var(--s-2); }
+.sc-btn{ display:inline-flex; align-items:center; gap:6px; min-height:var(--h-sm); padding:0 14px; border-radius:var(--r-pill); border:1px solid var(--line); background:var(--surface-2); color:var(--ink); font-size:var(--fs-xs); text-decoration:none; cursor:pointer; font-family:inherit; }
+.sc-btn:hover{ border-color:var(--accent-line); }
+.sc-btn.pri{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); font-weight:600; }
+.sc-btn.lis{ background:var(--accent-soft); border-color:var(--accent-line); }
+.sc-song{ display:grid; grid-template-columns:40px 1fr auto; gap:var(--s-3); align-items:center; padding:var(--s-3) 0; border-top:1px solid var(--line-soft); scroll-margin-top:calc(var(--hdr) + 24px); }
+.sc-song.hit{ background:var(--accent-soft); border-radius:var(--r-ctl); }
+.sc-no{ font-family:var(--display); font-size:var(--fs-lg); color:var(--ink-3); text-align:center; }
+.sc-t{ font-weight:600; }
+.sc-t small{ display:block; font-weight:400; color:var(--ink-3); font-size:var(--fs-xs); }
+.sc-acts{ display:flex; flex-wrap:wrap; gap:var(--s-2); justify-content:flex-end; position:relative; }
+.sc-mid{ position:relative; }
+.sc-mid summary{ list-style:none; }
+.sc-mid summary::-webkit-details-marker{ display:none; }
+.sc-mid[open] summary{ border-color:var(--accent); }
+.sc-mid-menu{ position:absolute; right:0; top:calc(100% + 6px); z-index:20; display:grid; min-width:150px; padding:6px; background:var(--raise); border:1px solid var(--line); border-radius:var(--r-ctl); box-shadow:var(--e3); }
+.sc-mid-menu a{ padding:7px 10px; border-radius:var(--r-sm); color:var(--ink); text-decoration:none; font-size:var(--fs-xs); }
+.sc-mid-menu a:hover{ background:var(--accent-soft); }
+.sc-parts{ display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:var(--s-2); margin-top:var(--s-3); }
+.sc-note{ color:var(--ink-3); font-size:var(--fs-xs); margin-top:var(--s-5); line-height:var(--lh-body); }
+@media (max-width:720px){
+  .sc-song{ grid-template-columns:32px 1fr; }
+  .sc-acts{ grid-column:1 / -1; justify-content:flex-start; }
+  .sc-mid-menu{ left:0; right:auto; }
+  .sc-book{ min-height:140px; }
+}
+/* 감상실 안의 「악보 보기」 */
+.ls-score{ display:inline-flex; margin-top:8px; padding:4px 12px; border-radius:var(--r-pill); border:1px solid var(--accent-line); color:var(--accent); font-size:var(--fs-xs); text-decoration:none; }
+.ls-score:hover{ background:var(--accent-soft); }
+/* 감상실 입장권 · 앨범이 아홉 장으로 늘어 목록이 길어졌다 — 작은 화면에서도 「입장하기」가 보이도록 */
+#ls-gate{ overflow-y:auto; align-items:safe center; }
+#ls-gate .ls-prog li{ padding-bottom:3px; }
+#ls-gate .ls-prog li + li{ margin-top:-4px; }

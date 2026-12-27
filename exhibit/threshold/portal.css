@@ -1,0 +1,207 @@
+/* The register is shared by the front door and the rotunda. The portico and each leaf are independent layers. */
+#gate.gate,#rl-view .av.av-rotunda .ch-gate{--port-gold:#ffe6aa;--port-serif:'Noto Serif KR',Batang,serif;--port-height:74%;--port-top:11.4%;--port-foot:70.3%;--port-line:6.3%;--port-ratio:1672/941;background:#020b1a;isolation:isolate;perspective:none;overflow:hidden}
+#gate.gate{transition:opacity .78s ease}
+.port-scene,.port-motes,.port-stone,.port-sky{position:absolute;inset:0;pointer-events:none}
+.port-scene{isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 43%,#173458 13%,#061529 55%,#030b19 87%);color:#ffdda2}
+.port-scene:before{content:'';position:absolute;inset:-3%;background:linear-gradient(180deg,#011028aa,transparent 34%,#02122ace 84%,#020a17),url(portico.webp) center 18%/cover no-repeat;filter:blur(9px) brightness(.54);opacity:.69}
+.port-court{position:absolute;top:var(--port-top);height:var(--port-height);aspect-ratio:var(--port-ratio);left:50%;transform:translate3d(-50%,0,0);transform-origin:50% 46%;pointer-events:none}
+.port-stone{background:url(portico.webp) 50% 50% /100% 100% no-repeat;mask-image:linear-gradient(180deg,transparent,#000 6%,#000 83%,transparent 100%),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-composite:intersect}
+.port-frame{position:absolute;left:34.84%;right:34.84%;top:12.7%;height:66.25%;perspective:1500px;perspective-origin:50% 53%;background:#151a23;box-shadow:0 -1px 2px 2px #381907,0 0 0 3px #d0a15f,0 0 10px 5px #2b130c}
+.port-dome,.port-rays{position:absolute;inset:0;overflow:hidden}
+.port-dome{background:radial-gradient(ellipse at center,#fff7c4 1%,#fac367 23%,#416396 69%,#122a46)}
+.port-dome:before{content:'';position:absolute;inset:-5%;background:url(../img/w27.webp) 50% 54%/cover no-repeat;transform:scale(.98)}
+.port-rays{background:radial-gradient(ellipse at 50% 45%,#ffffecc7,#ffdb9673 5%,#ffc38011 36%,transparent 65%);mix-blend-mode:screen}
+.port-hinge{position:absolute;top:0;width:50.12%;height:100%;transform-style:preserve-3d;will-change:transform}
+.hinge-west{left:0;transform-origin:0% 50%;--turn:98deg;--metal:90deg}
+.hinge-east{right:0;transform-origin:100% 50%;--turn:-98deg;--metal:-90deg}
+.port-iron{background-image:linear-gradient(var(--metal),#0003137a,transparent 9%,transparent 94%,#00040f4a),url(celestial-gate.webp);background-repeat:no-repeat;background-size:100% 100%,200% 100%;background-color:#0c1933;position:absolute;inset:0;box-shadow:inset 0 0 12px 3px #040411be;backface-visibility:hidden}
+.hinge-east .port-iron{background-position:0 0,100% 50%}
+.port-iron:after{content:'';position:absolute;inset:0;opacity:.58;background:linear-gradient(117deg,transparent 33%,#faedbf35 39%,#ffffd81c 45%,transparent 50%);background-size:390% 100%;animation:port-polish 10s infinite ease-in-out}
+.hinge-east .port-iron:after{animation-delay:.32s}
+.port-spine{position:absolute;height:100%;width:8%;background:repeating-linear-gradient(var(--metal),#462413,#9a5527 10%,#ffdc8f 14%,#151423 24%,#524439 47%,#080e1c 55%);backface-visibility:hidden}
+.hinge-west .port-spine{left:100%;transform-origin:0 50%;transform:rotateY(90deg)}
+.hinge-east .port-spine{right:100%;transform-origin:100% 50%;transform:rotateY(-90deg)}
+.port-core{position:absolute;top:33.32%;left:50%;height:5.8%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#f2ffff 0%,#43dcff9c 17%,transparent 65%);box-shadow:0 0 15px #57dfff77,0 0 45px #249aff78;mix-blend-mode:screen;animation:port-blue 3.65s ease-in-out infinite alternate}
+.port-core:before,.port-core:after{content:'';position:absolute;inset:46% -185%;background:linear-gradient(90deg,transparent,#93edff24 27%,#d1ffffbd 46%,white 50%,#d1ffffbd 54%,#93edff24 73%,transparent);filter:blur(.6px)}
+.port-core:after{transform:rotate(90deg) scale(.46)}
+.port-slit{position:absolute;left:50%;top:0;width:.56%;height:100%;opacity:.15;transform:translateX(-50%);background:linear-gradient(transparent,#ffcc65 15%,#fffce6 33%,#ffc85d 85%,transparent);box-shadow:0 0 8px #ffd867,0 0 27px #ffb63c}
+.port-lamp{position:absolute;top:61%;width:9%;aspect-ratio:1;border-radius:50%;background:radial-gradient(#ffe294b3,#ffbe4133 35%,transparent 70%);mix-blend-mode:screen;animation:port-fire 2.2s infinite alternate ease-in-out}
+.lamp-west{left:4.8%}.lamp-east{right:4.8%;animation-delay:-1.25s}
+.port-motes{overflow:hidden;mask-image:linear-gradient(transparent,#000 20%,#000 73%,transparent)}
+.port-motes i{display:block;position:absolute;width:2px;height:2px;background:#fff2b9;box-shadow:0 0 6px 1px #ffbe4cdb;border-radius:50%;animation:port-dust 9s ease infinite}
+.port-motes i:nth-child(4n+1){width:3px;height:3px;box-shadow:0 0 6px 1px #59bafa;background:#cbf6ff}
+.port-scene:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#010817b8 0%,#020a1766 11%,transparent 21%,transparent 62%,#06102563 68%,#020a19ef 79%,#020a19 100%),radial-gradient(ellipse 80% 94% at 50% 48%,transparent 31%,#000a2073 84%,#010616c4)}
+@keyframes port-polish{0%,65%{background-position:106% 0}90%,100%{background-position:-10% 0}}
+@keyframes port-blue{0%{opacity:.34}100%{opacity:1}}
+@keyframes port-fire{0%,46%{opacity:.85;transform:scale(.93)}21%,72%{opacity:.4;transform:scale(1.12)}100%{opacity:1}}
+@keyframes port-dust{0%{transform:translate(0,35px);opacity:0}27%,63%{opacity:.9}100%{transform:translate(20px,-100px);opacity:0}}
+@keyframes port-leaves{0%{transform:rotateY(0)}100%{transform:rotateY(var(--turn))}}
+@keyframes port-throw{0%{transform:translate3d(-50%,0,0) scale(1)}30%{transform:translate3d(-50%,0,0) scale(1.022)}55%{transform:translate3d(-50%,2%,0) scale(1.22)}80%{transform:translate3d(-50%,5%,0) scale(3.3)}100%{transform:translate3d(-50%,6%,0) scale(5.3)}}
+@keyframes port-flare{0%{opacity:.28}49%{opacity:1;width:2.1%;box-shadow:0 0 22px 6px #ffdf9e,0 0 54px 22px #ffe3b2}100%{opacity:0;width:10%}}
+@keyframes port-gem{46%{opacity:1;box-shadow:0 0 14px 6px #adf7ff,0 0 62px 18px #3ee9ff}100%{opacity:0}}
+@keyframes port-fade{to{opacity:0}}
+@keyframes port-appear{from{opacity:0}to{opacity:1}}
+@keyframes port-open-light{0%,26%{opacity:1}76%,100%{opacity:0}}
+@keyframes port-in{from{transform:scale(1.4)}to{transform:scale(1)}}
+:is(#gate.is-opening,.av-rotunda.ch-entering) .port-scene{pointer-events:none}
+:is(#gate.is-opening,.av-rotunda.ch-entering) .port-court{animation:port-throw 3.08s cubic-bezier(.2,.06,.57,1) both}
+:is(#gate.is-opening,.av-rotunda.ch-entering) .port-hinge{animation:port-leaves 1.83s cubic-bezier(.4,0,.12,1) .86s both}
+:is(#gate.is-opening,.av-rotunda.ch-entering) .port-slit{animation:port-flare 1.57s ease both}
+:is(#gate.is-opening,.av-rotunda.ch-entering) .port-core{animation:port-gem 1.35s ease both}
+:is(#gate.is-opening,.av-rotunda.ch-entering)  .port-motes{animation:port-fade .55s ease forwards}
+:is(#gate.is-opening,.av-rotunda.ch-entering) .port-scene:after{animation:port-fade .55s ease forwards}
+:is(#gate.is-opening,.av-rotunda.ch-entering) .port-rays{animation:port-open-light 3.2s ease both}
+:is(#gate.is-opening,.av-rotunda.ch-entering) .port-dome:before{animation:port-in 2.4s .55s ease-in-out both}
+.av-rotunda.ch-entering .port-scene{animation:port-fade .93s 2.18s ease both}
+#gate.gate .mxp-front{display:block;inset:0;min-height:0;overflow:visible;background:none;padding:0;position:absolute;isolation:auto;pointer-events:none}
+#gate.gate .mxp-front:before{display:none}
+#gate.gate[data-stage=idle] .mxp-front *{pointer-events:none}
+#gate.gate[data-stage=idle] .mxp-front :is(button,a,button *,a *){pointer-events:auto}
+#gate .mxp-front .mxp-mast{position:absolute;left:3.7%;right:3.7%;top:max(3.1dvh,env(safe-area-inset-top));z-index:6}
+#gate .mxp-mast .mxp-logo{font-size:clamp(18px,1.5vw,25px);gap:11px;letter-spacing:.16em}
+#gate .mxp-mast .mxp-logo img{width:1.55em;height:1.55em}
+#gate .port-prefs{display:flex;align-items:center;gap:clamp(14px,1.6vw,27px)}
+#gate .port-prefs .mxp-audio{margin:0;color:#f5dfb0;font-size:clamp(14px,1.07vw,17px);gap:9px}
+#gate .port-prefs .gt-lang{background:#081326c9}
+#gate .port-heading,#rl-view .av.av-rotunda .ch-inscription{position:absolute;width:max-content;max-width:96%;top:1.8%;left:50%;transform:translateX(-50%);margin:0;text-align:center;white-space:nowrap;filter:drop-shadow(0 3px 9px #010617)}
+#gate.gate .mxp-front .port-heading :is(p,#mxp-lead){white-space:nowrap;max-width:none;width:100%;text-align:center}
+#gate .port-heading p,#rl-view .av.av-rotunda .ch-prefix{margin:0 0 .1em;font:500 clamp(12px,1.6dvh,20px)/1.3 'IBM Plex Sans KR',sans-serif;letter-spacing:.32em;text-indent:.32em;color:#ffdc92;display:flex;gap:16px;align-items:center;justify-content:center}
+#gate .port-heading p:before,#gate .port-heading p:after,#rl-view .av.av-rotunda .ch-prefix:before,#rl-view .av.av-rotunda .ch-prefix:after{content:'';display:block;width:clamp(40px,5vw,108px);height:1px;background:linear-gradient(90deg,transparent,#e7bc71)}
+#gate .port-heading p:after{transform:rotate(180deg)}
+#gate .mxp-front .port-heading #mxp-lead,#rl-view .av.av-rotunda .ch-inscription h1{font:600 clamp(36px,min(6.1dvh,4.55vw),90px)/1.23 var(--port-serif);letter-spacing:-.042em;margin:0;padding:0;color:#fff4dc;background:linear-gradient(175deg,#fffcf5 21%,#f9e6bc 57%,#e7b573 98%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 4px 10px #031032)}
+html:lang(en) #gate .mxp-front .port-heading #mxp-lead{font:500 clamp(25px,min(5.6dvh,3.75vw),80px)/1.2 Georgia,serif;letter-spacing:.012em}
+#gate.gate .mxp-front button.port-key:is(:hover,:active){transform:translateX(-50%);filter:none}
+#gate .mxp-front .port-key{position:absolute;padding:0;top:calc(var(--port-top) + var(--port-height) * .127);height:calc(var(--port-height) * .6625);width:auto;aspect-ratio:.81;left:50%;transform:translateX(-50%);border:0;background:none;box-shadow:none;cursor:pointer;opacity:0}
+#gate:has(.port-key:hover,.mxp-gold:hover,.mxp-glass:hover,.mxp-gold:focus-visible) .port-core,#rl-view .av-rotunda:has(.ch-join:hover) .port-core{box-shadow:0 0 21px 6px #78ebffbf,0 0 39px 12px #229dffb3;opacity:1}
+#gate .port-bottom,#rl-view .av.av-rotunda .ch-seal{position:absolute;top:var(--port-foot);left:0;right:0;margin:0;text-align:center;display:flex;align-items:center;flex-direction:column;gap:clamp(12px,1.75dvh,28px);text-shadow:0 2px 4px #000,0 4px 12px #010715}
+#gate .port-text .mxp-quote,#rl-view .av.av-rotunda .ch-hellas{margin:0;color:#ffebbb;font:400 clamp(22px,min(3.8dvh,3.2vw),52px)/1.2 Georgia,'Times New Roman',serif;letter-spacing:.022em}
+#gate .port-text .mxp-ko,#rl-view .av.av-rotunda .ch-meaning{color:#e4e5ea;font:400 clamp(14px,1.87dvh,21px)/1.5 'IBM Plex Sans KR',sans-serif;letter-spacing:.005em;margin:.12em 0 0;word-break:keep-all}
+#gate .port-bottom .mxp-entrance{margin:0;display:flex;justify-content:center;align-items:center;gap:clamp(10px,1.2vw,24px);width:auto}
+#gate .port-bottom .mxp-entrance button,#rl-view .av.av-rotunda .ch-join{position:relative;overflow:hidden;gap:clamp(9px,1vw,18px);padding:0 clamp(27px,2.5vw,55px);border-radius:12px;font:600 clamp(17px,2.12dvh,25px)/1.25 'IBM Plex Sans KR',sans-serif;min-height:clamp(50px,6.35dvh,80px);border:1px solid #ecc783b0;transition:filter .2s,transform .2s}
+#gate .port-bottom .mxp-entrance .mxp-gold,#rl-view .av.av-rotunda .ch-join{border-color:#fff1c8;background:linear-gradient(#fff7db 0%,#ffdd98 40%,#e4a646 92%,#dba753)!important;box-shadow:0 4px 0 #83501b,inset 0 -3px 1px #ad752c,inset 0 1px 0 #fff,0 6px 28px #f3b24524!important;color:#2b1906!important}
+#gate .mxp-gold:before{content:'';position:absolute;inset:3px;border:1px solid #955a243b;border-radius:9px}
+#gate .port-bottom .mxp-glass{background:linear-gradient(170deg,#213e60,#0a192f 95%);border-color:#9caebd98;box-shadow:0 4px #030713,0 7px 26px #01091385,inset 0 1px #ffffff36}
+#gate .mxp-front .mxp-links{position:absolute;bottom:max(2.55%,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);gap:clamp(12px,1.5vw,24px);width:min(90%,1170px);grid-template-columns:repeat(4,minmax(0,1fr));justify-content:center}
+#gate.gate .mxp-front .mxp-links a{height:clamp(50px,7.3dvh,94px);font-size:clamp(15px,1.17vw,21px);border-radius:10px;padding:8px clamp(12px,1.25vw,32px);border-color:#eed6a059;background:linear-gradient(90deg,#081426 1%,#0c1b30da 42%,#09172712 88%),var(--scene) 78% 49%/cover no-repeat}
+#gate.gate .mxp-front .mxp-door-hall{--scene:url(../img/w27.webp)}
+#gate .gt-ui{z-index:13;background:linear-gradient(transparent,#020b1ad9 32%,#020b1afc 88%);bottom:0;padding:5dvh 18px max(5dvh,env(safe-area-inset-bottom));min-height:24%;justify-content:end}
+#gate .gt-ui .gt-enter{background:linear-gradient(#ffe7a7,#e6ab58);border:1px solid #fff1c1;border-radius:12px;box-shadow:0 4px 0 #8b521a;color:#2a1906}
+#gate .port-skip,#rl-view .av .ch-direct,#rl-view .av .ch-skip{position:absolute;right:3.8vw;top:max(3.7dvh,env(safe-area-inset-top));background:#041326de;color:#ffe6b0;border:1px solid #e9c99796;border-radius:24px;z-index:16;min-height:44px;font:500 15px/1.4 'IBM Plex Sans KR',sans-serif;padding:.55em 1.14em;cursor:pointer}
+#gate .port-skip[hidden]{display:none}
+#rl-view .av.av-rotunda .ch-gate{--port-top:12%;--port-height:78.5%;--port-foot:76%;isolation:isolate;background:none}
+#rl-view .av.av-rotunda .ch-cover{z-index:3;padding:0;background:none;cursor:pointer}
+#rl-view .av.av-rotunda .ch-inscription{top:2.75%}
+#rl-view .av.av-rotunda .ch-inscription h1{font-family:Georgia,serif;font-weight:400;letter-spacing:.16em;text-indent:.16em;font-size:clamp(35px,min(8dvh,7.2vw),104px)}
+#rl-view .av.av-rotunda .ch-seal{pointer-events:none;gap:2dvh}
+#rl-view .av.av-rotunda .ch-seal .ch-join{pointer-events:auto}
+#rl-view .av.av-rotunda .ch-seal .ch-join:hover{filter:brightness(1.1);transform:translateY(-2px)}
+#rl-view .av.av-rotunda .port-scene:after{background:linear-gradient(#020713d1,transparent 26% 62%,#030a19c9 79%,#020817 98%)}
+@media(max-width:1100px){
+ #gate .port-prefs .mxp-audio span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ #gate .port-prefs .mxp-audio{border:1px solid #a3b3ce70;border-radius:50%;width:43px;min-height:43px;justify-content:center;background:#061427b3}
+ #gate .port-prefs{gap:11px}
+ #gate .mxp-mast .mxp-logo{font-size:17px;gap:8px}
+ #gate .port-prefs .gt-lang button{min-height:34px;padding:0 11px}
+}
+@media(max-width:800px) and (orientation:portrait),(max-aspect-ratio:9/10){
+ #gate.gate{--port-height:min(55%,99vw);--port-top:calc(43% - var(--port-height) * .46);--port-foot:calc(45.5% + var(--port-height) * .34)}
+ #gate .mxp-front .mxp-mast{top:max(2%,env(safe-area-inset-top));left:5.5%;right:5.5%}
+ #gate .port-heading{top:max(9%,58px)}
+ #gate .mxp-front .port-heading #mxp-lead,html:lang(en) #gate .mxp-front .port-heading #mxp-lead{font-size:min(10vw,5dvh);line-height:1.32}
+ html:lang(en) #gate .mxp-front .port-heading #mxp-lead{font-size:min(7.2vw,4.5dvh)}
+ #gate .port-heading p{font-size:clamp(12px,1.55dvh,16px)}
+ #gate .port-scene:after{background:linear-gradient(180deg,#091526ad 0%,#0210226e 14%,transparent 26%,transparent 50%,#06102299 61%,#030c1cf2 72%,#020a19 92%)}
+ #gate .port-bottom{gap:clamp(14px,2.5dvh,31px)}
+ #gate .port-text .mxp-quote{font-size:min(6.3vw,3.25dvh);letter-spacing:0}
+ #gate .port-text .mxp-ko{font-size:min(3.79vw,1.96dvh);line-height:1.65;letter-spacing:-.012em;margin-top:.28em}
+ #gate .port-bottom .mxp-entrance{gap:12px;display:grid;grid-template-columns:1fr 1fr;width:min(89%,535px)}
+ #gate .port-bottom .mxp-entrance button{padding:0 3px;font-size:clamp(15px,3.9vw,19px);gap:7px;min-height:clamp(47px,6.28dvh,62px)}
+ #gate .port-bottom .mxp-entrance svg{width:19px}
+ #gate .mxp-front .mxp-links{grid-template-columns:repeat(2,1fr);bottom:max(2.6%,env(safe-area-inset-bottom));gap:10px 12px;width:min(89%,535px)}
+ #gate.gate .mxp-front .mxp-links a{height:clamp(42px,6.3dvh,84px);padding:5px 10px;font-size:clamp(14px,3.7vw,18px);gap:6px}
+ #gate.gate .mxp-front .mxp-links a small{font-size:12px}
+ #gate .mxp-mast .mxp-logo{font-size:clamp(14px,4.1vw,19px);letter-spacing:.12em;gap:6px}
+ #gate .port-prefs .gt-lang{padding:3px;gap:0}
+ #gate .port-prefs .gt-lang button{padding-inline:9px;min-height:33px;font-size:13px}
+ #gate .port-prefs .mxp-audio{min-height:39px;width:39px}
+ #gate .port-prefs .mxp-audio svg{width:19px}
+ #gate .port-prefs{gap:8px}
+ #rl-view .av.av-rotunda .ch-gate{--port-top:calc(45% - var(--port-height)*.46);--port-height:min(68%,108vw);--port-foot:calc(46% + var(--port-height)*.34)}
+ #rl-view .av.av-rotunda .ch-inscription{top:12%}
+ #rl-view .av.av-rotunda .ch-inscription h1{font-size:min(9vw,6dvh)}
+ #rl-view .av.av-rotunda .ch-seal{gap:3dvh}
+ #rl-view .av.av-rotunda .ch-seal .ch-hellas{font-size:clamp(19px,5.7vw,32px)}
+ #rl-view .av.av-rotunda .ch-meaning{font-size:min(3.8vw,17px)}
+}
+@media(max-width:430px) and (orientation:portrait){
+ #gate.gate{--port-height:min(55%,99vw)}
+ #gate .port-heading{top:max(9.5%,57px)}
+}
+@media(max-height:760px) and (orientation:portrait){
+ #gate.gate{--port-height:52%;--port-top:17.5%;--port-foot:60.5%}
+ #gate .port-bottom{gap:1.55dvh}
+ #gate .mxp-front .mxp-links{gap:8px;bottom:max(2.4%,env(safe-area-inset-bottom))}
+ #gate .port-heading{top:10%}
+ #gate .port-heading p{display:none}
+}
+@media(max-height:700px) and (orientation:landscape){
+ #gate.gate{--port-foot:67%;--port-height:71%}
+ #gate .port-heading{top:1.6%}
+ #gate .mxp-front .port-heading #mxp-lead{font-size:5.7dvh}
+ #gate .mxp-front .mxp-links{bottom:2.1%}
+ #gate.gate .mxp-front .mxp-links a{height:47px;font-size:15px}
+ #gate .port-bottom .mxp-entrance button{min-height:46px}
+ #gate .port-bottom{gap:1.4dvh}
+ #gate .port-text .mxp-ko{font-size:13px}
+ #gate .port-text .mxp-quote{font-size:clamp(18px,3.62dvh,24px)}
+}
+@media(max-height:587px) and (orientation:landscape){
+ #gate.gate{--port-height:79%;--port-top:10%;--port-foot:73%;overflow:auto}
+ #gate .mxp-front .mxp-mast{top:2%}
+ #gate .mxp-mast .mxp-logo{font-size:14px}
+ #gate .port-heading{top:1.3%}
+ #gate .port-heading p{display:none}
+ #gate .mxp-front .port-heading #mxp-lead,html:lang(en) #gate .mxp-front .port-heading #mxp-lead{font-size:6.6dvh}
+ #gate .port-bottom{gap:2dvh}
+ #gate .port-bottom .mxp-entrance button{min-height:41px;font-size:15px;padding-inline:14px}
+ #gate .port-bottom button svg{width:17px}
+ #gate .port-bottom .mxp-entrance{gap:9px}
+ #gate .port-text .mxp-ko{font-size:12px}
+ #gate.gate .mxp-front .mxp-links{position:absolute;bottom:2%;left:2.4%;width:95.2%;transform:none;grid-template-columns:1fr minmax(315px,2.15fr) 1fr;gap:7px 0}
+ #gate.gate .mxp-front .mxp-links a{height:39px;min-height:36px;font-size:13px;gap:4px;padding:3px 8px}
+ #gate .mxp-links a:nth-child(2){grid-area:2/1}
+ #gate .mxp-links a:nth-child(3){grid-area:1/3}
+ #gate .mxp-links a:nth-child(4){grid-area:2/3}
+ #gate .mxp-links a small{display:none}
+ #gate .port-prefs .gt-lang button{min-height:30px;padding:0 9px}
+ #gate .port-prefs .mxp-audio{min-height:38px;width:38px}
+ #rl-view .av.av-rotunda .ch-gate{--port-height:77%;--port-top:8%;--port-foot:70%}
+ #rl-view .av.av-rotunda .ch-prefix{display:none}
+ #rl-view .av.av-rotunda .ch-inscription h1{font-size:6.8dvh}
+ #rl-view .av.av-rotunda .ch-join{min-height:42px}
+}
+@media(max-width:360px){
+ #gate .mxp-mast .mxp-logo{font-size:13px;gap:4px;letter-spacing:.09em}
+ #gate .port-prefs{gap:5px}
+ #gate .port-prefs .gt-lang button{padding-inline:7px}
+ #gate .port-bottom .mxp-entrance button{font-size:14px;gap:5px}
+ #gate .port-bottom button svg:last-child{display:none}
+}
+@media(max-height:604px) and (orientation:portrait),(max-height:354px),(max-width:595px) and (orientation:landscape){
+ #gate.gate{overflow-y:auto}
+ #gate.gate .mxp-front,#gate.gate .port-scene{min-height:var(--minimum)}
+ #gate.gate{--minimum:596px}
+}
+@media(max-height:354px) and (min-width:596px){#gate.gate{--minimum:365px}}
+@media(prefers-reduced-motion:reduce){
+ .port-scene *,.port-scene *:before,.port-scene *:after,.port-scene:after{animation:none!important;transition:none!important}
+ #gate .mxp-front button:hover{transform:none}
+ #gate .mxp-front button.port-key:hover{transform:translateX(-50%)}
+}
+@media(forced-colors:active){
+ #gate.gate .mxp-front .port-heading #mxp-lead,#rl-view .av.av-rotunda .ch-inscription h1{-webkit-text-fill-color:CanvasText}
+}
+
+#gate.gate .mxp-front .mxp-door-world{--scene:url(../world/islam.webp)}
+#gate.gate .mxp-front .mxp-door-map{--scene:url(../img/01.webp)}
+#gate.gate .mxp-front .mxp-door-film{--scene:url(../img/24.webp)}

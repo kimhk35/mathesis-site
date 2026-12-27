@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko"><head><script src="../assets/github-files.js"></script><meta name="mathesis-release" content="4.0"><meta name="application-version" content="4.0">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>별빛 수학 공방 | MATHESIS 4.0</title><link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="type/local.css"><link rel="stylesheet" href="starlight.css">
+<script defer src="starlight.js"></script>
+</head><body>
+<header><a class="identity" href="../index.html?home=1"><img src="mark.svg" alt="">MATHESIS</a><nav><a href="../rotunda/index.html?view=rooms">그림 메뉴</a><a href="../directory/index.html">전시 지도</a></nav></header>
+<main>
+<section class="sky" aria-label="빛의 곡선">
+<canvas id="loom" tabindex="0" aria-label="입체 곡선입니다. 드래그하거나 방향키를 누르면 시점이 바뀝니다."></canvas>
+<div class="top"><strong id="shape">세잎 매듭</strong><span id="ratio"></span></div>
+<div class="tools"><button id="turn" type="button" aria-pressed="false">자동 회전</button><button id="reset" type="button">시점 복원</button></div>
+</section>
+<aside>
+<div class="label">STARLIGHT STUDIO</div>
+<h1>별빛 수학 공방</h1>
+<p>두 수를 바꿔 빛이 그리는 길을 살펴보세요. 그림을 끌면 고리가 교차하는 모습을 여러 방향에서 볼 수 있어요.</p>
+<div class="presets" role="group" aria-label="곡선 고르기">
+<button data-preset="0">세잎 매듭</button><button data-preset="1">다섯 꽃잎</button><button data-preset="2">나선 고리</button>
+</div>
+<div id="controls">
+<label>중심을 도는 수 <output for="p"></output><input type="range" id="p" min="1" max="9" value="2"></label>
+<label>원둘레를 감는 수 <output for="q"></output><input type="range" id="q" min="1" max="21" value="3"></label>
+<label>고리 폭 <output for="r"></output><input type="range" id="r" min="15" max="78" value="53"></label>
+</div>
+<details><summary>왜 같은 길을 다시 지날까요?</summary><p id="explain"></p></details>
+<button type="button" id="save">작품 저장 <span>PNG ↓</span></button>
+</aside>
+</main>
+</body></html>
