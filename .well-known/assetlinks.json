@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "kr.mathmckay.mathesis",
+      "sha256_cert_fingerprints": ["79:27:9F:E9:17:8F:12:17:6E:4A:08:18:83:F5:28:32:F1:94:B9:75:DB:D6:75:62:B2:A6:42:A5:98:51:28:08"]
+    }
+  }
+]

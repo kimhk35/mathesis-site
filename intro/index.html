@@ -1,0 +1,69 @@
+<!doctype html>
+<html data-wing="intro" data-room="intro" data-preview="museum" lang='ko'>
+<head><meta name="mathesis-release" content="4.0"><meta name="application-version" content="4.0">
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover'>
+<meta name='theme-color' content='#080c15'>
+<title>MATHESIS 4.0 수학사 아틀라스 소개 영상</title>
+<meta name='description' content='피타고라스에서 테렌스 타오까지 2600년 수학사를 잇는 MATHESIS의 지도와 명예의 전당을 영상으로 만나 보세요.'>
+<link rel='canonical' href='https://mathesis.mathmckay.kr/intro/'>
+<meta property='og:title' content='MATHESIS 수학사 아틀라스 소개 영상'>
+<meta property='og:image' content='https://mathesis.mathmckay.kr/intro/poster.jpg'>
+<meta property='og:type' content='video.other'>
+<meta property='og:url' content='https://mathesis.mathmckay.kr/intro/'>
+<link rel='icon' href='../assets/favicon.svg'>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#e9c883;--paper:#fff5df;--line:#d7b5774d}
+body{margin:0;background:radial-gradient(ellipse at 48% 24%,#18253e 0%,#0b111e 54%,#070a10 100%);color:var(--paper);font-family:system-ui,sans-serif;min-height:100vh;min-height:100svh;display:grid;align-items:center;padding:clamp(18px,4vh,48px) max(16px,4vw);word-break:keep-all}
+main{width:min(100%,1160px,max(54rem,calc((100svh - 12rem) * 16 / 9)));min-width:0;margin:auto}
+header,footer,.brand,.meta{display:flex;align-items:center;gap:12px}
+header,footer{justify-content:space-between;flex-wrap:wrap}
+header{padding-bottom:18px}
+a{color:inherit;text-decoration:none}
+.brand{font:400 1.25rem Georgia,serif;letter-spacing:.19em;color:var(--gold);gap:10px}
+.brand svg{width:33px;height:33px}
+.meta{font-size:.9rem;color:#c6ccda}
+time{color:var(--gold);padding-left:14px;border-left:1px solid var(--line);font:1rem/1.15 ui-monospace,monospace}
+.frame{position:relative;isolation:isolate;border-radius:13px;overflow:hidden;background:#000;box-shadow:0 18px 55px #0005;outline:1px solid var(--line)}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:black;max-height:78svh;object-fit:contain}
+#watch{position:absolute;inset:0;border:0;padding:clamp(16px,3vw,34px);background:linear-gradient(transparent 62%,#000a);cursor:pointer;text-align:left}
+#watch span{display:inline-flex;position:absolute;bottom:clamp(16px,3vw,34px);left:clamp(16px,3vw,34px);align-items:center;padding:.8rem 1.3rem;gap:.6rem;color:#fff1ce;background:#070b15ed;border:1px solid #dcc183bd;border-radius:99px;font:600 1rem/1.35 system-ui,sans-serif}
+#watch:hover span{color:#101421;background:#f4d79d}
+footer{padding:22px 0 0;gap:1rem}
+h1{font:600 clamp(1.35rem,2.5vw,2.05rem)/1.4 Georgia,'Noto Serif KR',serif;letter-spacing:-.025em;margin:0}
+p{color:#c4ccda;font-size:1rem;line-height:1.6;margin:.45rem 0 0}
+.explore{border:1px solid #ccae70;color:var(--gold);padding:.8rem 1.3rem;border-radius:8px;text-align:center;font-size:1rem;font-weight:600}
+.explore:hover{background:var(--gold);color:#111423}
+:focus-visible{outline:3px solid #ffe1a2;outline-offset:4px}
+.frame:focus-within{outline:3px solid #ffe1a2}
+#failure a{text-decoration:underline}
+@media(max-width:600px){.brand{font-size:1rem;letter-spacing:.11em;gap:6px}.brand svg{width:25px}.meta{gap:7px;font-size:.875rem}time{padding-left:7px;font-size:.875rem}footer{align-items:flex-start;flex-direction:column}.explore{width:100%}#watch span{font-size:.92rem;padding:.65rem 1.05rem}}
+@media(orientation:landscape) and (max-height:540px){body{padding-block:8px}header{padding-bottom:5px}video{max-height:calc(100svh - 58px)}footer{padding-top:10px}.frame{border-radius:5px}}
+</style>
+<link rel="stylesheet" href="/exhibit/materials.css"><link rel="stylesheet" href="/exhibit/museum.css"><link rel="stylesheet" href="/exhibit/salon.css"><script src="/exhibit/before.js"></script><script defer src="/exhibit/catalog.js"></script><script defer src="/exhibit/salon.js"></script><script defer src="/exhibit/museum.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <a class='brand' href='../' aria-label='MATHESIS 홈'>
+      <svg aria-hidden='true' viewBox='0 0 32 32' stroke='currentColor' fill='none' stroke-width='1.4'><circle cx='12' cy='18' r='8'/><circle cx='20' cy='18' r='8'/><path d='M12 18 L20 18 L16 11.07 Z'/></svg>MATHESIS
+    </a>
+    <div class='meta'><span data-en='Korean audio and captions'>한국어 음성 및 자막</span><time datetime='PT53.6S'>0:54</time></div>
+  </header>
+  <div class='frame'>
+    <video width='1280' height='720' aria-labelledby='title' controls playsinline preload='none' poster='poster.jpg' src='mathesis-intro.mp4'><a href='mathesis-intro.mp4'>MP4</a></video>
+    <button id='watch' type='button' hidden>
+      <span><svg width='16' height='16' viewBox='0 0 20 20' aria-hidden='true'><path fill='currentColor' d='M4 2 18 10 4 18Z'/></svg><b data-en='Play video'>영상 재생</b></span>
+    </button>
+  </div>
+  <p id='failure' role='status' hidden><a href='mathesis-intro.mp4' data-en='Open the video file directly'>영상 파일 직접 열기</a></p>
+  <footer>
+    <div><h1 id='title' data-en='Introducing the Atlas of Mathematical Lineage'>수학사 아틀라스 소개 영상</h1>
+    <p data-en='Follow the links between thinkers from Pythagoras to Terence Tao.'>피타고라스에서 테렌스 타오까지 2600년 수학사의 계보를 따라가 보세요.</p></div>
+    <a class='explore' href='../atlas/index.html' data-en='Open the atlas'>수학의 지도 열기</a>
+  </footer>
+</main>
+<script src='player.js'></script>
+</body>
+</html>

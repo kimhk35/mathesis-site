@@ -1,0 +1,47 @@
+.film-go {
+  display:inline-flex; align-items:center; justify-content:center; gap:.6rem;
+  font:500 1rem/1.4 var(--sans); white-space:nowrap; text-decoration:none;
+  min-height:46px; color:var(--accent); cursor:pointer;
+}
+.film-go .film-time { font:400 .875rem/1 var(--mono); opacity:.88; padding-left:.15rem }
+.film-go .film-icon { flex:none }
+.film-go:hover span:first-of-type,.film-about:hover .film-go span:first-of-type {
+  text-decoration:underline; text-underline-offset:.28em
+}
+#gate .film-gate {
+  position:absolute; bottom:0; left:50%; transform:translateX(-50%);
+  margin:0; padding:0; z-index:2; pointer-events:auto;
+}
+#gate .film-go {
+  padding:.65rem 1.4rem; border:1px solid #cba665ac; border-radius:999px;
+  color:#fae8bc; background:#14110beb; box-shadow:0 3px 18px #0004;
+}
+#gate .film-go:hover,#gate .film-go:focus-visible { background:#332913; border-color:#f0cc81 }
+#gate .film-icon,#gate .film-time { color:#ebc77c }
+#gate:is([data-stage='ask'],[data-stage='enter']) .film-gate { display:none }
+@media(max-width:640px) and (orientation:portrait){
+  #gate .film-gate { bottom:clamp(14px,4vh,35px) }
+}
+.hero-cta .film-home { color:var(--accent); border-color:var(--accent-line); background:var(--accent-soft) }
+.hero-cta .film-home:hover { border-color:var(--accent) }
+@media (max-width:760px) {
+  .hero-cta .film-home .film-time {display:none}
+  .hero-cta .film-home .film-icon {width:14px}
+  .home .hero-cta {display:grid; grid-template-columns:repeat(2,minmax(0,1fr))}
+  .home .hero-cta .btn.lg {padding-inline:6px; justify-content:center; text-align:center;white-space:normal}
+}
+.film-about {
+  display:flex; align-items:center; gap:clamp(.9rem,3vw,2rem); overflow:hidden;
+  border:1px solid var(--line); border-radius:12px; margin:0 0 2rem;
+  background:var(--surface); text-decoration:none; max-width:100%;
+}
+.film-about img { display:block; width:min(40%,350px); height:auto; aspect-ratio:16/9; object-fit:cover }
+.film-about-text { display:grid; gap:.25rem; justify-items:start; padding:.6rem .6rem .6rem 0 }
+.film-about:hover { border-color:var(--accent) }
+@media(max-width:520px){
+  .film-about { display:block }
+  .film-about img { width:100%; max-height:34vh }
+  .film-about-text { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; padding:.5rem 1rem }
+  .film-about-text .eyebrow { margin:0 }
+}
+@media print { .film-home,.film-about {display:none} }
