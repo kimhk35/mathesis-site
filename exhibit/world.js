@@ -48,6 +48,10 @@ function showCase(anchor){
  select(wing==='index'?0:2);
  title.setAttribute('aria-live','polite');anchor.before(section)
 }
+if(wing==='index'||wing==='halls'||wing?.startsWith('halls/')){
+ // Keep the illustrated gallery available if the 3D enhancement cannot load.
+ import('./cabinets/entry.js').catch(error=>console.warn('Museum collection',error));
+}
 if(wing==='index')showCase(get('.mxp-featured'));
 if(wing==='halls')showCase(get('#v-halls .wm'));
 const workshops={"angbu":["앙부일구 그림자 읽기","korea/2/2"],"fractal":["프랙털 무늬 만들기","africa/6/3"],"fractions":["이집트 서기관의 계산","orient/4/3","orient/5/1","orient/5/3"],"khipu":["키푸 매듭 읽기","americas/5/1","americas/5/2"],"kwarizmi":["알콰리즈미의 사각형 풀이","islam/2/2","orient/3/4"],"latin":["직교 라틴 방진 만들기","korea/3/1"],"maya":["마야 숫자 변환기","americas/1/1","americas/1/2","americas/2/2","americas/3/1"],"pi":["원 안 다각형으로 원주율 구하기","east-asia/2/1","india/3/2","islam/5/1","orient/6/2"],"pingala":["시의 운율에서 나오는 수열","india/5/1","india/5/4"],"route":["지도 위에서 길 따라가기","silk-road/1/1"],"sangaji":["산가지로 셈하기","korea/1/3","east-asia/1/2","east-asia/4/4","silk-road/2/4"],"series":["무한급수가 한 값에 다가가는 모습 보기","india/6/1","india/6/2","india/7/4"],"sexa":["60진법 계산기","orient/2/1","orient/2/3","orient/3/1"],"sona":["소나 한붓그리기","africa/4/1","africa/4/2"],"tile":["기하 타일 무늬 만들기","islam/6/1","africa/6/2","islam/6/4"]};
@@ -102,6 +106,14 @@ function duplicate(i,tag='wc-art'){
  }
  return svg
 }
+// The entry panel uses the same drawing and viewer as the wall in this room.
+hero.studyPreview=n=>{
+ const svg=duplicate(n-1,'miniature');
+ svg.setAttribute('aria-hidden','true');
+ requestAnimationFrame(()=>timing(svg,false,true));
+ return svg
+};
+hero.studyDetail=(n,trigger)=>openAt(n-1,trigger);
 if(curtain){
  const inside=get('.rg-inside',curtain),strip=make('div','wc-samples');
  for(let i=0;i<Math.min(3,entries.length);i++){

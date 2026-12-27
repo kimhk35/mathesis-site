@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ko"><head><script src="../assets/github-files.js"></script><meta name="mathesis-release" content="4.0"><meta name="application-version" content="4.0"><script>try{sessionStorage.setItem('mathesis-gate','1')}catch{}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#061426"><title>중앙홀과 세계 수학관 | MATHESIS 4.0</title><style>:root{--asset0:url(../exhibit/img/d0.webp);--asset1:url(../exhibit/img/d1.webp);--asset2:url(../exhibit/img/d2.webp);--asset3:url(../exhibit/img/d3.webp);--asset4:url(../exhibit/img/d4.webp);--asset5:url(../exhibit/img/d5.webp);--asset6:url(../exhibit/img/d6.webp);--asset7:url(../exhibit/img/d7.webp);--asset8:url(../exhibit/img/d8.webp);--asset9:url(../exhibit/img/d9.webp);--asset10:url(../exhibit/img/d10.webp);--asset11:url(../exhibit/img/d11.webp);--asset12:url(../exhibit/img/w12.webp);--asset13:url(../exhibit/img/d13.webp);--asset14:url(../exhibit/img/d14.webp);}.wm{ margin:30px 0 10px; }
+<!DOCTYPE html><html lang="ko"><head><script type="module" src="../exhibit/cabinets/cabinet.js"></script><script src="../assets/github-files.js"></script><meta name="mathesis-release" content="4.0"><meta name="application-version" content="4.0"><script>try{sessionStorage.setItem('mathesis-gate','1')}catch{}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#061426"><title>중앙홀과 세계 수학관 | MATHESIS 4.0</title><style>:root{--asset0:url(../exhibit/img/d0.webp);--asset1:url(../exhibit/img/d1.webp);--asset2:url(../exhibit/img/d2.webp);--asset3:url(../exhibit/img/d3.webp);--asset4:url(../exhibit/img/d4.webp);--asset5:url(../exhibit/img/d5.webp);--asset6:url(../exhibit/img/d6.webp);--asset7:url(../exhibit/img/d7.webp);--asset8:url(../exhibit/img/d8.webp);--asset9:url(../exhibit/img/d9.webp);--asset10:url(../exhibit/img/d10.webp);--asset11:url(../exhibit/img/d11.webp);--asset12:url(../exhibit/img/w12.webp);--asset13:url(../exhibit/img/d13.webp);--asset14:url(../exhibit/img/d14.webp);}.wm{ margin:30px 0 10px; }
 .wm-head{ display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 18px; margin-bottom:12px; }
 .wm-head p{ margin:0; font-size:17px; color:var(--ink-2); }
 .wm-stage{ position:relative; border-radius:24px; overflow:hidden; border:1px solid color-mix(in srgb, #c9a253 40%, var(--line));
@@ -1288,6 +1288,23 @@ body:has(#labdialog[open]){overflow:hidden}
 #rl-view .av .av-total{font:600 14px/1.2 var(--rl-text);padding-left:10px;color:#fff1cd;border-left:1px solid #fdd9}
 #rl-view .av .av-glass,#rl-view .av .av-choice,#rl-view .av .av-room-btn{background:linear-gradient(160deg,#263e5ede,#0f1e36ed);color:#f1f6ff;border-color:#839ec372;box-shadow:inset 0 1px #fff1,0 3px #010614af}
 #rl-view .av .av-text{color:var(--ice);font-weight:500;padding:5px 0}
+#rl-view .av .mx-study{display:grid;align-items:center;grid-template-columns:minmax(80px,10%) minmax(0,1fr) auto;gap:18px;margin:0 0 22px;padding:14px 24px 14px 10px;color:#fff6e3;border-radius:16px;border:1px solid color-mix(in srgb,var(--edge-gold) 42%,transparent);background:linear-gradient(90deg,var(--panel),color-mix(in srgb,var(--panel) 86%,transparent) 55%,color-mix(in srgb,var(--panel) 67%,transparent)),var(--venue) center 49%/cover;box-shadow:inset 0 1px #fff2,0 9px 22px #04091040}
+#rl-view .av .mx-study img{width:100%;height:92px;object-fit:contain;filter:drop-shadow(0 5px 6px #0008)}
+#rl-view .av .mx-study h3{font:600 clamp(18px,1.6vw,26px)/1.5 var(--serif);text-wrap:pretty;word-break:keep-all;margin:5px 0;color:#fff5df}
+#rl-view .av .mx-study small{font:500 14px/1.45 var(--rl-text);color:var(--edge-gold)}
+#rl-view .av .mx-study .av-b{white-space:normal;text-align:left;max-width:24em;background:#070e1de3;border-color:var(--edge-gold);color:var(--edge-gold);padding:12px 18px;font-size:16px}
+#rl-view .av .av-grid .mx-featured{border-color:var(--honey);box-shadow:inset 0 0 24px #f6ce7117,0 0 0 1px var(--honey)}
+#rl-view .av .tx-artifact img{width:42px;height:38px;object-fit:contain}
+@media(max-width:920px){
+ #rl-view .av .mx-study{grid-template-columns:minmax(60px,22%) minmax(0,1fr);padding:14px 13px;gap:10px 14px}
+ #rl-view .av .mx-study img{height:76px}
+ #rl-view .av .mx-study h3{font-size:18px}
+ #rl-view .av .mx-study .av-b{grid-column:1/-1;max-width:none;font-size:15px;padding:9px}
+}
+#rl-view .av .mx-cabinet-actions{gap:8px;display:flex;flex-wrap:wrap}
+#rl-view .av .mx-cabinet-actions .av-b{font-size:14px;min-height:41px;padding:7px 13px}
+#rl-view .av .tx-jump{flex-wrap:wrap}
+#rl-view .av .tx-jump .tx-artifact{flex-basis:100%}
 #rl-view .av .av-hero{position:relative;isolation:isolate;overflow:hidden;background:#09142b;border-bottom:1px solid #ad96515c}
 #rl-view .av .av-pic{display:block;background:var(--wall) center /cover no-repeat;position:relative}
 #rl-view .av .av-scene{position:absolute;height:100%;width:78%;right:0;top:0;z-index:-2;mask-image:linear-gradient(90deg,transparent 1%,#000 35%);background-position:58% 45%;animation:avAppear .48s ease-out}
@@ -4185,7 +4202,35 @@ function duetPlot(j,v,right){
   avWing=i;packTrip();
   const root=frameAV('hall'),hero=E('section','av-hero'),band=E('section','av-wide av-strip'),below=E('section','av-wide av-below');
   root.append(hero,band,below);
-  let current;
+  let current,collection;
+  function installCollection(){
+    if(!hero.isConnected||!customElements.get('mathesis-cabinet'))return;
+    if(!collection){
+      collection=d.createElement('mathesis-cabinet');
+      collection.setAttribute('mode','atlas');
+      collection.setAttribute('piece',places[current][0]);
+      collection.explore=goRooms;
+      collection.turn=i=>update(i);
+      collection.readWork=piece=>{
+        const work=item(piece.slug+'/room-'+piece.room+'/'+piece.ex);
+        if(work)readAV(work,entries(current,work.index),()=>atlasHall(current));
+        else goRooms()
+      };
+      hero.replaceChildren(collection)
+    }
+    const n=current;
+    const row=E('div','av-row mx-cabinet-actions');
+    const explore=AB('3D 전시실',()=>treasury(n),'tx-hero','star');
+    const original=AB(theatres[n][6],()=>readAV(targetOf(n),entries(n,targetOf(n).index),()=>atlasHall(n)),'av-glass','book');
+    original.setAttribute('aria-label',theatres[n][6]+' 해설 열기');
+    row.append(explore,AB('수학 공방',()=>bench(n),'av-glass','atom'));
+    if(n!==2)row.append(original);
+    collection.replaceChildren(row);
+    collection.select(n)
+  }
+  if(!customElements.get('mathesis-cabinet'))customElements.whenDefined('mathesis-cabinet').then(()=>{
+    if(hero.isConnected){installCollection();showRoom()}
+  });
   const hor=E('div','av-gates');
   const tabs=places.map(([key,name,,rr],j)=>{
    const go=AB('',()=>{if(avWing!==j){update(j);if(matchMedia('(max-width:760px)').matches)hero.scrollIntoView({block:'start'})}else goRooms()},'av-gate');
@@ -4200,7 +4245,7 @@ function duetPlot(j,v,right){
   const heading=E('div','av-line');
   heading.append(E('h2','','여덟 개의 전시관'),AB('전체 전시물 '+models.length+'점',()=>libraryAV(),'av-text','hall'));
   band.append(heading,hor);
-  const showWing=(dir)=>{const n=(avWing+dir+8)%8;update(n);q(dir>0?'.av-next':'.av-prev',hero).focus({preventScroll:true})};
+  const showWing=(dir)=>{const n=(avWing+dir+8)%8;update(n);q(dir>0?'.av-next':'.av-prev',hero)?.focus({preventScroll:true})};
   function goRooms(){
     below.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
     q('.av-room-btn[aria-pressed=true]',below)?.focus({preventScroll:true})
@@ -4222,7 +4267,8 @@ function duetPlot(j,v,right){
    const left=AB('',()=>showWing(-1),'av-prev'),right=AB('',()=>showWing(1),'av-next');
    left.setAttribute('aria-label','이전 전시관');right.setAttribute('aria-label','다음 전시관');
    tool.append(left,E('span','',numeric(n+1)+' / 08'),right);wrap.append(copy,tool);
-   hero.replaceChildren(art,spot,wrap);
+   if(customElements.get('mathesis-cabinet'))installCollection();
+   else hero.replaceChildren(art,spot,wrap);
    showRoom()
   }
   function showRoom(focus=false){
@@ -4237,7 +4283,20 @@ function duetPlot(j,v,right){
     objects.forEach(o=>grid.append(cardAV(o,objects,restore,false)));
     const end=E('div','av-line av-bottom');
     end.append(AB('관람 여권',passAV,'av-glass','book'),AB(sel<info[3].length?'다음 전시실':'다음 전시관',()=>{if(sel===info[3].length)atlasHall((n+1)%8);else{avRooms[n]++;packTrip();showRoom();goRooms()}},'st-gold'));
-    below.replaceChildren(top,navigator,grid,end);
+    const guide=customElements.get('mathesis-cabinet')?.roomGuide(n,sel);
+    const chosen=guide&&objects.findIndex(o=>Number(o.num)===guide.number);
+    if(guide&&chosen>=0){
+      const work=objects[chosen],card=grid.children[chosen];
+      const panel=E('section','mx-study'),text=E('div',''),model=E('img','');
+      panel.style.setProperty('--panel',guide.ink);
+      panel.style.setProperty('--edge-gold',guide.accent);
+      panel.style.setProperty('--venue','url('+guide.wall+')');
+      model.src=guide.photo;model.alt='';model.decoding='async';
+      text.append(E('small','','제'+sel+'실   /   관찰 질문'),E('h3','',guide.question));
+      const open=AB(cleanName(work.title)+' 해설 보기',()=>card.click(),'av-glass','book');
+      card.classList.add('mx-featured');panel.append(model,text,open);
+      below.replaceChildren(top,navigator,panel,grid,end)
+    }else below.replaceChildren(top,navigator,grid,end);
     if(focus)q('[aria-pressed=true]',navigator)?.focus({preventScroll:true})
   }
   update(i);
@@ -6075,6 +6134,13 @@ function vaultDefault(n){
     const learn=AB('전시 해설',()=>readAV(o,[o],()=>treasury(n)),'st-gold tx-learn','book');
     const fav=AB('',()=>toggleAV(o,fav,true),'av-glass tx-fav');toggleAV(o,fav,false);
     buttons.append(learn,fav);
+    const returnToModel=AB('관 대표 모형',()=>atlasHall(n),'av-glass tx-artifact','hall');
+    const representative=customElements.get('mathesis-cabinet')?.roomGuide(n,1);
+    if(representative){
+      const preview=E('img','');preview.src=representative.photo;preview.alt='';
+      returnToModel.replaceChildren(preview,E('span','',representative.object+' 모형 감상'))
+    }
+    buttons.append(returnToModel);
     reading.setAttribute('aria-live','polite');reading.setAttribute('aria-atomic','true');
     steps.setAttribute('role','status');
     const note=E('div','tx-note','수학 원리를 보여 주는 교육용 모형입니다.');
@@ -6204,6 +6270,7 @@ function vaultDefault(n){
    const root=frameAV('vault',index),page=E('section','tx-page'),room=E('div','tx-room'),paintBox=E('div','tx-frame'),canvas=E('canvas','tx-piece');
    const viewport=E('div','tx-viewport'),aside=E('article','tx-panel'),dispatch=E('div','tx-dock'),foot=E('div','tx-foot');
    const toolbar=E('div','tx-camera'),badge=AB('',passAV,'tx-score'),ribbon=E('div','tx-ribbon');
+   paintBox.style.setProperty('--treasure','var(--wall)');
    const reduce=matchMedia('(prefers-reduced-motion: reduce)');
    let selected=index,model,cam,anim=0,polish=0,last=0,spin=false,active=false,closed=false,burst=0,marks=0;
    let currentValue,lock=false,pending=null;
